@@ -1,0 +1,4158 @@
+{
+  "pack": "Vinyl Drum Machines From Mars",
+  "bank": "Vinyl",
+  "format": "48kHz/16bit/mono",
+  "kits": [
+    {
+      "no": 1,
+      "name": "606 Standard Kit",
+      "sounds": [
+        {
+          "track": 1,
+          "name": "K01 BD 606 St 1",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/01 606 Standard Kit/01 BD 606 Standard Vinyl 01.wav",
+          "source": "WAV/02. Kits/01. 606 Standard Kit/BD 606 Standard Vinyl 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 2,
+          "name": "K01 BD 606 St 2",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/01 606 Standard Kit/02 BD 606 Standard Vinyl 02.wav",
+          "source": "WAV/02. Kits/01. 606 Standard Kit/BD 606 Standard Vinyl 02.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 3,
+          "name": "K01 BD 606 St 3",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/01 606 Standard Kit/03 BD 606 Standard Vinyl 03.wav",
+          "source": "WAV/02. Kits/01. 606 Standard Kit/BD 606 Standard Vinyl 03.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 4,
+          "name": "K01 SD 606 St 1",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/01 606 Standard Kit/04 SD 606 Standard Vinyl 01.wav",
+          "source": "WAV/02. Kits/01. 606 Standard Kit/SD 606 Standard Vinyl 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 5,
+          "name": "K01 SD 606 St 2",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/01 606 Standard Kit/05 SD 606 Standard Vinyl 02.wav",
+          "source": "WAV/02. Kits/01. 606 Standard Kit/SD 606 Standard Vinyl 02.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 6,
+          "name": "K01 HT 606 St 2",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/01 606 Standard Kit/06 Tom 606 Standard HI Vinyl 02.wav",
+          "source": "WAV/02. Kits/01. 606 Standard Kit/Tom 606 Standard HI Vinyl 02.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 7,
+          "name": "K01 HT 606 St 1",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/01 606 Standard Kit/07 Tom 606 Standard Hi Vinyl 01.wav",
+          "source": "WAV/02. Kits/01. 606 Standard Kit/Tom 606 Standard Hi Vinyl 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 8,
+          "name": "K01 LT 606 St 1",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/01 606 Standard Kit/08 Tom 606 Standard Lo Vinyl 01.wav",
+          "source": "WAV/02. Kits/01. 606 Standard Kit/Tom 606 Standard Lo Vinyl 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 9,
+          "name": "K01 LT 606 St 2",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/01 606 Standard Kit/09 Tom 606 Standard Lo Vinyl 02.wav",
+          "source": "WAV/02. Kits/01. 606 Standard Kit/Tom 606 Standard Lo Vinyl 02.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 10,
+          "name": "K01 CH 606 Dust",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/01 606 Standard Kit/10 HH 606 Dust CH Vinyl.wav",
+          "source": "WAV/02. Kits/01. 606 Standard Kit/HH 606 Dust CH Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 11,
+          "name": "K01 CH 606 Std",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/01 606 Standard Kit/11 HH 606 Standard CH Vinyl.wav",
+          "source": "WAV/02. Kits/01. 606 Standard Kit/HH 606 Standard CH Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 12,
+          "name": "K01 OH 606 Dust",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/01 606 Standard Kit/12 HH 606 Dust OH Vinyl.wav",
+          "source": "WAV/02. Kits/01. 606 Standard Kit/HH 606 Dust OH Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 13,
+          "name": "K01 OH 606 Std",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/01 606 Standard Kit/13 HH 606 Standard OH Vinyl.wav",
+          "source": "WAV/02. Kits/01. 606 Standard Kit/HH 606 Standard OH Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 14,
+          "name": "K01 CY 606 Shp",
+          "tags": [
+            "CYMBAL"
+          ],
+          "sample": "samples/Kits/01 606 Standard Kit/14 Cymbal 606 Sharp Vinyl.wav",
+          "source": "WAV/02. Kits/01. 606 Standard Kit/Cymbal 606 Sharp Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 15,
+          "name": "K01 CY 606 St",
+          "tags": [
+            "CYMBAL"
+          ],
+          "sample": "samples/Kits/01 606 Standard Kit/15 Cymbal 606 Standard Lite Vinyl.wav",
+          "source": "WAV/02. Kits/01. 606 Standard Kit/Cymbal 606 Standard Lite Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 16,
+          "name": "K01 CY 606 Std",
+          "tags": [
+            "CYMBAL"
+          ],
+          "sample": "samples/Kits/01 606 Standard Kit/16 Cymbal 606 Standard Vinyl.wav",
+          "source": "WAV/02. Kits/01. 606 Standard Kit/Cymbal 606 Standard Vinyl.wav",
+          "sfz_key": null
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "name": "606 Mod Kit",
+      "sounds": [
+        {
+          "track": 1,
+          "name": "K02 BD 606 Boun",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/02 606 Mod Kit/01 BD 606 Bounce Vinyl.wav",
+          "source": "WAV/02. Kits/02. 606 Mod Kit/BD 606 Bounce Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 2,
+          "name": "K02 BD 606 Dust",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/02 606 Mod Kit/02 BD 606 Dust Vinyl.wav",
+          "source": "WAV/02. Kits/02. 606 Mod Kit/BD 606 Dust Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 3,
+          "name": "K02 SD 606 Da 1",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/02 606 Mod Kit/03 SD 606 Dark Lo Vinyl 01.wav",
+          "source": "WAV/02. Kits/02. 606 Mod Kit/SD 606 Dark Lo Vinyl 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 4,
+          "name": "K02 SD 606 Di 1",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/02 606 Mod Kit/04 SD 606 Dirty Vinyl 01.wav",
+          "source": "WAV/02. Kits/02. 606 Mod Kit/SD 606 Dirty Vinyl 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 5,
+          "name": "K02 SD 606 Di 2",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/02 606 Mod Kit/05 SD 606 Dirty Vinyl 02.wav",
+          "source": "WAV/02. Kits/02. 606 Mod Kit/SD 606 Dirty Vinyl 02.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 6,
+          "name": "K02 SD 606 Di 4",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/02 606 Mod Kit/06 SD 606 Dirty Vinyl 04.wav",
+          "source": "WAV/02. Kits/02. 606 Mod Kit/SD 606 Dirty Vinyl 04.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 7,
+          "name": "K02 SD 606 Fl 1",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/02 606 Mod Kit/07 SD 606 Flange Vinyl 01.wav",
+          "source": "WAV/02. Kits/02. 606 Mod Kit/SD 606 Flange Vinyl 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 8,
+          "name": "K02 SD 606 Sp",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/02 606 Mod Kit/08 SD 606 Splash Delay Vinyl.wav",
+          "source": "WAV/02. Kits/02. 606 Mod Kit/SD 606 Splash Delay Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 9,
+          "name": "K02 TM 606 BD",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/02 606 Mod Kit/09 Tom 606 BD Vinyl.wav",
+          "source": "WAV/02. Kits/02. 606 Mod Kit/Tom 606 BD Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 10,
+          "name": "K02 TM 606 Heat",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/02 606 Mod Kit/10 Tom 606 Heat Vinyl.wav",
+          "source": "WAV/02. Kits/02. 606 Mod Kit/Tom 606 Heat Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 11,
+          "name": "K02 CH 606 Dirt",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/02 606 Mod Kit/11 HH 606 Dirt CH Vinyl.wav",
+          "source": "WAV/02. Kits/02. 606 Mod Kit/HH 606 Dirt CH Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 12,
+          "name": "K02 CH 606 Va 1",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/02 606 Mod Kit/12 HH 606 Vari Lo CH Vinyl 01.wav",
+          "source": "WAV/02. Kits/02. 606 Mod Kit/HH 606 Vari Lo CH Vinyl 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 13,
+          "name": "K02 CH 606 Va 2",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/02 606 Mod Kit/13 HH 606 Vari Lo CH Vinyl 02.wav",
+          "source": "WAV/02. Kits/02. 606 Mod Kit/HH 606 Vari Lo CH Vinyl 02.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 14,
+          "name": "K02 OH 606 Long",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/02 606 Mod Kit/14 HH 606 Long OH Vinyl.wav",
+          "source": "WAV/02. Kits/02. 606 Mod Kit/HH 606 Long OH Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 15,
+          "name": "K02 OH 606 Shp",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/02 606 Mod Kit/15 HH 606 Sharp OH Vinyl.wav",
+          "source": "WAV/02. Kits/02. 606 Mod Kit/HH 606 Sharp OH Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 16,
+          "name": "K02 CY 606 Va",
+          "tags": [
+            "CYMBAL"
+          ],
+          "sample": "samples/Kits/02 606 Mod Kit/16 Cymbal 606 Vari Bend Vinyl.wav",
+          "source": "WAV/02. Kits/02. 606 Mod Kit/Cymbal 606 Vari Bend Vinyl.wav",
+          "sfz_key": null
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "name": "808 Standard Kit",
+      "sounds": [
+        {
+          "track": 1,
+          "name": "K03 BD 808 Sh 1",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/03 808 Standard Kit/01 BD 808 Short Vinyl 01.wav",
+          "source": "WAV/02. Kits/03. 808 Standard Kit/BD 808 Short Vinyl 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 2,
+          "name": "K03 BD 808 Sh 2",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/03 808 Standard Kit/02 BD 808 Short Vinyl 02.wav",
+          "source": "WAV/02. Kits/03. 808 Standard Kit/BD 808 Short Vinyl 02.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 3,
+          "name": "K03 BD 808 St",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/03 808 Standard Kit/03 BD 808 Standard Long Vinyl.wav",
+          "source": "WAV/02. Kits/03. 808 Standard Kit/BD 808 Standard Long Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 4,
+          "name": "K03 BD 808 St2",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/03 808 Standard Kit/04 BD 808 Standard Medium Vinyl.wav",
+          "source": "WAV/02. Kits/03. 808 Standard Kit/BD 808 Standard Medium Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 5,
+          "name": "K03 SD 808 St 1",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/03 808 Standard Kit/05 SD 808 Standard Vinyl 01.wav",
+          "source": "WAV/02. Kits/03. 808 Standard Kit/SD 808 Standard Vinyl 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 6,
+          "name": "K03 SD 808 St 2",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/03 808 Standard Kit/06 SD 808 Standard Vinyl 02.wav",
+          "source": "WAV/02. Kits/03. 808 Standard Kit/SD 808 Standard Vinyl 02.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 7,
+          "name": "K03 SD 808 St 3",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/03 808 Standard Kit/07 SD 808 Standard Vinyl 03.wav",
+          "source": "WAV/02. Kits/03. 808 Standard Kit/SD 808 Standard Vinyl 03.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 8,
+          "name": "K03 CP 808 St 1",
+          "tags": [
+            "CLAP"
+          ],
+          "sample": "samples/Kits/03 808 Standard Kit/08 Clap 808 Standard Vinyl 01.wav",
+          "source": "WAV/02. Kits/03. 808 Standard Kit/Clap 808 Standard Vinyl 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 9,
+          "name": "K03 RS 808 St 2",
+          "tags": [
+            "RIMSHOT"
+          ],
+          "sample": "samples/Kits/03 808 Standard Kit/09 Rim 808 Standard Vinyl 02.wav",
+          "source": "WAV/02. Kits/03. 808 Standard Kit/Rim 808 Standard Vinyl 02.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 10,
+          "name": "K03 TM 808 Du 1",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/03 808 Standard Kit/10 Tom 808 Dust Vinyl 01.wav",
+          "source": "WAV/02. Kits/03. 808 Standard Kit/Tom 808 Dust Vinyl 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 11,
+          "name": "K03 TM 808 Du 2",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/03 808 Standard Kit/11 Tom 808 Dust Vinyl 02.wav",
+          "source": "WAV/02. Kits/03. 808 Standard Kit/Tom 808 Dust Vinyl 02.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 12,
+          "name": "K03 CH 808 Tube",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/03 808 Standard Kit/12 HH 808 Tube CH Vinyl.wav",
+          "source": "WAV/02. Kits/03. 808 Standard Kit/HH 808 Tube CH Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 13,
+          "name": "K03 OH 808 Tube",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/03 808 Standard Kit/13 HH 808 Tube OH Vinyl.wav",
+          "source": "WAV/02. Kits/03. 808 Standard Kit/HH 808 Tube OH Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 14,
+          "name": "K03 CY 808 Std",
+          "tags": [
+            "CYMBAL"
+          ],
+          "sample": "samples/Kits/03 808 Standard Kit/14 Cymbal 808 Standard Vinyl.wav",
+          "source": "WAV/02. Kits/03. 808 Standard Kit/Cymbal 808 Standard Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 15,
+          "name": "K03 CB 808 Std",
+          "tags": [
+            "COWBELL"
+          ],
+          "sample": "samples/Kits/03 808 Standard Kit/15 Cowbell 808 Standard Vinyl.wav",
+          "source": "WAV/02. Kits/03. 808 Standard Kit/Cowbell 808 Standard Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 16,
+          "name": "K03 CL 808 St 2",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/03 808 Standard Kit/16 Clave 808 Standard Vinyl 02.wav",
+          "source": "WAV/02. Kits/03. 808 Standard Kit/Clave 808 Standard Vinyl 02.wav",
+          "sfz_key": null
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "name": "808 Verb Kit",
+      "sounds": [
+        {
+          "track": 1,
+          "name": "K04 BD 808 Vb",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/04 808 Verb Kit/01 BD 808 Verb Air Vinyl.wav",
+          "source": "WAV/02. Kits/04. 808 Verb Kit/BD 808 Verb Air Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 2,
+          "name": "K04 BD 808 Vb2",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/04 808 Verb Kit/02 BD 808 Verb Dark Vinyl.wav",
+          "source": "WAV/02. Kits/04. 808 Verb Kit/BD 808 Verb Dark Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 3,
+          "name": "K04 BD 808 Vb 2",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/04 808 Verb Kit/03 BD 808 Verb Hall Vinyl 02.wav",
+          "source": "WAV/02. Kits/04. 808 Verb Kit/BD 808 Verb Hall Vinyl 02.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 4,
+          "name": "K04 SD 808 Vb 2",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/04 808 Verb Kit/04 SD 808 Verb Vinyl 02.wav",
+          "source": "WAV/02. Kits/04. 808 Verb Kit/SD 808 Verb Vinyl 02.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 5,
+          "name": "K04 CP 808 Sk",
+          "tags": [
+            "CLAP"
+          ],
+          "sample": "samples/Kits/04 808 Verb Kit/05 Clap 808 Skip Bell Vinyl.wav",
+          "source": "WAV/02. Kits/04. 808 Verb Kit/Clap 808 Skip Bell Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 6,
+          "name": "K04 CP 808 Vb 1",
+          "tags": [
+            "CLAP"
+          ],
+          "sample": "samples/Kits/04 808 Verb Kit/06 Clap 808 Verb Vinyl 01.wav",
+          "source": "WAV/02. Kits/04. 808 Verb Kit/Clap 808 Verb Vinyl 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 7,
+          "name": "K04 CP 808 Vb 2",
+          "tags": [
+            "CLAP"
+          ],
+          "sample": "samples/Kits/04 808 Verb Kit/07 Clap 808 Verb Vinyl 02.wav",
+          "source": "WAV/02. Kits/04. 808 Verb Kit/Clap 808 Verb Vinyl 02.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 8,
+          "name": "K04 RS 808 Dly",
+          "tags": [
+            "RIMSHOT"
+          ],
+          "sample": "samples/Kits/04 808 Verb Kit/08 Rim 808 Delay Vinyl.wav",
+          "source": "WAV/02. Kits/04. 808 Verb Kit/Rim 808 Delay Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 9,
+          "name": "K04 TM 808 Vb",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/04 808 Verb Kit/09 Tom 808 Verb Scatter Vinyl.wav",
+          "source": "WAV/02. Kits/04. 808 Verb Kit/Tom 808 Verb Scatter Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 10,
+          "name": "K04 CH 808 Va 1",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/04 808 Verb Kit/10 HH 808 Vari Hi CH Vinyl 01.wav",
+          "source": "WAV/02. Kits/04. 808 Verb Kit/HH 808 Vari Hi CH Vinyl 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 11,
+          "name": "K04 OH 808 Lt",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/04 808 Verb Kit/11 HH 808 Lite OH Vinyl.wav",
+          "source": "WAV/02. Kits/04. 808 Verb Kit/HH 808 Lite OH Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 12,
+          "name": "K04 CY 808 Va",
+          "tags": [
+            "CYMBAL"
+          ],
+          "sample": "samples/Kits/04 808 Verb Kit/12 Cymbal 808 Vari Slide Vinyl.wav",
+          "source": "WAV/02. Kits/04. 808 Verb Kit/Cymbal 808 Vari Slide Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 13,
+          "name": "K04 CB 808 Lo",
+          "tags": [
+            "COWBELL"
+          ],
+          "sample": "samples/Kits/04 808 Verb Kit/13 Cowbell 808 Long Delay Vinyl.wav",
+          "source": "WAV/02. Kits/04. 808 Verb Kit/Cowbell 808 Long Delay Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 14,
+          "name": "K04 CB 808 Vb 1",
+          "tags": [
+            "COWBELL"
+          ],
+          "sample": "samples/Kits/04 808 Verb Kit/14 Cowbell 808 Verb Hall Vinyl 01.wav",
+          "source": "WAV/02. Kits/04. 808 Verb Kit/Cowbell 808 Verb Hall Vinyl 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 15,
+          "name": "K04 CB 808 Vb 2",
+          "tags": [
+            "COWBELL"
+          ],
+          "sample": "samples/Kits/04 808 Verb Kit/15 Cowbell 808 Verb Hall Vinyl 02.wav",
+          "source": "WAV/02. Kits/04. 808 Verb Kit/Cowbell 808 Verb Hall Vinyl 02.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 16,
+          "name": "K04 CG 808 Vb",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/04 808 Verb Kit/16 Conga 808 Verb Bounce Vinyl.wav",
+          "source": "WAV/02. Kits/04. 808 Verb Kit/Conga 808 Verb Bounce Vinyl.wav",
+          "sfz_key": null
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "name": "909 Standard Kit",
+      "sounds": [
+        {
+          "track": 1,
+          "name": "K05 BD 909 Dr 2",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/05 909 Standard Kit/01 BD 909 Drive Vinyl 02.wav",
+          "source": "WAV/02. Kits/05. 909 Standard Kit/BD 909 Drive Vinyl 02.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 2,
+          "name": "K05 BD 909 Dr 4",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/05 909 Standard Kit/02 BD 909 Drive Vinyl 04.wav",
+          "source": "WAV/02. Kits/05. 909 Standard Kit/BD 909 Drive Vinyl 04.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 3,
+          "name": "K05 BD 909 Tp",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/05 909 Standard Kit/03 BD 909 Tape Vinyl.wav",
+          "source": "WAV/02. Kits/05. 909 Standard Kit/BD 909 Tape Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 4,
+          "name": "K05 SD 909 St 1",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/05 909 Standard Kit/04 SD 909 Standard Vinyl 01.wav",
+          "source": "WAV/02. Kits/05. 909 Standard Kit/SD 909 Standard Vinyl 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 5,
+          "name": "K05 SD 909 St 4",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/05 909 Standard Kit/05 SD 909 Standard Vinyl 04.wav",
+          "source": "WAV/02. Kits/05. 909 Standard Kit/SD 909 Standard Vinyl 04.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 6,
+          "name": "K05 CP 909 Snap",
+          "tags": [
+            "CLAP"
+          ],
+          "sample": "samples/Kits/05 909 Standard Kit/06 Clap 909 Snappy Vinyl.wav",
+          "source": "WAV/02. Kits/05. 909 Standard Kit/Clap 909 Snappy Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 7,
+          "name": "K05 RS 909 St 2",
+          "tags": [
+            "RIMSHOT"
+          ],
+          "sample": "samples/Kits/05 909 Standard Kit/07 Rim 909 Standard Vinyl 02.wav",
+          "source": "WAV/02. Kits/05. 909 Standard Kit/Rim 909 Standard Vinyl 02.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 8,
+          "name": "K05 TM 909 St 1",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/05 909 Standard Kit/08 Tom 909 Standard Vinyl 01.wav",
+          "source": "WAV/02. Kits/05. 909 Standard Kit/Tom 909 Standard Vinyl 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 9,
+          "name": "K05 TM 909 St 2",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/05 909 Standard Kit/09 Tom 909 Standard Vinyl 02.wav",
+          "source": "WAV/02. Kits/05. 909 Standard Kit/Tom 909 Standard Vinyl 02.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 10,
+          "name": "K05 TM 909 St 3",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/05 909 Standard Kit/10 Tom 909 Standard Vinyl 03.wav",
+          "source": "WAV/02. Kits/05. 909 Standard Kit/Tom 909 Standard Vinyl 03.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 11,
+          "name": "K05 CH 909 Dark",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/05 909 Standard Kit/11 HH 909 Dark CH Vinyl.wav",
+          "source": "WAV/02. Kits/05. 909 Standard Kit/HH 909 Dark CH Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 12,
+          "name": "K05 CH 909 Dust",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/05 909 Standard Kit/12 HH 909 Dust CH Vinyl.wav",
+          "source": "WAV/02. Kits/05. 909 Standard Kit/HH 909 Dust CH Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 13,
+          "name": "K05 CH 909 Shp",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/05 909 Standard Kit/13 HH 909 Sharp CH Vinyl.wav",
+          "source": "WAV/02. Kits/05. 909 Standard Kit/HH 909 Sharp CH Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 14,
+          "name": "K05 OH 909 Dark",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/05 909 Standard Kit/14 HH 909 Dark OH Vinyl.wav",
+          "source": "WAV/02. Kits/05. 909 Standard Kit/HH 909 Dark OH Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 15,
+          "name": "K05 OH 909 Sht",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/05 909 Standard Kit/15 HH 909 Short OH Vinyl.wav",
+          "source": "WAV/02. Kits/05. 909 Standard Kit/HH 909 Short OH Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 16,
+          "name": "K05 RD 909 St 1",
+          "tags": [
+            "CYMBAL"
+          ],
+          "sample": "samples/Kits/05 909 Standard Kit/16 Ride 909 Standard Vinyl 01.wav",
+          "source": "WAV/02. Kits/05. 909 Standard Kit/Ride 909 Standard Vinyl 01.wav",
+          "sfz_key": null
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "name": "909 Slug Kit",
+      "sounds": [
+        {
+          "track": 1,
+          "name": "K06 BD 909 Cr",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/06 909 Slug Kit/01 BD 909 Crackle Heavy Vinyl.wav",
+          "source": "WAV/02. Kits/06. 909 Slug Kit/BD 909 Crackle Heavy Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 2,
+          "name": "K06 BD 909 Crk",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/06 909 Slug Kit/02 BD 909 Crackle Vinyl.wav",
+          "source": "WAV/02. Kits/06. 909 Slug Kit/BD 909 Crackle Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 3,
+          "name": "K06 BD 909 Di",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/06 909 Slug Kit/03 BD 909 Dist Lo Vinyl.wav",
+          "source": "WAV/02. Kits/06. 909 Slug Kit/BD 909 Dist Lo Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 4,
+          "name": "K06 BD 909 He 1",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/06 909 Slug Kit/04 BD 909 Heat Vinyl 01.wav",
+          "source": "WAV/02. Kits/06. 909 Slug Kit/BD 909 Heat Vinyl 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 5,
+          "name": "K06 BD 909 Tp",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/06 909 Slug Kit/05 BD 909 Tape Dirt Vinyl.wav",
+          "source": "WAV/02. Kits/06. 909 Slug Kit/BD 909 Tape Dirt Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 6,
+          "name": "K06 SD 909 Driv",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/06 909 Slug Kit/06 SD 909 Drive Vinyl.wav",
+          "source": "WAV/02. Kits/06. 909 Slug Kit/SD 909 Drive Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 7,
+          "name": "K06 CP 909 Spla",
+          "tags": [
+            "CLAP"
+          ],
+          "sample": "samples/Kits/06 909 Slug Kit/07 Clap 909 Splash Vinyl.wav",
+          "source": "WAV/02. Kits/06. 909 Slug Kit/Clap 909 Splash Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 8,
+          "name": "K06 RS 909 St 1",
+          "tags": [
+            "RIMSHOT"
+          ],
+          "sample": "samples/Kits/06 909 Slug Kit/08 Rim 909 Standard Vinyl 01.wav",
+          "source": "WAV/02. Kits/06. 909 Slug Kit/Rim 909 Standard Vinyl 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 9,
+          "name": "K06 TM 909 Di 1",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/06 909 Slug Kit/09 Tom 909 Dirt Vinyl 01.wav",
+          "source": "WAV/02. Kits/06. 909 Slug Kit/Tom 909 Dirt Vinyl 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 10,
+          "name": "K06 CH 909 Cr 1",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/06 909 Slug Kit/10 HH 909 Crunch CH Vinyl 01.wav",
+          "source": "WAV/02. Kits/06. 909 Slug Kit/HH 909 Crunch CH Vinyl 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 11,
+          "name": "K06 CH 909 Cr 2",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/06 909 Slug Kit/11 HH 909 Crunch CH Vinyl 02.wav",
+          "source": "WAV/02. Kits/06. 909 Slug Kit/HH 909 Crunch CH Vinyl 02.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 12,
+          "name": "K06 CH 909 Tube",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/06 909 Slug Kit/12 HH 909 Tube CH Vinyl.wav",
+          "source": "WAV/02. Kits/06. 909 Slug Kit/HH 909 Tube CH Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 13,
+          "name": "K06 OH 909 Di",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/06 909 Slug Kit/13 HH 909 Dirt Hi OH Vinyl.wav",
+          "source": "WAV/02. Kits/06. 909 Slug Kit/HH 909 Dirt Hi OH Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 14,
+          "name": "K06 OH 909 Hvy",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/06 909 Slug Kit/14 HH 909 Heavy OH Vinyl.wav",
+          "source": "WAV/02. Kits/06. 909 Slug Kit/HH 909 Heavy OH Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 15,
+          "name": "K06 RD 909 Du 2",
+          "tags": [
+            "CYMBAL"
+          ],
+          "sample": "samples/Kits/06 909 Slug Kit/15 Ride 909 Dust Vinyl 02.wav",
+          "source": "WAV/02. Kits/06. 909 Slug Kit/Ride 909 Dust Vinyl 02.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 16,
+          "name": "K06 RD 909 Va 1",
+          "tags": [
+            "CYMBAL"
+          ],
+          "sample": "samples/Kits/06 909 Slug Kit/16 Ride 909 Vari Bend Vinyl 01.wav",
+          "source": "WAV/02. Kits/06. 909 Slug Kit/Ride 909 Vari Bend Vinyl 01.wav",
+          "sfz_key": null
+        }
+      ]
+    },
+    {
+      "no": 7,
+      "name": "527 Kit",
+      "sounds": [
+        {
+          "track": 1,
+          "name": "K07 BD 707 AS 1",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/07 527 Kit/01 BD 707 A Smack Vinyl 01.wav",
+          "source": "WAV/02. Kits/07. 527 Kit/BD 707 A Smack Vinyl 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 2,
+          "name": "K07 BD 707 AS 2",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/07 527 Kit/02 BD 707 A Smack Vinyl 02.wav",
+          "source": "WAV/02. Kits/07. 527 Kit/BD 707 A Smack Vinyl 02.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 3,
+          "name": "K07 SD 707 AStd",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/07 527 Kit/03 SD 707 A Standard Vinyl.wav",
+          "source": "WAV/02. Kits/07. 527 Kit/SD 707 A Standard Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 4,
+          "name": "K07 SD 707 Va",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/07 527 Kit/04 SD 707 Vari Hi Vinyl.wav",
+          "source": "WAV/02. Kits/07. 527 Kit/SD 707 Vari Hi Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 5,
+          "name": "K07 CP 707 Std",
+          "tags": [
+            "CLAP"
+          ],
+          "sample": "samples/Kits/07 527 Kit/05 Clap 707 Standard Vinyl.wav",
+          "source": "WAV/02. Kits/07. 527 Kit/Clap 707 Standard Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 6,
+          "name": "K07 RS 707 St 1",
+          "tags": [
+            "RIMSHOT"
+          ],
+          "sample": "samples/Kits/07 527 Kit/06 Rim 707 Standard Vinyl 01.wav",
+          "source": "WAV/02. Kits/07. 527 Kit/Rim 707 Standard Vinyl 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 7,
+          "name": "K07 TM 707 St 1",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/07 527 Kit/07 Tom 707 Standard Vinyl 01.wav",
+          "source": "WAV/02. Kits/07. 527 Kit/Tom 707 Standard Vinyl 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 8,
+          "name": "K07 TM 707 St 2",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/07 527 Kit/08 Tom 707 Standard Vinyl 02.wav",
+          "source": "WAV/02. Kits/07. 527 Kit/Tom 707 Standard Vinyl 02.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 9,
+          "name": "K07 TM 707 St 3",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/07 527 Kit/09 Tom 707 Standard Vinyl 03.wav",
+          "source": "WAV/02. Kits/07. 527 Kit/Tom 707 Standard Vinyl 03.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 10,
+          "name": "K07 CH 505 Std",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/07 527 Kit/10 HH 505 Standard CH Vinyl.wav",
+          "source": "WAV/02. Kits/07. 527 Kit/HH 505 Standard CH Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 11,
+          "name": "K07 OH 505 Std",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/07 527 Kit/11 HH 505 Standard OH Vinyl.wav",
+          "source": "WAV/02. Kits/07. 527 Kit/HH 505 Standard OH Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 12,
+          "name": "K07 RD 707 Std",
+          "tags": [
+            "CYMBAL"
+          ],
+          "sample": "samples/Kits/07 527 Kit/12 Ride 707 Standard Vinyl.wav",
+          "source": "WAV/02. Kits/07. 527 Kit/Ride 707 Standard Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 13,
+          "name": "K07 CR 707 Std",
+          "tags": [
+            "CYMBAL"
+          ],
+          "sample": "samples/Kits/07 527 Kit/13 Crash 707 Standard Vinyl.wav",
+          "source": "WAV/02. Kits/07. 527 Kit/Crash 707 Standard Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 14,
+          "name": "K07 CB 707 Std",
+          "tags": [
+            "COWBELL"
+          ],
+          "sample": "samples/Kits/07 527 Kit/14 Cowbell 707 Standard Vinyl.wav",
+          "source": "WAV/02. Kits/07. 527 Kit/Cowbell 707 Standard Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 15,
+          "name": "K07 CA 727 St 2",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/07 527 Kit/15 Cabasa 727 Standard Vinyl 02.wav",
+          "source": "WAV/02. Kits/07. 527 Kit/Cabasa 727 Standard Vinyl 02.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 16,
+          "name": "K07 TB 707 Ring",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/07 527 Kit/16 Tamb 707 Ring Vinyl.wav",
+          "source": "WAV/02. Kits/07. 527 Kit/Tamb 707 Ring Vinyl.wav",
+          "sfz_key": null
+        }
+      ]
+    },
+    {
+      "no": 8,
+      "name": "CR78 Kit",
+      "sounds": [
+        {
+          "track": 1,
+          "name": "K08 BD CR78 Crk",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/08 CR78 Kit/01 BD CR78 Crackle Vinyl.wav",
+          "source": "WAV/02. Kits/08. CR78 Kit/BD CR78 Crackle Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 2,
+          "name": "K08 BD CR78 Std",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/08 CR78 Kit/02 BD CR78 Standard Vinyl.wav",
+          "source": "WAV/02. Kits/08. CR78 Kit/BD CR78 Standard Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 3,
+          "name": "K08 SD CR78 Lo",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/08 CR78 Kit/03 SD CR78 Lo Vinyl.wav",
+          "source": "WAV/02. Kits/08. CR78 Kit/SD CR78 Lo Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 4,
+          "name": "K08 SD CR78 Std",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/08 CR78 Kit/04 SD CR78 Standard Vinyl.wav",
+          "source": "WAV/02. Kits/08. CR78 Kit/SD CR78 Standard Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 5,
+          "name": "K08 RS CR78 Lo",
+          "tags": [
+            "RIMSHOT"
+          ],
+          "sample": "samples/Kits/08 CR78 Kit/05 Rim CR78 Lo Vinyl.wav",
+          "source": "WAV/02. Kits/08. CR78 Kit/Rim CR78 Lo Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 6,
+          "name": "K08 RS CR78 Std",
+          "tags": [
+            "RIMSHOT"
+          ],
+          "sample": "samples/Kits/08 CR78 Kit/06 Rim CR78 Standard Vinyl.wav",
+          "source": "WAV/02. Kits/08. CR78 Kit/Rim CR78 Standard Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 7,
+          "name": "K08 TM CR78 Bas",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/08 CR78 Kit/07 Tom CR78 Bass Vinyl.wav",
+          "source": "WAV/02. Kits/08. CR78 Kit/Tom CR78 Bass Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 8,
+          "name": "K08 CH CR78 Dri",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/08 CR78 Kit/08 HH CR78 Drive CH Vinyl.wav",
+          "source": "WAV/02. Kits/08. CR78 Kit/HH CR78 Drive CH Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 9,
+          "name": "K08 CH CR78 Std",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/08 CR78 Kit/09 HH CR78 Standard CH Vinyl.wav",
+          "source": "WAV/02. Kits/08. CR78 Kit/HH CR78 Standard CH Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 10,
+          "name": "K08 CH CR78 Tit",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/08 CR78 Kit/10 HH CR78 Tite CH Vinyl.wav",
+          "source": "WAV/02. Kits/08. CR78 Kit/HH CR78 Tite CH Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 11,
+          "name": "K08 OH CR78 Am",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/08 CR78 Kit/11 HH CR78 Amp Lite OH Vinyl.wav",
+          "source": "WAV/02. Kits/08. CR78 Kit/HH CR78 Amp Lite OH Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 12,
+          "name": "K08 OH CR78 Std",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/08 CR78 Kit/12 HH CR78 Standard OH Vinyl.wav",
+          "source": "WAV/02. Kits/08. CR78 Kit/HH CR78 Standard OH Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 13,
+          "name": "K08 CB CR78 Std",
+          "tags": [
+            "COWBELL"
+          ],
+          "sample": "samples/Kits/08 CR78 Kit/13 Cowbell CR78 Standard Vinyl.wav",
+          "source": "WAV/02. Kits/08. CR78 Kit/Cowbell CR78 Standard Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 14,
+          "name": "K08 BG CR78 1",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/08 CR78 Kit/14 Bongo CR78 Round Vinyl 01.wav",
+          "source": "WAV/02. Kits/08. CR78 Kit/Bongo CR78 Round Vinyl 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 15,
+          "name": "K08 BG CR78 3",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/08 CR78 Kit/15 Bongo CR78 Round Vinyl 03.wav",
+          "source": "WAV/02. Kits/08. CR78 Kit/Bongo CR78 Round Vinyl 03.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 16,
+          "name": "K08 BG CR78 2",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/08 CR78 Kit/16 Bongo CR78 Standard Vinyl 02.wav",
+          "source": "WAV/02. Kits/08. CR78 Kit/Bongo CR78 Standard Vinyl 02.wav",
+          "sfz_key": null
+        }
+      ]
+    },
+    {
+      "no": 9,
+      "name": "LM1 Standard Kit",
+      "sounds": [
+        {
+          "track": 1,
+          "name": "K09 BD LM1 St 3",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/09 LM1 Standard Kit/01 BD LM1 Standard Vinyl 03.wav",
+          "source": "WAV/02. Kits/09. LM1 Standard Kit/BD LM1 Standard Vinyl 03.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 2,
+          "name": "K09 SD LM1 St 1",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/09 LM1 Standard Kit/02 SD LM1 Standard Vinyl 01.wav",
+          "source": "WAV/02. Kits/09. LM1 Standard Kit/SD LM1 Standard Vinyl 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 3,
+          "name": "K09 SD LM1 St 2",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/09 LM1 Standard Kit/03 SD LM1 Standard Vinyl 02.wav",
+          "source": "WAV/02. Kits/09. LM1 Standard Kit/SD LM1 Standard Vinyl 02.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 4,
+          "name": "K09 CP LM1 St 2",
+          "tags": [
+            "CLAP"
+          ],
+          "sample": "samples/Kits/09 LM1 Standard Kit/04 Clap LM1 Standard Vinyl 02.wav",
+          "source": "WAV/02. Kits/09. LM1 Standard Kit/Clap LM1 Standard Vinyl 02.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 5,
+          "name": "K09 CP LM1 St 3",
+          "tags": [
+            "CLAP"
+          ],
+          "sample": "samples/Kits/09 LM1 Standard Kit/05 Clap LM1 Standard Vinyl 03.wav",
+          "source": "WAV/02. Kits/09. LM1 Standard Kit/Clap LM1 Standard Vinyl 03.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 6,
+          "name": "K09 RS LM1 St 1",
+          "tags": [
+            "RIMSHOT"
+          ],
+          "sample": "samples/Kits/09 LM1 Standard Kit/06 Rim LM1 Standard Vinyl 01.wav",
+          "source": "WAV/02. Kits/09. LM1 Standard Kit/Rim LM1 Standard Vinyl 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 7,
+          "name": "K09 TM LM1 St 2",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/09 LM1 Standard Kit/07 Tom LM1 Standard Vinyl 02.wav",
+          "source": "WAV/02. Kits/09. LM1 Standard Kit/Tom LM1 Standard Vinyl 02.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 8,
+          "name": "K09 TM LM1 St 3",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/09 LM1 Standard Kit/08 Tom LM1 Standard Vinyl 03.wav",
+          "source": "WAV/02. Kits/09. LM1 Standard Kit/Tom LM1 Standard Vinyl 03.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 9,
+          "name": "K09 TM LM1 St 5",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/09 LM1 Standard Kit/09 Tom LM1 Standard Vinyl 05.wav",
+          "source": "WAV/02. Kits/09. LM1 Standard Kit/Tom LM1 Standard Vinyl 05.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 10,
+          "name": "K09 CH LM1 Dust",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/09 LM1 Standard Kit/10 HH LM1 Dust CH Vinyl.wav",
+          "source": "WAV/02. Kits/09. LM1 Standard Kit/HH LM1 Dust CH Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 11,
+          "name": "K09 OH LM1 Dust",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/09 LM1 Standard Kit/11 HH LM1 Dust OH Vinyl.wav",
+          "source": "WAV/02. Kits/09. LM1 Standard Kit/HH LM1 Dust OH Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 12,
+          "name": "K09 CB LM1 Std",
+          "tags": [
+            "COWBELL"
+          ],
+          "sample": "samples/Kits/09 LM1 Standard Kit/12 Cowbell LM1 Standard Vinyl.wav",
+          "source": "WAV/02. Kits/09. LM1 Standard Kit/Cowbell LM1 Standard Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 13,
+          "name": "K09 CG LM1 St 4",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/09 LM1 Standard Kit/13 Conga LM1 Standard Vinyl 04.wav",
+          "source": "WAV/02. Kits/09. LM1 Standard Kit/Conga LM1 Standard Vinyl 04.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 14,
+          "name": "K09 CG LM1 St 5",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/09 LM1 Standard Kit/14 Conga LM1 Standard Vinyl 05.wav",
+          "source": "WAV/02. Kits/09. LM1 Standard Kit/Conga LM1 Standard Vinyl 05.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 15,
+          "name": "K09 CA LM1 St 3",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/09 LM1 Standard Kit/15 Cabasa LM1 Standard Vinyl 03.wav",
+          "source": "WAV/02. Kits/09. LM1 Standard Kit/Cabasa LM1 Standard Vinyl 03.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 16,
+          "name": "K09 TB LM1 St 2",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/09 LM1 Standard Kit/16 Tamb LM1 Standard Vinyl 02.wav",
+          "source": "WAV/02. Kits/09. LM1 Standard Kit/Tamb LM1 Standard Vinyl 02.wav",
+          "sfz_key": null
+        }
+      ]
+    },
+    {
+      "no": 10,
+      "name": "LM1 FX Kit",
+      "sounds": [
+        {
+          "track": 1,
+          "name": "K10 BD DDD1 Vb",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/10 LM1 FX Kit/01 BD DDD1 Verb Vinyl.wav",
+          "source": "WAV/02. Kits/10. LM1 FX Kit/BD DDD1 Verb Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 2,
+          "name": "K10 BD LM1 Vb",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/10 LM1 FX Kit/02 BD LM1 Verb Hall Vinyl.wav",
+          "source": "WAV/02. Kits/10. LM1 FX Kit/BD LM1 Verb Hall Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 3,
+          "name": "K10 SD LM1 Vb",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/10 LM1 FX Kit/03 SD LM1 Verb Dark Vinyl.wav",
+          "source": "WAV/02. Kits/10. LM1 FX Kit/SD LM1 Verb Dark Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 4,
+          "name": "K10 SD LM1 Vb2",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/10 LM1 FX Kit/04 SD LM1 Verb Slap Vinyl.wav",
+          "source": "WAV/02. Kits/10. LM1 FX Kit/SD LM1 Verb Slap Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 5,
+          "name": "K10 CP LM1 Vb",
+          "tags": [
+            "CLAP"
+          ],
+          "sample": "samples/Kits/10 LM1 FX Kit/05 Clap LM1 Verb Vinyl.wav",
+          "source": "WAV/02. Kits/10. LM1 FX Kit/Clap LM1 Verb Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 6,
+          "name": "K10 RS LM1 Vb",
+          "tags": [
+            "RIMSHOT"
+          ],
+          "sample": "samples/Kits/10 LM1 FX Kit/06 Rim LM1 Verb Slap Vinyl.wav",
+          "source": "WAV/02. Kits/10. LM1 FX Kit/Rim LM1 Verb Slap Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 7,
+          "name": "K10 TM LM1 Dl",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/10 LM1 FX Kit/07 Tom LM1 Delay Flange Vinyl.wav",
+          "source": "WAV/02. Kits/10. LM1 FX Kit/Tom LM1 Delay Flange Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 8,
+          "name": "K10 CH LM1 Vb",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/10 LM1 FX Kit/08 HH LM1 Verb CH Vinyl.wav",
+          "source": "WAV/02. Kits/10. LM1 FX Kit/HH LM1 Verb CH Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 9,
+          "name": "K10 CH LM1 Vb2",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/10 LM1 FX Kit/09 HH LM1 Verb Short CH Vinyl.wav",
+          "source": "WAV/02. Kits/10. LM1 FX Kit/HH LM1 Verb Short CH Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 10,
+          "name": "K10 OH LM1 Cr",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/10 LM1 FX Kit/10 HH LM1 Crush Delay OH Vinyl.wav",
+          "source": "WAV/02. Kits/10. LM1 FX Kit/HH LM1 Crush Delay OH Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 11,
+          "name": "K10 CB LM1 Me",
+          "tags": [
+            "COWBELL"
+          ],
+          "sample": "samples/Kits/10 LM1 FX Kit/11 Cowbell LM1 Mech Delay Vinyl.wav",
+          "source": "WAV/02. Kits/10. LM1 FX Kit/Cowbell LM1 Mech Delay Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 12,
+          "name": "K10 CB LM1 Vb",
+          "tags": [
+            "COWBELL"
+          ],
+          "sample": "samples/Kits/10 LM1 FX Kit/12 Cowbell LM1 Verb Delay Vinyl.wav",
+          "source": "WAV/02. Kits/10. LM1 FX Kit/Cowbell LM1 Verb Delay Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 13,
+          "name": "K10 CB LM1 Vb2",
+          "tags": [
+            "COWBELL"
+          ],
+          "sample": "samples/Kits/10 LM1 FX Kit/13 Cowbell LM1 Verb Hall Vinyl.wav",
+          "source": "WAV/02. Kits/10. LM1 FX Kit/Cowbell LM1 Verb Hall Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 14,
+          "name": "K10 CG LM1 Va 1",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/10 LM1 FX Kit/14 Conga LM1 Vari Slide Vinyl 01.wav",
+          "source": "WAV/02. Kits/10. LM1 FX Kit/Conga LM1 Vari Slide Vinyl 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 15,
+          "name": "K10 CA LM1 Dly",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/10 LM1 FX Kit/15 Cabasa LM1 Delay Vinyl.wav",
+          "source": "WAV/02. Kits/10. LM1 FX Kit/Cabasa LM1 Delay Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 16,
+          "name": "K10 TB LM1 Vb",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/10 LM1 FX Kit/16 Tamb LM1 Verb Flutter Vinyl.wav",
+          "source": "WAV/02. Kits/10. LM1 FX Kit/Tamb LM1 Verb Flutter Vinyl.wav",
+          "sfz_key": null
+        }
+      ]
+    },
+    {
+      "no": 11,
+      "name": "Lindrum Kit",
+      "sounds": [
+        {
+          "track": 1,
+          "name": "K11 BD Lind Dar",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/11 Lindrum Kit/01 BD Lindrum Dark Vinyl.wav",
+          "source": "WAV/02. Kits/11. Lindrum Kit/BD Lindrum Dark Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 2,
+          "name": "K11 BD Lind Hi",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/11 Lindrum Kit/02 BD Lindrum Hi Vinyl.wav",
+          "source": "WAV/02. Kits/11. Lindrum Kit/BD Lindrum Hi Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 3,
+          "name": "K11 BD Lind Std",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/11 Lindrum Kit/03 BD Lindrum Standard Vinyl.wav",
+          "source": "WAV/02. Kits/11. Lindrum Kit/BD Lindrum Standard Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 4,
+          "name": "K11 SD Lind Sht",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/11 Lindrum Kit/04 SD Lindrum Short Vinyl.wav",
+          "source": "WAV/02. Kits/11. Lindrum Kit/SD Lindrum Short Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 5,
+          "name": "K11 SD Lind Std",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/11 Lindrum Kit/05 SD Lindrum Standard Vinyl.wav",
+          "source": "WAV/02. Kits/11. Lindrum Kit/SD Lindrum Standard Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 6,
+          "name": "K11 CP Lind Std",
+          "tags": [
+            "CLAP"
+          ],
+          "sample": "samples/Kits/11 Lindrum Kit/06 Clap Lindrum Standard Vinyl.wav",
+          "source": "WAV/02. Kits/11. Lindrum Kit/Clap Lindrum Standard Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 7,
+          "name": "K11 RS Lin St 2",
+          "tags": [
+            "RIMSHOT"
+          ],
+          "sample": "samples/Kits/11 Lindrum Kit/07 Rim Lindrum Standard Vinyl 02.wav",
+          "source": "WAV/02. Kits/11. Lindrum Kit/Rim Lindrum Standard Vinyl 02.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 8,
+          "name": "K11 TM Lin St 1",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/11 Lindrum Kit/08 Tom Lindrum Standard Vinyl 01.wav",
+          "source": "WAV/02. Kits/11. Lindrum Kit/Tom Lindrum Standard Vinyl 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 9,
+          "name": "K11 TM Lin St 4",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/11 Lindrum Kit/09 Tom Lindrum Standard Vinyl 04.wav",
+          "source": "WAV/02. Kits/11. Lindrum Kit/Tom Lindrum Standard Vinyl 04.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 10,
+          "name": "K11 CH Lind Std",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/11 Lindrum Kit/10 HH Lindrum Standard CH Vinyl.wav",
+          "source": "WAV/02. Kits/11. Lindrum Kit/HH Lindrum Standard CH Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 11,
+          "name": "K11 OH Lind Std",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/11 Lindrum Kit/11 HH Lindrum Standard OH Vinyl.wav",
+          "source": "WAV/02. Kits/11. Lindrum Kit/HH Lindrum Standard OH Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 12,
+          "name": "K11 RD Lind Std",
+          "tags": [
+            "CYMBAL"
+          ],
+          "sample": "samples/Kits/11 Lindrum Kit/12 Ride Lindrum Standard Vinyl.wav",
+          "source": "WAV/02. Kits/11. Lindrum Kit/Ride Lindrum Standard Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 13,
+          "name": "K11 CB Lind Dus",
+          "tags": [
+            "COWBELL"
+          ],
+          "sample": "samples/Kits/11 Lindrum Kit/13 Cowbell Lindrum Dust Vinyl.wav",
+          "source": "WAV/02. Kits/11. Lindrum Kit/Cowbell Lindrum Dust Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 14,
+          "name": "K11 CA Lin St 1",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/11 Lindrum Kit/14 Cabasa Lindrum Standard Vinyl 01.wav",
+          "source": "WAV/02. Kits/11. Lindrum Kit/Cabasa Lindrum Standard Vinyl 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 15,
+          "name": "K11 CA Lin St 2",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/11 Lindrum Kit/15 Cabasa Lindrum Standard Vinyl 02.wav",
+          "source": "WAV/02. Kits/11. Lindrum Kit/Cabasa Lindrum Standard Vinyl 02.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 16,
+          "name": "K11 TB Lin St 2",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/11 Lindrum Kit/16 Tamb Lindrum Standard Vinyl 02.wav",
+          "source": "WAV/02. Kits/11. Lindrum Kit/Tamb Lindrum Standard Vinyl 02.wav",
+          "sfz_key": null
+        }
+      ]
+    },
+    {
+      "no": 12,
+      "name": "Hellulator Kit",
+      "sounds": [
+        {
+          "track": 1,
+          "name": "K12 BD Dr Vb Ha",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/12 Hellulator Kit/01 BD Drumulator Verb Hall Vinyl.wav",
+          "source": "WAV/02. Kits/12. Hellulator Kit/BD Drumulator Verb Hall Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 2,
+          "name": "K12 BD Dr Vb Sc",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/12 Hellulator Kit/02 BD Drumulator Verb Scatter Crackle Vinyl.wav",
+          "source": "WAV/02. Kits/12. Hellulator Kit/BD Drumulator Verb Scatter Crackle Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 3,
+          "name": "K12 BD Dr Vb S2",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/12 Hellulator Kit/03 BD Drumulator Verb Scatter Vinyl.wav",
+          "source": "WAV/02. Kits/12. Hellulator Kit/BD Drumulator Verb Scatter Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 4,
+          "name": "K12 SD Drmu Lo",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/12 Hellulator Kit/04 SD Drumulator Lo Vinyl.wav",
+          "source": "WAV/02. Kits/12. Hellulator Kit/SD Drumulator Lo Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 5,
+          "name": "K12 SD Drmu Std",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/12 Hellulator Kit/05 SD Drumulator Standard Vinyl.wav",
+          "source": "WAV/02. Kits/12. Hellulator Kit/SD Drumulator Standard Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 6,
+          "name": "K12 SD Drmu Vb",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/12 Hellulator Kit/06 SD Drumulator Verb Vinyl.wav",
+          "source": "WAV/02. Kits/12. Hellulator Kit/SD Drumulator Verb Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 7,
+          "name": "K12 CP Drmu Std",
+          "tags": [
+            "CLAP"
+          ],
+          "sample": "samples/Kits/12 Hellulator Kit/07 Clap Drumulator Standard Vinyl.wav",
+          "source": "WAV/02. Kits/12. Hellulator Kit/Clap Drumulator Standard Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 8,
+          "name": "K12 RS Dr Sl Pi",
+          "tags": [
+            "RIMSHOT"
+          ],
+          "sample": "samples/Kits/12 Hellulator Kit/08 Rim Drumulator Slap Pitched Vinyl.wav",
+          "source": "WAV/02. Kits/12. Hellulator Kit/Rim Drumulator Slap Pitched Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 9,
+          "name": "K12 RS Drmu Std",
+          "tags": [
+            "RIMSHOT"
+          ],
+          "sample": "samples/Kits/12 Hellulator Kit/09 Rim Drumulator Standard Vinyl.wav",
+          "source": "WAV/02. Kits/12. Hellulator Kit/Rim Drumulator Standard Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 10,
+          "name": "K12 TM Dr Ha 1",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/12 Hellulator Kit/10 Tom Drumulator Hard Verb Vinyl 01.wav",
+          "source": "WAV/02. Kits/12. Hellulator Kit/Tom Drumulator Hard Verb Vinyl 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 11,
+          "name": "K12 TM Dr Ha 2",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/12 Hellulator Kit/11 Tom Drumulator Hard Verb Vinyl 02.wav",
+          "source": "WAV/02. Kits/12. Hellulator Kit/Tom Drumulator Hard Verb Vinyl 02.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 12,
+          "name": "K12 CH Drmu Std",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/12 Hellulator Kit/12 HH Drumulator Standard CH Vinyl.wav",
+          "source": "WAV/02. Kits/12. Hellulator Kit/HH Drumulator Standard CH Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 13,
+          "name": "K12 OH Drmu Std",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/12 Hellulator Kit/13 HH Drumulator Standard OH Vinyl.wav",
+          "source": "WAV/02. Kits/12. Hellulator Kit/HH Drumulator Standard OH Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 14,
+          "name": "K12 CY Drmu Std",
+          "tags": [
+            "CYMBAL"
+          ],
+          "sample": "samples/Kits/12 Hellulator Kit/14 Cymbal Drumulator Standard Vinyl.wav",
+          "source": "WAV/02. Kits/12. Hellulator Kit/Cymbal Drumulator Standard Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 15,
+          "name": "K12 CB Drmu Vb",
+          "tags": [
+            "COWBELL"
+          ],
+          "sample": "samples/Kits/12 Hellulator Kit/15 Cowbell Drumulator Verb Vinyl.wav",
+          "source": "WAV/02. Kits/12. Hellulator Kit/Cowbell Drumulator Verb Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 16,
+          "name": "K12 CL Drmu Std",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/12 Hellulator Kit/16 Clave Drumulator Standard Vinyl.wav",
+          "source": "WAV/02. Kits/12. Hellulator Kit/Clave Drumulator Standard Vinyl.wav",
+          "sfz_key": null
+        }
+      ]
+    },
+    {
+      "no": 13,
+      "name": "DMX FX Kit",
+      "sounds": [
+        {
+          "track": 1,
+          "name": "K13 BD DMX Std",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/13 DMX FX Kit/01 BD DMX Standard Vinyl.wav",
+          "source": "WAV/02. Kits/13. DMX FX Kit/BD DMX Standard Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 2,
+          "name": "K13 BD DMX Vb",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/13 DMX FX Kit/02 BD DMX Verb Scatter Vinyl.wav",
+          "source": "WAV/02. Kits/13. DMX FX Kit/BD DMX Verb Scatter Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 3,
+          "name": "K13 SD DMX Harm",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/13 DMX FX Kit/03 SD DMX Harmonize Vinyl.wav",
+          "source": "WAV/02. Kits/13. DMX FX Kit/SD DMX Harmonize Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 4,
+          "name": "K13 SD DMX Vb",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/13 DMX FX Kit/04 SD DMX Verb Vinyl.wav",
+          "source": "WAV/02. Kits/13. DMX FX Kit/SD DMX Verb Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 5,
+          "name": "K13 CP DMX Vb",
+          "tags": [
+            "CLAP"
+          ],
+          "sample": "samples/Kits/13 DMX FX Kit/05 Clap DMX Verb Vinyl.wav",
+          "source": "WAV/02. Kits/13. DMX FX Kit/Clap DMX Verb Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 6,
+          "name": "K13 TM DMX Ph 2",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/13 DMX FX Kit/06 Tom DMX Phase Verb Vinyl 02.wav",
+          "source": "WAV/02. Kits/13. DMX FX Kit/Tom DMX Phase Verb Vinyl 02.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 7,
+          "name": "K13 TM DMX Ph 3",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/13 DMX FX Kit/07 Tom DMX Phase Verb Vinyl 03.wav",
+          "source": "WAV/02. Kits/13. DMX FX Kit/Tom DMX Phase Verb Vinyl 03.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 8,
+          "name": "K13 TM DMX Ph 4",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/13 DMX FX Kit/08 Tom DMX Phase Verb Vinyl 04.wav",
+          "source": "WAV/02. Kits/13. DMX FX Kit/Tom DMX Phase Verb Vinyl 04.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 9,
+          "name": "K13 TM DMX Ph 5",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/13 DMX FX Kit/09 Tom DMX Phase Verb Vinyl 05.wav",
+          "source": "WAV/02. Kits/13. DMX FX Kit/Tom DMX Phase Verb Vinyl 05.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 10,
+          "name": "K13 CH DMX Sl 1",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/13 DMX FX Kit/10 HH DMX Slap Wide CH Vinyl 01.wav",
+          "source": "WAV/02. Kits/13. DMX FX Kit/HH DMX Slap Wide CH Vinyl 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 11,
+          "name": "K13 CH DMX Sl 2",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/13 DMX FX Kit/11 HH DMX Slap Wide CH Vinyl 02.wav",
+          "source": "WAV/02. Kits/13. DMX FX Kit/HH DMX Slap Wide CH Vinyl 02.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 12,
+          "name": "K13 CH DMX Tamb",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/13 DMX FX Kit/12 HH DMX Tambo CH Vinyl.wav",
+          "source": "WAV/02. Kits/13. DMX FX Kit/HH DMX Tambo CH Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 13,
+          "name": "K13 OH DMX Va",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/13 DMX FX Kit/13 HH DMX Vari Bend OH Vinyl.wav",
+          "source": "WAV/02. Kits/13. DMX FX Kit/HH DMX Vari Bend OH Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 14,
+          "name": "K13 RD DMX Va",
+          "tags": [
+            "CYMBAL"
+          ],
+          "sample": "samples/Kits/13 DMX FX Kit/14 Ride DMX Vari Lo Vinyl.wav",
+          "source": "WAV/02. Kits/13. DMX FX Kit/Ride DMX Vari Lo Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 15,
+          "name": "K13 SH DMX Std",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/13 DMX FX Kit/15 Shaker DMX Standard Vinyl.wav",
+          "source": "WAV/02. Kits/13. DMX FX Kit/Shaker DMX Standard Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 16,
+          "name": "K13 TB DMX St 2",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/13 DMX FX Kit/16 Tamb DMX Standard Vinyl 02.wav",
+          "source": "WAV/02. Kits/13. DMX FX Kit/Tamb DMX Standard Vinyl 02.wav",
+          "sfz_key": null
+        }
+      ]
+    },
+    {
+      "no": 14,
+      "name": "DDD1 Kit",
+      "sounds": [
+        {
+          "track": 1,
+          "name": "K14 BD DDD1 Std",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/14 DDD1 Kit/01 BD DDD1 Standard Vinyl.wav",
+          "source": "WAV/02. Kits/14. DDD1 Kit/BD DDD1 Standard Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 2,
+          "name": "K14 SD DDD1 St",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/14 DDD1 Kit/02 SD DDD1 Standard Long Vinyl.wav",
+          "source": "WAV/02. Kits/14. DDD1 Kit/SD DDD1 Standard Long Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 3,
+          "name": "K14 SD DDD1 St2",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/14 DDD1 Kit/03 SD DDD1 Standard Short Vinyl.wav",
+          "source": "WAV/02. Kits/14. DDD1 Kit/SD DDD1 Standard Short Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 4,
+          "name": "K14 CP DDD1 Std",
+          "tags": [
+            "CLAP"
+          ],
+          "sample": "samples/Kits/14 DDD1 Kit/04 Clap DDD1 Standard Vinyl.wav",
+          "source": "WAV/02. Kits/14. DDD1 Kit/Clap DDD1 Standard Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 5,
+          "name": "K14 RS DDD1 1",
+          "tags": [
+            "RIMSHOT"
+          ],
+          "sample": "samples/Kits/14 DDD1 Kit/05 Rim DDD1 Standard Vinyl 01.wav",
+          "source": "WAV/02. Kits/14. DDD1 Kit/Rim DDD1 Standard Vinyl 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 6,
+          "name": "K14 TM DDD1 1",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/14 DDD1 Kit/06 Tom DDD1 Standard Vinyl 01.wav",
+          "source": "WAV/02. Kits/14. DDD1 Kit/Tom DDD1 Standard Vinyl 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 7,
+          "name": "K14 TM DDD1 2",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/14 DDD1 Kit/07 Tom DDD1 Standard Vinyl 02.wav",
+          "source": "WAV/02. Kits/14. DDD1 Kit/Tom DDD1 Standard Vinyl 02.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 8,
+          "name": "K14 TM DDD1 3",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/14 DDD1 Kit/08 Tom DDD1 Standard Vinyl 03.wav",
+          "source": "WAV/02. Kits/14. DDD1 Kit/Tom DDD1 Standard Vinyl 03.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 9,
+          "name": "K14 CH DDD1 Va",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/14 DDD1 Kit/09 HH DDD1 Vari Hi CH Vinyl.wav",
+          "source": "WAV/02. Kits/14. DDD1 Kit/HH DDD1 Vari Hi CH Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 10,
+          "name": "K14 OH DDD1 Smo",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/14 DDD1 Kit/10 HH DDD1 Smooth OH Vinyl.wav",
+          "source": "WAV/02. Kits/14. DDD1 Kit/HH DDD1 Smooth OH Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 11,
+          "name": "K14 CL DDD1 Std",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/14 DDD1 Kit/11 Clave DDD1 Standard Vinyl.wav",
+          "source": "WAV/02. Kits/14. DDD1 Kit/Clave DDD1 Standard Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 12,
+          "name": "K14 CA DDD1 Lt",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/14 DDD1 Kit/12 Cabasa DDD1 Lite Vinyl.wav",
+          "source": "WAV/02. Kits/14. DDD1 Kit/Cabasa DDD1 Lite Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 13,
+          "name": "K14 TR DDD1 Mut",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/14 DDD1 Kit/13 Triangle DDD1 Mute Vinyl.wav",
+          "source": "WAV/02. Kits/14. DDD1 Kit/Triangle DDD1 Mute Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 14,
+          "name": "K14 TR DDD1 Ope",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/14 DDD1 Kit/14 Triangle DDD1 Open Vinyl.wav",
+          "source": "WAV/02. Kits/14. DDD1 Kit/Triangle DDD1 Open Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 15,
+          "name": "K14 GU DDD1 St",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/14 DDD1 Kit/15 Guiro DDD1 Standard Long Vinyl.wav",
+          "source": "WAV/02. Kits/14. DDD1 Kit/Guiro DDD1 Standard Long Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 16,
+          "name": "K14 GU DDD1 St2",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/14 DDD1 Kit/16 Guiro DDD1 Standard Short Vinyl.wav",
+          "source": "WAV/02. Kits/14. DDD1 Kit/Guiro DDD1 Standard Short Vinyl.wav",
+          "sfz_key": null
+        }
+      ]
+    },
+    {
+      "no": 15,
+      "name": "Sub Nouveau Kit",
+      "sounds": [
+        {
+          "track": 1,
+          "name": "K15 BD 808 Va 2",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/15 Sub Nouveau Kit/01 BD 808 Vari Vinyl 02.wav",
+          "source": "WAV/02. Kits/15. Sub Nouveau Kit/BD 808 Vari Vinyl 02.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 2,
+          "name": "K15 BD Pe Su Co",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/15 Sub Nouveau Kit/02 BD Perkons Sub Color Vinyl.wav",
+          "source": "WAV/02. Kits/15. Sub Nouveau Kit/BD Perkons Sub Color Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 3,
+          "name": "K15 BD Pe Su De",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/15 Sub Nouveau Kit/03 BD Perkons Sub Deep Vinyl.wav",
+          "source": "WAV/02. Kits/15. Sub Nouveau Kit/BD Perkons Sub Deep Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 4,
+          "name": "K15 CP Mn Sn 1",
+          "tags": [
+            "CLAP"
+          ],
+          "sample": "samples/Kits/15 Sub Nouveau Kit/04 Clap Monomachine Snap Hard Vinyl 01.wav",
+          "source": "WAV/02. Kits/15. Sub Nouveau Kit/Clap Monomachine Snap Hard Vinyl 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 5,
+          "name": "K15 RS MD Sof 2",
+          "tags": [
+            "RIMSHOT"
+          ],
+          "sample": "samples/Kits/15 Sub Nouveau Kit/05 Rim Machinedrum Soft Vinyl 02.wav",
+          "source": "WAV/02. Kits/15. Sub Nouveau Kit/Rim Machinedrum Soft Vinyl 02.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 6,
+          "name": "K15 RS RX5 Da 1",
+          "tags": [
+            "RIMSHOT"
+          ],
+          "sample": "samples/Kits/15 Sub Nouveau Kit/06 Rim RX5 Dark Vinyl 01.wav",
+          "source": "WAV/02. Kits/15. Sub Nouveau Kit/Rim RX5 Dark Vinyl 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 7,
+          "name": "K15 TM 808 St 1",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/15 Sub Nouveau Kit/07 Tom 808 Standard Vinyl 01.wav",
+          "source": "WAV/02. Kits/15. Sub Nouveau Kit/Tom 808 Standard Vinyl 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 8,
+          "name": "K15 TM 808 St 2",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/15 Sub Nouveau Kit/08 Tom 808 Standard Vinyl 02.wav",
+          "source": "WAV/02. Kits/15. Sub Nouveau Kit/Tom 808 Standard Vinyl 02.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 9,
+          "name": "K15 TM 808 St 3",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/15 Sub Nouveau Kit/09 Tom 808 Standard Vinyl 03.wav",
+          "source": "WAV/02. Kits/15. Sub Nouveau Kit/Tom 808 Standard Vinyl 03.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 10,
+          "name": "K15 CH Per Lt 1",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/15 Sub Nouveau Kit/10 HH Perkons Lite CH Vinyl 01.wav",
+          "source": "WAV/02. Kits/15. Sub Nouveau Kit/HH Perkons Lite CH Vinyl 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 11,
+          "name": "K15 CH Per Lt 2",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/15 Sub Nouveau Kit/11 HH Perkons Lite CH Vinyl 02.wav",
+          "source": "WAV/02. Kits/15. Sub Nouveau Kit/HH Perkons Lite CH Vinyl 02.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 12,
+          "name": "K15 OH 808 Cr",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/15 Sub Nouveau Kit/12 HH 808 Crunch OH Vinyl.wav",
+          "source": "WAV/02. Kits/15. Sub Nouveau Kit/HH 808 Crunch OH Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 13,
+          "name": "K15 OH MPC1 1",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/15 Sub Nouveau Kit/13 HH MPC1 Vari Lo OH Vinyl 01.wav",
+          "source": "WAV/02. Kits/15. Sub Nouveau Kit/HH MPC1 Vari Lo OH Vinyl 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 14,
+          "name": "K15 OH VD Whoos",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/15 Sub Nouveau Kit/14 HH VD Whoosh OH Vinyl.wav",
+          "source": "WAV/02. Kits/15. Sub Nouveau Kit/HH VD Whoosh OH Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 15,
+          "name": "K15 RD Dr Va Be",
+          "tags": [
+            "CYMBAL"
+          ],
+          "sample": "samples/Kits/15 Sub Nouveau Kit/15 Ride Drumulator Vari Bend Vinyl.wav",
+          "source": "WAV/02. Kits/15. Sub Nouveau Kit/Ride Drumulator Vari Bend Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 16,
+          "name": "K15 TB DDD1 St",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/15 Sub Nouveau Kit/16 Tamb DDD1 Standard Bell Vinyl.wav",
+          "source": "WAV/02. Kits/15. Sub Nouveau Kit/Tamb DDD1 Standard Bell Vinyl.wav",
+          "sfz_key": null
+        }
+      ]
+    },
+    {
+      "no": 16,
+      "name": "Laser Kit",
+      "sounds": [
+        {
+          "track": 1,
+          "name": "K16 BD 909 He 2",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/16 Laser Kit/01 BD 909 Heat Vinyl 02.wav",
+          "source": "WAV/02. Kits/16. Laser Kit/BD 909 Heat Vinyl 02.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 2,
+          "name": "K16 BD Lanc Crk",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/16 Laser Kit/02 BD Lancet Crackle Vinyl.wav",
+          "source": "WAV/02. Kits/16. Laser Kit/BD Lancet Crackle Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 3,
+          "name": "K16 SD 606 Fl 3",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/16 Laser Kit/03 SD 606 Flange Vinyl 03.wav",
+          "source": "WAV/02. Kits/16. Laser Kit/SD 606 Flange Vinyl 03.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 4,
+          "name": "K16 CP 505 Fl 2",
+          "tags": [
+            "CLAP"
+          ],
+          "sample": "samples/Kits/16 Laser Kit/04 Clap 505 Flange Vinyl 02.wav",
+          "source": "WAV/02. Kits/16. Laser Kit/Clap 505 Flange Vinyl 02.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 5,
+          "name": "K16 RS Mod Skin",
+          "tags": [
+            "RIMSHOT"
+          ],
+          "sample": "samples/Kits/16 Laser Kit/05 Rim Modular Skin Vinyl.wav",
+          "source": "WAV/02. Kits/16. Laser Kit/Rim Modular Skin Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 6,
+          "name": "K16 TM DMX Ph 1",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/16 Laser Kit/06 Tom DMX Phase Verb Vinyl 01.wav",
+          "source": "WAV/02. Kits/16. Laser Kit/Tom DMX Phase Verb Vinyl 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 7,
+          "name": "K16 TM Mod Synt",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/16 Laser Kit/07 Tom Modular Synth Vinyl.wav",
+          "source": "WAV/02. Kits/16. Laser Kit/Tom Modular Synth Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 8,
+          "name": "K16 CH We Va Hi",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/16 Laser Kit/08 HH Wendel Vari Hi CH Vinyl.wav",
+          "source": "WAV/02. Kits/16. Laser Kit/HH Wendel Vari Hi CH Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 9,
+          "name": "K16 OH DMX Std",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/16 Laser Kit/09 HH DMX Standard OH Vinyl.wav",
+          "source": "WAV/02. Kits/16. Laser Kit/HH DMX Standard OH Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 10,
+          "name": "K16 OH Rh Di Hi",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/16 Laser Kit/10 HH Rhythm Dirt Hi OH Vinyl.wav",
+          "source": "WAV/02. Kits/16. Laser Kit/HH Rhythm Dirt Hi OH Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 11,
+          "name": "K16 CY 606 Va",
+          "tags": [
+            "CYMBAL"
+          ],
+          "sample": "samples/Kits/16 Laser Kit/11 Cymbal 606 Vari Twist Vinyl.wav",
+          "source": "WAV/02. Kits/16. Laser Kit/Cymbal 606 Vari Twist Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 12,
+          "name": "K16 CB 626 Dl",
+          "tags": [
+            "COWBELL"
+          ],
+          "sample": "samples/Kits/16 Laser Kit/12 Cowbell 626 Delay Dive Vinyl.wav",
+          "source": "WAV/02. Kits/16. Laser Kit/Cowbell 626 Delay Dive Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 13,
+          "name": "K16 CB 626 Dl2",
+          "tags": [
+            "COWBELL"
+          ],
+          "sample": "samples/Kits/16 Laser Kit/13 Cowbell 626 Delay Verb Vinyl.wav",
+          "source": "WAV/02. Kits/16. Laser Kit/Cowbell 626 Delay Verb Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 14,
+          "name": "K16 CL Bo Vb Dl",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/16 Laser Kit/14 Clave Bohm Verb Delay Vinyl.wav",
+          "source": "WAV/02. Kits/16. Laser Kit/Clave Bohm Verb Delay Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 15,
+          "name": "K16 SM Mod Zap",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/16 Laser Kit/15 Smack Modular Zap Vinyl.wav",
+          "source": "WAV/02. Kits/16. Laser Kit/Smack Modular Zap Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 16,
+          "name": "K16 FX Drag 02",
+          "tags": [
+            "SOUND FX"
+          ],
+          "sample": "samples/Kits/16 Laser Kit/16 FX Drag Vinyl 02.wav",
+          "source": "WAV/02. Kits/16. Laser Kit/FX Drag Vinyl 02.wav",
+          "sfz_key": null
+        }
+      ]
+    },
+    {
+      "no": 17,
+      "name": "Modern Heat Kit",
+      "sounds": [
+        {
+          "track": 1,
+          "name": "K17 BD LXR Lo",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/17 Modern Heat Kit/01 BD LXR Lo Vinyl.wav",
+          "source": "WAV/02. Kits/17. Modern Heat Kit/BD LXR Lo Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 2,
+          "name": "K17 BD Xbas TVa",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/17 Modern Heat Kit/02 BD Xbase Tone Vari Vinyl.wav",
+          "source": "WAV/02. Kits/17. Modern Heat Kit/BD Xbase Tone Vari Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 3,
+          "name": "K17 SD LXR Sh",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/17 Modern Heat Kit/03 SD LXR Sharp Bright Vinyl.wav",
+          "source": "WAV/02. Kits/17. Modern Heat Kit/SD LXR Sharp Bright Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 4,
+          "name": "K17 SD Perk Nz",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/17 Modern Heat Kit/04 SD Perkons Noise Vinyl.wav",
+          "source": "WAV/02. Kits/17. Modern Heat Kit/SD Perkons Noise Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 5,
+          "name": "K17 CP LXR Nz",
+          "tags": [
+            "CLAP"
+          ],
+          "sample": "samples/Kits/17 Modern Heat Kit/05 Clap LXR Noise Dark Vinyl.wav",
+          "source": "WAV/02. Kits/17. Modern Heat Kit/Clap LXR Noise Dark Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 6,
+          "name": "K17 CP MD Std",
+          "tags": [
+            "CLAP"
+          ],
+          "sample": "samples/Kits/17 Modern Heat Kit/06 Clap Machinedrum Standard Vinyl.wav",
+          "source": "WAV/02. Kits/17. Modern Heat Kit/Clap Machinedrum Standard Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 7,
+          "name": "K17 TM LXR Be 1",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/17 Modern Heat Kit/07 Tom LXR Bend Bass Vinyl 01.wav",
+          "source": "WAV/02. Kits/17. Modern Heat Kit/Tom LXR Bend Bass Vinyl 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 8,
+          "name": "K17 TM LXR Be 2",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/17 Modern Heat Kit/08 Tom LXR Bend Bass Vinyl 02.wav",
+          "source": "WAV/02. Kits/17. Modern Heat Kit/Tom LXR Bend Bass Vinyl 02.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 9,
+          "name": "K17 TM LXR Be 3",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/17 Modern Heat Kit/09 Tom LXR Bend Bass Vinyl 03.wav",
+          "source": "WAV/02. Kits/17. Modern Heat Kit/Tom LXR Bend Bass Vinyl 03.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 10,
+          "name": "K17 TM LXR De",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/17 Modern Heat Kit/10 Tom LXR Deep Sub Vinyl.wav",
+          "source": "WAV/02. Kits/17. Modern Heat Kit/Tom LXR Deep Sub Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 11,
+          "name": "K17 CH MPC1 Dus",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/17 Modern Heat Kit/11 HH MPC1 Dust CH Vinyl.wav",
+          "source": "WAV/02. Kits/17. Modern Heat Kit/HH MPC1 Dust CH Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 12,
+          "name": "K17 CH MR10 Std",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/17 Modern Heat Kit/12 HH MR10 Standard CH Vinyl.wav",
+          "source": "WAV/02. Kits/17. Modern Heat Kit/HH MR10 Standard CH Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 13,
+          "name": "K17 CH Xb Nz 2",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/17 Modern Heat Kit/13 HH Xbase Noise Tite CH Vinyl 02.wav",
+          "source": "WAV/02. Kits/17. Modern Heat Kit/HH Xbase Noise Tite CH Vinyl 02.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 14,
+          "name": "K17 OH MPC1 Dir",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/17 Modern Heat Kit/14 HH MPC1 Dirt OH Vinyl.wav",
+          "source": "WAV/02. Kits/17. Modern Heat Kit/HH MPC1 Dirt OH Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 15,
+          "name": "K17 OH MR10 Std",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/17 Modern Heat Kit/15 HH MR10 Standard OH Vinyl.wav",
+          "source": "WAV/02. Kits/17. Modern Heat Kit/HH MR10 Standard OH Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 16,
+          "name": "K17 OH Xb Nz 1",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/17 Modern Heat Kit/16 HH Xbase Noise Crush OH Vinyl 01.wav",
+          "source": "WAV/02. Kits/17. Modern Heat Kit/HH Xbase Noise Crush OH Vinyl 01.wav",
+          "sfz_key": null
+        }
+      ]
+    },
+    {
+      "no": 18,
+      "name": "Mixed Club Kit",
+      "sounds": [
+        {
+          "track": 1,
+          "name": "K18 BD 909 Cr 2",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/18 Mixed Club Kit/01 BD 909 Crunch Lite Vinyl 02.wav",
+          "source": "WAV/02. Kits/18. Mixed Club Kit/BD 909 Crunch Lite Vinyl 02.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 2,
+          "name": "K18 BD Mod Wigg",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/18 Mixed Club Kit/02 BD Modular Wiggle Vinyl.wav",
+          "source": "WAV/02. Kits/18. Mixed Club Kit/BD Modular Wiggle Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 3,
+          "name": "K18 BD Xbas Sht",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/18 Mixed Club Kit/03 BD Xbase Short Vinyl.wav",
+          "source": "WAV/02. Kits/18. Mixed Club Kit/BD Xbase Short Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 4,
+          "name": "K18 SD 626 Std",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/18 Mixed Club Kit/04 SD 626 Standard Vinyl.wav",
+          "source": "WAV/02. Kits/18. Mixed Club Kit/SD 626 Standard Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 5,
+          "name": "K18 SD 909 Ti 1",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/18 Mixed Club Kit/05 SD 909 Tite Vinyl 01.wav",
+          "source": "WAV/02. Kits/18. Mixed Club Kit/SD 909 Tite Vinyl 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 6,
+          "name": "K18 SD 909 Ti 2",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/18 Mixed Club Kit/06 SD 909 Tite Vinyl 02.wav",
+          "source": "WAV/02. Kits/18. Mixed Club Kit/SD 909 Tite Vinyl 02.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 7,
+          "name": "K18 CP DMX Std",
+          "tags": [
+            "CLAP"
+          ],
+          "sample": "samples/Kits/18 Mixed Club Kit/07 Clap DMX Standard Vinyl.wav",
+          "source": "WAV/02. Kits/18. Mixed Club Kit/Clap DMX Standard Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 8,
+          "name": "K18 CP Xba Ai 2",
+          "tags": [
+            "CLAP"
+          ],
+          "sample": "samples/Kits/18 Mixed Club Kit/08 Clap Xbase Air Vinyl 02.wav",
+          "source": "WAV/02. Kits/18. Mixed Club Kit/Clap Xbase Air Vinyl 02.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 9,
+          "name": "K18 CH 626 Std",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/18 Mixed Club Kit/09 HH 626 Standard CH Vinyl.wav",
+          "source": "WAV/02. Kits/18. Mixed Club Kit/HH 626 Standard CH Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 10,
+          "name": "K18 CH 808 Ph",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/18 Mixed Club Kit/10 HH 808 Phase CH Vinyl.wav",
+          "source": "WAV/02. Kits/18. Mixed Club Kit/HH 808 Phase CH Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 11,
+          "name": "K18 CH Mod Nz",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/18 Mixed Club Kit/11 HH Modular Noise CH Vinyl.wav",
+          "source": "WAV/02. Kits/18. Mixed Club Kit/HH Modular Noise CH Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 12,
+          "name": "K18 OH 626 Std",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/18 Mixed Club Kit/12 HH 626 Standard OH Vinyl.wav",
+          "source": "WAV/02. Kits/18. Mixed Club Kit/HH 626 Standard OH Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 13,
+          "name": "K18 OH 808 Dirt",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/18 Mixed Club Kit/13 HH 808 Dirt OH Vinyl.wav",
+          "source": "WAV/02. Kits/18. Mixed Club Kit/HH 808 Dirt OH Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 14,
+          "name": "K18 OH MPC1 Dus",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/18 Mixed Club Kit/14 HH MPC1 Dust OH Vinyl.wav",
+          "source": "WAV/02. Kits/18. Mixed Club Kit/HH MPC1 Dust OH Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 15,
+          "name": "K18 OH MPC1 1",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/18 Mixed Club Kit/15 HH MPC1 Res OH Vinyl 01.wav",
+          "source": "WAV/02. Kits/18. Mixed Club Kit/HH MPC1 Res OH Vinyl 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 16,
+          "name": "K18 OH Xbas Air",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/18 Mixed Club Kit/16 HH Xbase Air OH Vinyl.wav",
+          "source": "WAV/02. Kits/18. Mixed Club Kit/HH Xbase Air OH Vinyl.wav",
+          "sfz_key": null
+        }
+      ]
+    },
+    {
+      "no": 19,
+      "name": "Galactic Kit",
+      "sounds": [
+        {
+          "track": 1,
+          "name": "K19 BD Perk Har",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/19 Galactic Kit/01 BD Perkons Hard Vinyl.wav",
+          "source": "WAV/02. Kits/19. Galactic Kit/BD Perkons Hard Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 2,
+          "name": "K19 SD LXR Fa",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/19 Galactic Kit/02 SD LXR Fat Noise Vinyl.wav",
+          "source": "WAV/02. Kits/19. Galactic Kit/SD LXR Fat Noise Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 3,
+          "name": "K19 CP MD Hands",
+          "tags": [
+            "CLAP"
+          ],
+          "sample": "samples/Kits/19 Galactic Kit/03 Clap Machinedrum Hands Vinyl.wav",
+          "source": "WAV/02. Kits/19. Galactic Kit/Clap Machinedrum Hands Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 4,
+          "name": "K19 TM 909 Va 1",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/19 Galactic Kit/04 Tom 909 Vari Vinyl 01.wav",
+          "source": "WAV/02. Kits/19. Galactic Kit/Tom 909 Vari Vinyl 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 5,
+          "name": "K19 CH Perk Dus",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/19 Galactic Kit/05 HH Perkons Dust CH Vinyl.wav",
+          "source": "WAV/02. Kits/19. Galactic Kit/HH Perkons Dust CH Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 6,
+          "name": "K19 CH Per St 2",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/19 Galactic Kit/06 HH Perkons Standard CH Vinyl 02.wav",
+          "source": "WAV/02. Kits/19. Galactic Kit/HH Perkons Standard CH Vinyl 02.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 7,
+          "name": "K19 CH Xb Nz 2",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/19 Galactic Kit/07 HH Xbase Noise Dark CH Vinyl 02.wav",
+          "source": "WAV/02. Kits/19. Galactic Kit/HH Xbase Noise Dark CH Vinyl 02.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 8,
+          "name": "K19 OH LXR Re 1",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/19 Galactic Kit/08 HH LXR Res OH Vinyl 01.wav",
+          "source": "WAV/02. Kits/19. Galactic Kit/HH LXR Res OH Vinyl 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 9,
+          "name": "K19 OH LXR Re 2",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/19 Galactic Kit/09 HH LXR Res OH Vinyl 02.wav",
+          "source": "WAV/02. Kits/19. Galactic Kit/HH LXR Res OH Vinyl 02.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 10,
+          "name": "K19 CY Pe Va 1",
+          "tags": [
+            "CYMBAL"
+          ],
+          "sample": "samples/Kits/19 Galactic Kit/10 Cymbal Perkons Vari Bend Vinyl 01.wav",
+          "source": "WAV/02. Kits/19. Galactic Kit/Cymbal Perkons Vari Bend Vinyl 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 11,
+          "name": "K19 RD 707 Va",
+          "tags": [
+            "CYMBAL"
+          ],
+          "sample": "samples/Kits/19 Galactic Kit/11 Ride 707 Vari Crush Lo Vinyl.wav",
+          "source": "WAV/02. Kits/19. Galactic Kit/Ride 707 Vari Crush Lo Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 12,
+          "name": "K19 CK LXR Soft",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/19 Galactic Kit/12 Click LXR Soft Vinyl.wav",
+          "source": "WAV/02. Kits/19. Galactic Kit/Click LXR Soft Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 13,
+          "name": "K19 BP Pe Dl 2",
+          "tags": [
+            "SOUND FX"
+          ],
+          "sample": "samples/Kits/19 Galactic Kit/13 Blip Perkons Delay Stutter Vinyl 02.wav",
+          "source": "WAV/02. Kits/19. Galactic Kit/Blip Perkons Delay Stutter Vinyl 02.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 14,
+          "name": "K19 BP Pe Dl 5",
+          "tags": [
+            "SOUND FX"
+          ],
+          "sample": "samples/Kits/19 Galactic Kit/14 Blip Perkons Delay Stutter Vinyl 05.wav",
+          "source": "WAV/02. Kits/19. Galactic Kit/Blip Perkons Delay Stutter Vinyl 05.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 15,
+          "name": "K19 ST Per Dl 1",
+          "tags": [
+            "SOUND FX"
+          ],
+          "sample": "samples/Kits/19 Galactic Kit/15 Stun Perkons Delay Vinyl 01.wav",
+          "source": "WAV/02. Kits/19. Galactic Kit/Stun Perkons Delay Vinyl 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 16,
+          "name": "K19 ST Per Dl 2",
+          "tags": [
+            "SOUND FX"
+          ],
+          "sample": "samples/Kits/19 Galactic Kit/16 Stun Perkons Delay Vinyl 02.wav",
+          "source": "WAV/02. Kits/19. Galactic Kit/Stun Perkons Delay Vinyl 02.wav",
+          "sfz_key": null
+        }
+      ]
+    },
+    {
+      "no": 20,
+      "name": "Dystopian Tech Kit",
+      "sounds": [
+        {
+          "track": 1,
+          "name": "K20 BD 606 Long",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/20 Dystopian Tech Kit/01 BD 606 Long Vinyl.wav",
+          "source": "WAV/02. Kits/20. Dystopian Tech Kit/BD 606 Long Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 2,
+          "name": "K20 BD Mod Su 1",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/20 Dystopian Tech Kit/02 BD Modular Sub Vinyl 01.wav",
+          "source": "WAV/02. Kits/20. Dystopian Tech Kit/BD Modular Sub Vinyl 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 3,
+          "name": "K20 SD 606 Da 2",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/20 Dystopian Tech Kit/03 SD 606 Dark Lo Vinyl 02.wav",
+          "source": "WAV/02. Kits/20. Dystopian Tech Kit/SD 606 Dark Lo Vinyl 02.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 4,
+          "name": "K20 SD 707 Vb",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/20 Dystopian Tech Kit/04 SD 707 Verb Vinyl.wav",
+          "source": "WAV/02. Kits/20. Dystopian Tech Kit/SD 707 Verb Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 5,
+          "name": "K20 SD 808 Vb 1",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/20 Dystopian Tech Kit/05 SD 808 Verb Vinyl 01.wav",
+          "source": "WAV/02. Kits/20. Dystopian Tech Kit/SD 808 Verb Vinyl 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 6,
+          "name": "K20 CP 505 Fl 1",
+          "tags": [
+            "CLAP"
+          ],
+          "sample": "samples/Kits/20 Dystopian Tech Kit/06 Clap 505 Flange Vinyl 01.wav",
+          "source": "WAV/02. Kits/20. Dystopian Tech Kit/Clap 505 Flange Vinyl 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 7,
+          "name": "K20 TM MD Broke",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/20 Dystopian Tech Kit/07 Tom Machinedrum Broken Vinyl.wav",
+          "source": "WAV/02. Kits/20. Dystopian Tech Kit/Tom Machinedrum Broken Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 8,
+          "name": "K20 TM Mod Wobb",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/20 Dystopian Tech Kit/08 Tom Modular Wobble Vinyl.wav",
+          "source": "WAV/02. Kits/20. Dystopian Tech Kit/Tom Modular Wobble Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 9,
+          "name": "K20 TM Pe Sk 1",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/20 Dystopian Tech Kit/09 Tom Perkons Skin Big Vinyl 01.wav",
+          "source": "WAV/02. Kits/20. Dystopian Tech Kit/Tom Perkons Skin Big Vinyl 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 10,
+          "name": "K20 CH MR10 Dus",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/20 Dystopian Tech Kit/10 HH MR10 Dust CH Vinyl.wav",
+          "source": "WAV/02. Kits/20. Dystopian Tech Kit/HH MR10 Dust CH Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 11,
+          "name": "K20 OH 606 Sh",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/20 Dystopian Tech Kit/11 HH 606 Sharp OH Gate Vinyl.wav",
+          "source": "WAV/02. Kits/20. Dystopian Tech Kit/HH 606 Sharp OH Gate Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 12,
+          "name": "K20 OH MR10 Dir",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/20 Dystopian Tech Kit/12 HH MR10 Dirt OH Vinyl.wav",
+          "source": "WAV/02. Kits/20. Dystopian Tech Kit/HH MR10 Dirt OH Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 13,
+          "name": "K20 GU CR78 1",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/20 Dystopian Tech Kit/13 Guiro CR78 Bend Vinyl 01.wav",
+          "source": "WAV/02. Kits/20. Dystopian Tech Kit/Guiro CR78 Bend Vinyl 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 14,
+          "name": "K20 BE Mod Hard",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/20 Dystopian Tech Kit/14 Bell Modular Hard Vinyl.wav",
+          "source": "WAV/02. Kits/20. Dystopian Tech Kit/Bell Modular Hard Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 15,
+          "name": "K20 LZ Mod Tigh",
+          "tags": [
+            "SOUND FX"
+          ],
+          "sample": "samples/Kits/20 Dystopian Tech Kit/15 Laser Modular Tight Vinyl.wav",
+          "source": "WAV/02. Kits/20. Dystopian Tech Kit/Laser Modular Tight Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 16,
+          "name": "K20 DK Wen Va 5",
+          "tags": [
+            "SOUND FX"
+          ],
+          "sample": "samples/Kits/20 Dystopian Tech Kit/16 Duck Wendel Vari Vinyl 05.wav",
+          "source": "WAV/02. Kits/20. Dystopian Tech Kit/Duck Wendel Vari Vinyl 05.wav",
+          "sfz_key": null
+        }
+      ]
+    },
+    {
+      "no": 21,
+      "name": "Dr Dust Kit",
+      "sounds": [
+        {
+          "track": 1,
+          "name": "K21 BD 626 Std",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/21 Dr Dust Kit/01 BD 626 Standard Vinyl.wav",
+          "source": "WAV/02. Kits/21. Dr Dust Kit/BD 626 Standard Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 2,
+          "name": "K21 BD Bohm Std",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/21 Dr Dust Kit/02 BD Bohm Standard Vinyl.wav",
+          "source": "WAV/02. Kits/21. Dr Dust Kit/BD Bohm Standard Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 3,
+          "name": "K21 BD Siel Dus",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/21 Dr Dust Kit/03 BD Siel Dust Vinyl.wav",
+          "source": "WAV/02. Kits/21. Dr Dust Kit/BD Siel Dust Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 4,
+          "name": "K21 SD Bo St Mi",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/21 Dr Dust Kit/04 SD Bohm Standard Mini Vinyl.wav",
+          "source": "WAV/02. Kits/21. Dr Dust Kit/SD Bohm Standard Mini Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 5,
+          "name": "K21 SD Saka Std",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/21 Dr Dust Kit/05 SD Sakata Standard Vinyl.wav",
+          "source": "WAV/02. Kits/21. Dr Dust Kit/SD Sakata Standard Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 6,
+          "name": "K21 SD Sie St 1",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/21 Dr Dust Kit/06 SD Siel Standard Vinyl 01.wav",
+          "source": "WAV/02. Kits/21. Dr Dust Kit/SD Siel Standard Vinyl 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 7,
+          "name": "K21 SD Sie St 2",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/21 Dr Dust Kit/07 SD Siel Standard Vinyl 02.wav",
+          "source": "WAV/02. Kits/21. Dr Dust Kit/SD Siel Standard Vinyl 02.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 8,
+          "name": "K21 CP Bohm Std",
+          "tags": [
+            "CLAP"
+          ],
+          "sample": "samples/Kits/21 Dr Dust Kit/08 Clap Bohm Standard Vinyl.wav",
+          "source": "WAV/02. Kits/21. Dr Dust Kit/Clap Bohm Standard Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 9,
+          "name": "K21 RS 626 St 1",
+          "tags": [
+            "RIMSHOT"
+          ],
+          "sample": "samples/Kits/21 Dr Dust Kit/09 Rim 626 Standard Vinyl 01.wav",
+          "source": "WAV/02. Kits/21. Dr Dust Kit/Rim 626 Standard Vinyl 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 10,
+          "name": "K21 RS Boh St 2",
+          "tags": [
+            "RIMSHOT"
+          ],
+          "sample": "samples/Kits/21 Dr Dust Kit/10 Rim Bohm Standard Vinyl 02.wav",
+          "source": "WAV/02. Kits/21. Dr Dust Kit/Rim Bohm Standard Vinyl 02.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 11,
+          "name": "K21 CH Bohm Std",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/21 Dr Dust Kit/11 HH Bohm Standard CH Vinyl.wav",
+          "source": "WAV/02. Kits/21. Dr Dust Kit/HH Bohm Standard CH Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 12,
+          "name": "K21 CH Saka Std",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/21 Dr Dust Kit/12 HH Sakata Standard CH Vinyl.wav",
+          "source": "WAV/02. Kits/21. Dr Dust Kit/HH Sakata Standard CH Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 13,
+          "name": "K21 OH Bohm Bri",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/21 Dr Dust Kit/13 HH Bohm Bright OH Vinyl.wav",
+          "source": "WAV/02. Kits/21. Dr Dust Kit/HH Bohm Bright OH Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 14,
+          "name": "K21 CY Bohm Att",
+          "tags": [
+            "CYMBAL"
+          ],
+          "sample": "samples/Kits/21 Dr Dust Kit/14 Cymbal Bohm Attack Vinyl.wav",
+          "source": "WAV/02. Kits/21. Dr Dust Kit/Cymbal Bohm Attack Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 15,
+          "name": "K21 RD Saka Dus",
+          "tags": [
+            "CYMBAL"
+          ],
+          "sample": "samples/Kits/21 Dr Dust Kit/15 Ride Sakata Dust Vinyl.wav",
+          "source": "WAV/02. Kits/21. Dr Dust Kit/Ride Sakata Dust Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 16,
+          "name": "K21 CL Bohm Std",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/21 Dr Dust Kit/16 Clave Bohm Standard Vinyl.wav",
+          "source": "WAV/02. Kits/21. Dr Dust Kit/Clave Bohm Standard Vinyl.wav",
+          "sfz_key": null
+        }
+      ]
+    },
+    {
+      "no": 22,
+      "name": "Lo Verb Kit",
+      "sounds": [
+        {
+          "track": 1,
+          "name": "K22 BD 808 Vb 1",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/22 Lo Verb Kit/01 BD 808 Verb Hall Vinyl 01.wav",
+          "source": "WAV/02. Kits/22. Lo Verb Kit/BD 808 Verb Hall Vinyl 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 2,
+          "name": "K22 BD 808 Vb 3",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/22 Lo Verb Kit/02 BD 808 Verb Hall Vinyl 03.wav",
+          "source": "WAV/02. Kits/22. Lo Verb Kit/BD 808 Verb Hall Vinyl 03.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 3,
+          "name": "K22 SD LM1 Vb",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/22 Lo Verb Kit/03 SD LM1 Verb Slap Crackle Vinyl.wav",
+          "source": "WAV/02. Kits/22. Lo Verb Kit/SD LM1 Verb Slap Crackle Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 4,
+          "name": "K22 SD Wende Vb",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/22 Lo Verb Kit/04 SD Wendel Verb Vinyl.wav",
+          "source": "WAV/02. Kits/22. Lo Verb Kit/SD Wendel Verb Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 5,
+          "name": "K22 CP CTrp Air",
+          "tags": [
+            "CLAP"
+          ],
+          "sample": "samples/Kits/22 Lo Verb Kit/05 Clap Claptrap Air Vinyl.wav",
+          "source": "WAV/02. Kits/22. Lo Verb Kit/Clap Claptrap Air Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 6,
+          "name": "K22 RS 626 St 2",
+          "tags": [
+            "RIMSHOT"
+          ],
+          "sample": "samples/Kits/22 Lo Verb Kit/06 Rim 626 Standard Vinyl 02.wav",
+          "source": "WAV/02. Kits/22. Lo Verb Kit/Rim 626 Standard Vinyl 02.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 7,
+          "name": "K22 TM 707 Dl 3",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/22 Lo Verb Kit/07 Tom 707 Delay Vinyl 03.wav",
+          "source": "WAV/02. Kits/22. Lo Verb Kit/Tom 707 Delay Vinyl 03.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 8,
+          "name": "K22 TM 707 Dl 4",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/22 Lo Verb Kit/08 Tom 707 Delay Vinyl 04.wav",
+          "source": "WAV/02. Kits/22. Lo Verb Kit/Tom 707 Delay Vinyl 04.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 9,
+          "name": "K22 CH 707 Dly",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/22 Lo Verb Kit/09 HH 707 Delay CH Vinyl.wav",
+          "source": "WAV/02. Kits/22. Lo Verb Kit/HH 707 Delay CH Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 10,
+          "name": "K22 OH 505 Hvy",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/22 Lo Verb Kit/10 HH 505 Heavy OH Vinyl.wav",
+          "source": "WAV/02. Kits/22. Lo Verb Kit/HH 505 Heavy OH Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 11,
+          "name": "K22 CY 606 Va",
+          "tags": [
+            "CYMBAL"
+          ],
+          "sample": "samples/Kits/22 Lo Verb Kit/11 Cymbal 606 Vari Dirt Vinyl.wav",
+          "source": "WAV/02. Kits/22. Lo Verb Kit/Cymbal 606 Vari Dirt Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 12,
+          "name": "K22 CY MPC1 1",
+          "tags": [
+            "CYMBAL"
+          ],
+          "sample": "samples/Kits/22 Lo Verb Kit/12 Cymbal MPC1 Vari Hi Vinyl 01.wav",
+          "source": "WAV/02. Kits/22. Lo Verb Kit/Cymbal MPC1 Vari Hi Vinyl 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 13,
+          "name": "K22 CG 727 Dl 2",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/22 Lo Verb Kit/13 Conga 727 Delay Soft Vinyl 02.wav",
+          "source": "WAV/02. Kits/22. Lo Verb Kit/Conga 727 Delay Soft Vinyl 02.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 14,
+          "name": "K22 SH Rhyth Nz",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/22 Lo Verb Kit/14 Shaker Rhythm Noise Vinyl.wav",
+          "source": "WAV/02. Kits/22. Lo Verb Kit/Shaker Rhythm Noise Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 15,
+          "name": "K22 CA LM1 St 1",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/22 Lo Verb Kit/15 Cabasa LM1 Standard Vinyl 01.wav",
+          "source": "WAV/02. Kits/22. Lo Verb Kit/Cabasa LM1 Standard Vinyl 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 16,
+          "name": "K22 EC Wend Std",
+          "tags": [
+            "SOUND FX"
+          ],
+          "sample": "samples/Kits/22 Lo Verb Kit/16 Echo Wendel Standard Vinyl.wav",
+          "source": "WAV/02. Kits/22. Lo Verb Kit/Echo Wendel Standard Vinyl.wav",
+          "sfz_key": null
+        }
+      ]
+    },
+    {
+      "no": 23,
+      "name": "Mini Ace Kit",
+      "sounds": [
+        {
+          "track": 1,
+          "name": "K23 BD Mpop OH",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/23 Mini Ace Kit/01 BD Minipops OH Vinyl.wav",
+          "source": "WAV/02. Kits/23. Mini Ace Kit/BD Minipops OH Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 2,
+          "name": "K23 BD Mpop Std",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/23 Mini Ace Kit/02 BD Minipops Standard Vinyl.wav",
+          "source": "WAV/02. Kits/23. Mini Ace Kit/BD Minipops Standard Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 3,
+          "name": "K23 BD Rhyt Std",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/23 Mini Ace Kit/03 BD Rhythm Standard Vinyl.wav",
+          "source": "WAV/02. Kits/23. Mini Ace Kit/BD Rhythm Standard Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 4,
+          "name": "K23 SD Mpop Std",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/23 Mini Ace Kit/04 SD Minipops Standard Vinyl.wav",
+          "source": "WAV/02. Kits/23. Mini Ace Kit/SD Minipops Standard Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 5,
+          "name": "K23 SD Rh Ac St",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/23 Mini Ace Kit/05 SD Rhythm Ace Standard Vinyl.wav",
+          "source": "WAV/02. Kits/23. Mini Ace Kit/SD Rhythm Ace Standard Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 6,
+          "name": "K23 TM Mpop Hat",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/23 Mini Ace Kit/06 Tom Minipops Hat Vinyl.wav",
+          "source": "WAV/02. Kits/23. Mini Ace Kit/Tom Minipops Hat Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 7,
+          "name": "K23 TM Rh Ac 1",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/23 Mini Ace Kit/07 Tom Rhythm Ace Standard Vinyl 01.wav",
+          "source": "WAV/02. Kits/23. Mini Ace Kit/Tom Rhythm Ace Standard Vinyl 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 8,
+          "name": "K23 TM Rh Ac 2",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/23 Mini Ace Kit/08 Tom Rhythm Ace Standard Vinyl 02.wav",
+          "source": "WAV/02. Kits/23. Mini Ace Kit/Tom Rhythm Ace Standard Vinyl 02.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 9,
+          "name": "K23 CH Mpop Hvy",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/23 Mini Ace Kit/09 HH Minipops Heavy CH Vinyl.wav",
+          "source": "WAV/02. Kits/23. Mini Ace Kit/HH Minipops Heavy CH Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 10,
+          "name": "K23 CH Mpop Std",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/23 Mini Ace Kit/10 HH Minipops Standard CH Vinyl.wav",
+          "source": "WAV/02. Kits/23. Mini Ace Kit/HH Minipops Standard CH Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 11,
+          "name": "K23 CH Rhyt Ace",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/23 Mini Ace Kit/11 HH Rhythm Ace CH Vinyl.wav",
+          "source": "WAV/02. Kits/23. Mini Ace Kit/HH Rhythm Ace CH Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 12,
+          "name": "K23 OH Rhyt Ace",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/23 Mini Ace Kit/12 HH Rhythm Ace OH Vinyl.wav",
+          "source": "WAV/02. Kits/23. Mini Ace Kit/HH Rhythm Ace OH Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 13,
+          "name": "K23 CL Mpop Dri",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/23 Mini Ace Kit/13 Clave Minipops Drive Vinyl.wav",
+          "source": "WAV/02. Kits/23. Mini Ace Kit/Clave Minipops Drive Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 14,
+          "name": "K23 CL Mp Jr 2",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/23 Mini Ace Kit/14 Clave Minipops Jr Standard Vinyl 02.wav",
+          "source": "WAV/02. Kits/23. Mini Ace Kit/Clave Minipops Jr Standard Vinyl 02.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 15,
+          "name": "K23 CL Mpo St 1",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/23 Mini Ace Kit/15 Clave Minipops Standard Vinyl 01.wav",
+          "source": "WAV/02. Kits/23. Mini Ace Kit/Clave Minipops Standard Vinyl 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 16,
+          "name": "K23 CL Rh Ac St",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/23 Mini Ace Kit/16 Clave Rhythm Ace Standard Vinyl.wav",
+          "source": "WAV/02. Kits/23. Mini Ace Kit/Clave Rhythm Ace Standard Vinyl.wav",
+          "sfz_key": null
+        }
+      ]
+    },
+    {
+      "no": 24,
+      "name": "Future Perc Kit",
+      "sounds": [
+        {
+          "track": 1,
+          "name": "K24 TM LXR De",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/24 Future Perc Kit/01 Tom LXR Deep Vari Vinyl.wav",
+          "source": "WAV/02. Kits/24. Future Perc Kit/Tom LXR Deep Vari Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 2,
+          "name": "K24 TM LXR Pl 2",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/24 Future Perc Kit/02 Tom LXR Pluck Vinyl 02.wav",
+          "source": "WAV/02. Kits/24. Future Perc Kit/Tom LXR Pluck Vinyl 02.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 3,
+          "name": "K24 TM LXR Pl 5",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/24 Future Perc Kit/03 Tom LXR Pluck Vinyl 05.wav",
+          "source": "WAV/02. Kits/24. Future Perc Kit/Tom LXR Pluck Vinyl 05.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 4,
+          "name": "K24 TM Per Pl 1",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/24 Future Perc Kit/04 Tom Perkons Pluck Vinyl 01.wav",
+          "source": "WAV/02. Kits/24. Future Perc Kit/Tom Perkons Pluck Vinyl 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 5,
+          "name": "K24 BG CR78 1",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/24 Future Perc Kit/05 Bongo CR78 Pop Vinyl 01.wav",
+          "source": "WAV/02. Kits/24. Future Perc Kit/Bongo CR78 Pop Vinyl 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 6,
+          "name": "K24 BG CR78 2",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/24 Future Perc Kit/06 Bongo CR78 Pop Vinyl 02.wav",
+          "source": "WAV/02. Kits/24. Future Perc Kit/Bongo CR78 Pop Vinyl 02.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 7,
+          "name": "K24 BG CR78 12",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/24 Future Perc Kit/07 Bongo CR78 Snap Vinyl 01.wav",
+          "source": "WAV/02. Kits/24. Future Perc Kit/Bongo CR78 Snap Vinyl 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 8,
+          "name": "K24 BG CR78 22",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/24 Future Perc Kit/08 Bongo CR78 Snap Vinyl 02.wav",
+          "source": "WAV/02. Kits/24. Future Perc Kit/Bongo CR78 Snap Vinyl 02.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 9,
+          "name": "K24 CK LXR Meta",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/24 Future Perc Kit/09 Click LXR Metal Vinyl.wav",
+          "source": "WAV/02. Kits/24. Future Perc Kit/Click LXR Metal Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 10,
+          "name": "K24 LZ LXR Dark",
+          "tags": [
+            "SOUND FX"
+          ],
+          "sample": "samples/Kits/24 Future Perc Kit/10 Laser LXR Dark Vinyl.wav",
+          "source": "WAV/02. Kits/24. Future Perc Kit/Laser LXR Dark Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 11,
+          "name": "K24 LZ LXR Sn 2",
+          "tags": [
+            "SOUND FX"
+          ],
+          "sample": "samples/Kits/24 Future Perc Kit/11 Laser LXR Snap Vinyl 02.wav",
+          "source": "WAV/02. Kits/24. Future Perc Kit/Laser LXR Snap Vinyl 02.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 12,
+          "name": "K24 LZ Mo Al 1",
+          "tags": [
+            "SOUND FX"
+          ],
+          "sample": "samples/Kits/24 Future Perc Kit/12 Laser Modular Alien Deep Vinyl 01.wav",
+          "source": "WAV/02. Kits/24. Future Perc Kit/Laser Modular Alien Deep Vinyl 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 13,
+          "name": "K24 LZ Mo Al 2",
+          "tags": [
+            "SOUND FX"
+          ],
+          "sample": "samples/Kits/24 Future Perc Kit/13 Laser Modular Alien Stun Vinyl 02.wav",
+          "source": "WAV/02. Kits/24. Future Perc Kit/Laser Modular Alien Stun Vinyl 02.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 14,
+          "name": "K24 LZ Perk Spl",
+          "tags": [
+            "SOUND FX"
+          ],
+          "sample": "samples/Kits/24 Future Perc Kit/14 Laser Perkons Splat Vinyl.wav",
+          "source": "WAV/02. Kits/24. Future Perc Kit/Laser Perkons Splat Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 15,
+          "name": "K24 BP Mod Res",
+          "tags": [
+            "SOUND FX"
+          ],
+          "sample": "samples/Kits/24 Future Perc Kit/15 Blip Modular Res Vinyl.wav",
+          "source": "WAV/02. Kits/24. Future Perc Kit/Blip Modular Res Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 16,
+          "name": "K24 RP Perk Pop",
+          "tags": [
+            "SOUND FX"
+          ],
+          "sample": "samples/Kits/24 Future Perc Kit/16 Rip Perkons Pop Vinyl.wav",
+          "source": "WAV/02. Kits/24. Future Perc Kit/Rip Perkons Pop Vinyl.wav",
+          "sfz_key": null
+        }
+      ]
+    },
+    {
+      "no": 25,
+      "name": "Hand Drum Kit",
+      "sounds": [
+        {
+          "track": 1,
+          "name": "K25 CG 505 St 2",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/25 Hand Drum Kit/01 Conga 505 Standard Vinyl 02.wav",
+          "source": "WAV/02. Kits/25. Hand Drum Kit/Conga 505 Standard Vinyl 02.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 2,
+          "name": "K25 CG 505 St 3",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/25 Hand Drum Kit/02 Conga 505 Standard Vinyl 03.wav",
+          "source": "WAV/02. Kits/25. Hand Drum Kit/Conga 505 Standard Vinyl 03.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 3,
+          "name": "K25 CG DDD1 1",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/25 Hand Drum Kit/03 Conga DDD1 Mute Vinyl 01.wav",
+          "source": "WAV/02. Kits/25. Hand Drum Kit/Conga DDD1 Mute Vinyl 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 4,
+          "name": "K25 CG DDD1 2",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/25 Hand Drum Kit/04 Conga DDD1 Mute Vinyl 02.wav",
+          "source": "WAV/02. Kits/25. Hand Drum Kit/Conga DDD1 Mute Vinyl 02.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 5,
+          "name": "K25 CG Lin St 1",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/25 Hand Drum Kit/05 Conga Lindrum Standard Vinyl 01.wav",
+          "source": "WAV/02. Kits/25. Hand Drum Kit/Conga Lindrum Standard Vinyl 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 6,
+          "name": "K25 CG Lin Tu 1",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/25 Hand Drum Kit/06 Conga Lindrum Tube Vinyl 01.wav",
+          "source": "WAV/02. Kits/25. Hand Drum Kit/Conga Lindrum Tube Vinyl 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 7,
+          "name": "K25 CG Lin Tu 2",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/25 Hand Drum Kit/07 Conga Lindrum Tube Vinyl 02.wav",
+          "source": "WAV/02. Kits/25. Hand Drum Kit/Conga Lindrum Tube Vinyl 02.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 8,
+          "name": "K25 CG Lin Tu 3",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/25 Hand Drum Kit/08 Conga Lindrum Tube Vinyl 03.wav",
+          "source": "WAV/02. Kits/25. Hand Drum Kit/Conga Lindrum Tube Vinyl 03.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 9,
+          "name": "K25 CG MR16 1",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/25 Hand Drum Kit/09 Conga MR16 Standard Vinyl 01.wav",
+          "source": "WAV/02. Kits/25. Hand Drum Kit/Conga MR16 Standard Vinyl 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 10,
+          "name": "K25 BG 727 St 1",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/25 Hand Drum Kit/10 Bongo 727 Standard Vinyl 01.wav",
+          "source": "WAV/02. Kits/25. Hand Drum Kit/Bongo 727 Standard Vinyl 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 11,
+          "name": "K25 BG 727 St 2",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/25 Hand Drum Kit/11 Bongo 727 Standard Vinyl 02.wav",
+          "source": "WAV/02. Kits/25. Hand Drum Kit/Bongo 727 Standard Vinyl 02.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 12,
+          "name": "K25 BG DDD1 1",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/25 Hand Drum Kit/12 Bongo DDD1 Standard Vinyl 01.wav",
+          "source": "WAV/02. Kits/25. Hand Drum Kit/Bongo DDD1 Standard Vinyl 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 13,
+          "name": "K25 BG DDD1 2",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/25 Hand Drum Kit/13 Bongo DDD1 Standard Vinyl 02.wav",
+          "source": "WAV/02. Kits/25. Hand Drum Kit/Bongo DDD1 Standard Vinyl 02.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 14,
+          "name": "K25 BL MR16 Std",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/25 Hand Drum Kit/14 Block MR16 Standard Vinyl.wav",
+          "source": "WAV/02. Kits/25. Hand Drum Kit/Block MR16 Standard Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 15,
+          "name": "K25 BL MD Std",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/25 Hand Drum Kit/15 Block Machinedrum Standard Vinyl.wav",
+          "source": "WAV/02. Kits/25. Hand Drum Kit/Block Machinedrum Standard Vinyl.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 16,
+          "name": "K25 BL MnM Std",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/25 Hand Drum Kit/16 Block Monomachine Standard Vinyl.wav",
+          "source": "WAV/02. Kits/25. Hand Drum Kit/Block Monomachine Standard Vinyl.wav",
+          "sfz_key": null
+        }
+      ]
+    }
+  ],
+  "hits": 1333
+}

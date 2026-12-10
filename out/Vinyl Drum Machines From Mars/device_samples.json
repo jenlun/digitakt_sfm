@@ -1,0 +1,2002 @@
+{
+  "/01 606 Standard Kit/01 BD 606 Standard Vinyl 01": {
+    "size": 15360,
+    "hash": 394360909,
+    "id": 7770
+  },
+  "/01 606 Standard Kit/02 BD 606 Standard Vinyl 02": {
+    "size": 21748,
+    "hash": 1449326915,
+    "id": 7768
+  },
+  "/01 606 Standard Kit/03 BD 606 Standard Vinyl 03": {
+    "size": 18910,
+    "hash": 2045630479,
+    "id": 7775
+  },
+  "/01 606 Standard Kit/04 SD 606 Standard Vinyl 01": {
+    "size": 18274,
+    "hash": 1693439361,
+    "id": 7771
+  },
+  "/01 606 Standard Kit/05 SD 606 Standard Vinyl 02": {
+    "size": 20600,
+    "hash": 861945357,
+    "id": 7774
+  },
+  "/01 606 Standard Kit/06 Tom 606 Standard HI Vinyl 02": {
+    "size": 26522,
+    "hash": 176168623,
+    "id": 7777
+  },
+  "/01 606 Standard Kit/07 Tom 606 Standard Hi Vinyl 01": {
+    "size": 30858,
+    "hash": 3326345925,
+    "id": 7766
+  },
+  "/01 606 Standard Kit/08 Tom 606 Standard Lo Vinyl 01": {
+    "size": 31404,
+    "hash": 2630754515,
+    "id": 7772
+  },
+  "/01 606 Standard Kit/09 Tom 606 Standard Lo Vinyl 02": {
+    "size": 36344,
+    "hash": 202267983,
+    "id": 7780
+  },
+  "/01 606 Standard Kit/10 HH 606 Dust CH Vinyl": {
+    "size": 11700,
+    "hash": 692438365,
+    "id": 7767
+  },
+  "/01 606 Standard Kit/11 HH 606 Standard CH Vinyl": {
+    "size": 28562,
+    "hash": 1627743313,
+    "id": 7776
+  },
+  "/01 606 Standard Kit/12 HH 606 Dust OH Vinyl": {
+    "size": 91874,
+    "hash": 710879683,
+    "id": 7769
+  },
+  "/01 606 Standard Kit/13 HH 606 Standard OH Vinyl": {
+    "size": 104970,
+    "hash": 3809940965,
+    "id": 7778
+  },
+  "/01 606 Standard Kit/14 Cymbal 606 Sharp Vinyl": {
+    "size": 213786,
+    "hash": 4019176861,
+    "id": 7779
+  },
+  "/01 606 Standard Kit/15 Cymbal 606 Standard Lite Vinyl": {
+    "size": 201428,
+    "hash": 973348779,
+    "id": 7773
+  },
+  "/01 606 Standard Kit/16 Cymbal 606 Standard Vinyl": {
+    "size": 295372,
+    "hash": 2698069837,
+    "id": 7781
+  },
+  "/02 606 Mod Kit/01 BD 606 Bounce Vinyl": {
+    "size": 114398,
+    "hash": 3718935039,
+    "id": 7797
+  },
+  "/02 606 Mod Kit/02 BD 606 Dust Vinyl": {
+    "size": 21306,
+    "hash": 3549545601,
+    "id": 7798
+  },
+  "/02 606 Mod Kit/03 SD 606 Dark Lo Vinyl 01": {
+    "size": 16954,
+    "hash": 44225893,
+    "id": 7791
+  },
+  "/02 606 Mod Kit/04 SD 606 Dirty Vinyl 01": {
+    "size": 28670,
+    "hash": 3301218899,
+    "id": 7785
+  },
+  "/02 606 Mod Kit/05 SD 606 Dirty Vinyl 02": {
+    "size": 31124,
+    "hash": 3725439219,
+    "id": 7796
+  },
+  "/02 606 Mod Kit/06 SD 606 Dirty Vinyl 04": {
+    "size": 27368,
+    "hash": 3447284079,
+    "id": 7787
+  },
+  "/02 606 Mod Kit/07 SD 606 Flange Vinyl 01": {
+    "size": 151692,
+    "hash": 2218478849,
+    "id": 7788
+  },
+  "/02 606 Mod Kit/08 SD 606 Splash Delay Vinyl": {
+    "size": 93198,
+    "hash": 1747083899,
+    "id": 7790
+  },
+  "/02 606 Mod Kit/09 Tom 606 BD Vinyl": {
+    "size": 10126,
+    "hash": 2517061021,
+    "id": 7784
+  },
+  "/02 606 Mod Kit/10 Tom 606 Heat Vinyl": {
+    "size": 37454,
+    "hash": 1122712653,
+    "id": 7789
+  },
+  "/02 606 Mod Kit/11 HH 606 Dirt CH Vinyl": {
+    "size": 16608,
+    "hash": 1352293393,
+    "id": 7786
+  },
+  "/02 606 Mod Kit/12 HH 606 Vari Lo CH Vinyl 01": {
+    "size": 30390,
+    "hash": 1128066937,
+    "id": 7794
+  },
+  "/02 606 Mod Kit/13 HH 606 Vari Lo CH Vinyl 02": {
+    "size": 15750,
+    "hash": 374496585,
+    "id": 7795
+  },
+  "/02 606 Mod Kit/14 HH 606 Long OH Vinyl": {
+    "size": 159910,
+    "hash": 904345829,
+    "id": 7792
+  },
+  "/02 606 Mod Kit/15 HH 606 Sharp OH Vinyl": {
+    "size": 132878,
+    "hash": 1905437929,
+    "id": 7793
+  },
+  "/02 606 Mod Kit/16 Cymbal 606 Vari Bend Vinyl": {
+    "size": 151040,
+    "hash": 1769815729,
+    "id": 7783
+  },
+  "/03 808 Standard Kit/01 BD 808 Short Vinyl 01": {
+    "size": 32720,
+    "hash": 1748863209,
+    "id": 7815
+  },
+  "/03 808 Standard Kit/02 BD 808 Short Vinyl 02": {
+    "size": 16596,
+    "hash": 2808106653,
+    "id": 7806
+  },
+  "/03 808 Standard Kit/03 BD 808 Standard Long Vinyl": {
+    "size": 409264,
+    "hash": 3063222897,
+    "id": 7808
+  },
+  "/03 808 Standard Kit/04 BD 808 Standard Medium Vinyl": {
+    "size": 69598,
+    "hash": 389133491,
+    "id": 7801
+  },
+  "/03 808 Standard Kit/05 SD 808 Standard Vinyl 01": {
+    "size": 19026,
+    "hash": 1930711023,
+    "id": 7804
+  },
+  "/03 808 Standard Kit/06 SD 808 Standard Vinyl 02": {
+    "size": 16974,
+    "hash": 383935371,
+    "id": 7807
+  },
+  "/03 808 Standard Kit/07 SD 808 Standard Vinyl 03": {
+    "size": 16452,
+    "hash": 3849159169,
+    "id": 7811
+  },
+  "/03 808 Standard Kit/08 Clap 808 Standard Vinyl 01": {
+    "size": 191046,
+    "hash": 2748952793,
+    "id": 7813
+  },
+  "/03 808 Standard Kit/09 Rim 808 Standard Vinyl 02": {
+    "size": 15782,
+    "hash": 2501999915,
+    "id": 7803
+  },
+  "/03 808 Standard Kit/10 Tom 808 Dust Vinyl 01": {
+    "size": 37118,
+    "hash": 2029979215,
+    "id": 7812
+  },
+  "/03 808 Standard Kit/11 Tom 808 Dust Vinyl 02": {
+    "size": 30516,
+    "hash": 4154117719,
+    "id": 7805
+  },
+  "/03 808 Standard Kit/12 HH 808 Tube CH Vinyl": {
+    "size": 9890,
+    "hash": 1911686361,
+    "id": 7809
+  },
+  "/03 808 Standard Kit/13 HH 808 Tube OH Vinyl": {
+    "size": 28886,
+    "hash": 2311745717,
+    "id": 7814
+  },
+  "/03 808 Standard Kit/14 Cymbal 808 Standard Vinyl": {
+    "size": 128440,
+    "hash": 478855931,
+    "id": 7800
+  },
+  "/03 808 Standard Kit/15 Cowbell 808 Standard Vinyl": {
+    "size": 113928,
+    "hash": 2384489637,
+    "id": 7810
+  },
+  "/03 808 Standard Kit/16 Clave 808 Standard Vinyl 02": {
+    "size": 5466,
+    "hash": 2720209717,
+    "id": 7802
+  },
+  "/04 808 Verb Kit/01 BD 808 Verb Air Vinyl": {
+    "size": 129484,
+    "hash": 3358557187,
+    "id": 7822
+  },
+  "/04 808 Verb Kit/02 BD 808 Verb Dark Vinyl": {
+    "size": 475458,
+    "hash": 393736609,
+    "id": 7818
+  },
+  "/04 808 Verb Kit/03 BD 808 Verb Hall Vinyl 02": {
+    "size": 150554,
+    "hash": 1753398689,
+    "id": 7827
+  },
+  "/04 808 Verb Kit/04 SD 808 Verb Vinyl 02": {
+    "size": 26778,
+    "hash": 4278761563,
+    "id": 7821
+  },
+  "/04 808 Verb Kit/05 Clap 808 Skip Bell Vinyl": {
+    "size": 54536,
+    "hash": 1938706827,
+    "id": 7819
+  },
+  "/04 808 Verb Kit/06 Clap 808 Verb Vinyl 01": {
+    "size": 109372,
+    "hash": 469223435,
+    "id": 7832
+  },
+  "/04 808 Verb Kit/07 Clap 808 Verb Vinyl 02": {
+    "size": 82706,
+    "hash": 4155960709,
+    "id": 7828
+  },
+  "/04 808 Verb Kit/08 Rim 808 Delay Vinyl": {
+    "size": 37642,
+    "hash": 2770530269,
+    "id": 7831
+  },
+  "/04 808 Verb Kit/09 Tom 808 Verb Scatter Vinyl": {
+    "size": 159934,
+    "hash": 641183851,
+    "id": 7829
+  },
+  "/04 808 Verb Kit/10 HH 808 Vari Hi CH Vinyl 01": {
+    "size": 9050,
+    "hash": 833471789,
+    "id": 7820
+  },
+  "/04 808 Verb Kit/11 HH 808 Lite OH Vinyl": {
+    "size": 41704,
+    "hash": 2278624745,
+    "id": 7826
+  },
+  "/04 808 Verb Kit/12 Cymbal 808 Vari Slide Vinyl": {
+    "size": 197872,
+    "hash": 2075437471,
+    "id": 7825
+  },
+  "/04 808 Verb Kit/13 Cowbell 808 Long Delay Vinyl": {
+    "size": 316540,
+    "hash": 2952101319,
+    "id": 7830
+  },
+  "/04 808 Verb Kit/14 Cowbell 808 Verb Hall Vinyl 01": {
+    "size": 225000,
+    "hash": 33658797,
+    "id": 7824
+  },
+  "/04 808 Verb Kit/15 Cowbell 808 Verb Hall Vinyl 02": {
+    "size": 173006,
+    "hash": 939817607,
+    "id": 7817
+  },
+  "/04 808 Verb Kit/16 Conga 808 Verb Bounce Vinyl": {
+    "size": 43570,
+    "hash": 3429463975,
+    "id": 7823
+  },
+  "/05 909 Standard Kit/01 BD 909 Drive Vinyl 02": {
+    "size": 25338,
+    "hash": 2984768665,
+    "id": 7835
+  },
+  "/05 909 Standard Kit/02 BD 909 Drive Vinyl 04": {
+    "size": 22090,
+    "hash": 3012618719,
+    "id": 7843
+  },
+  "/05 909 Standard Kit/03 BD 909 Tape Vinyl": {
+    "size": 28928,
+    "hash": 859131015,
+    "id": 7839
+  },
+  "/05 909 Standard Kit/04 SD 909 Standard Vinyl 01": {
+    "size": 21568,
+    "hash": 2386186489,
+    "id": 7842
+  },
+  "/05 909 Standard Kit/05 SD 909 Standard Vinyl 04": {
+    "size": 36326,
+    "hash": 2029119193,
+    "id": 7840
+  },
+  "/05 909 Standard Kit/06 Clap 909 Snappy Vinyl": {
+    "size": 76118,
+    "hash": 351842525,
+    "id": 7836
+  },
+  "/05 909 Standard Kit/07 Rim 909 Standard Vinyl 02": {
+    "size": 14390,
+    "hash": 2376289723,
+    "id": 7837
+  },
+  "/05 909 Standard Kit/08 Tom 909 Standard Vinyl 01": {
+    "size": 68484,
+    "hash": 3958796641,
+    "id": 7844
+  },
+  "/05 909 Standard Kit/09 Tom 909 Standard Vinyl 02": {
+    "size": 45146,
+    "hash": 1839870285,
+    "id": 7847
+  },
+  "/05 909 Standard Kit/10 Tom 909 Standard Vinyl 03": {
+    "size": 59176,
+    "hash": 2706467679,
+    "id": 7849
+  },
+  "/05 909 Standard Kit/11 HH 909 Dark CH Vinyl": {
+    "size": 9912,
+    "hash": 750887595,
+    "id": 7846
+  },
+  "/05 909 Standard Kit/12 HH 909 Dust CH Vinyl": {
+    "size": 5964,
+    "hash": 3210028849,
+    "id": 7834
+  },
+  "/05 909 Standard Kit/13 HH 909 Sharp CH Vinyl": {
+    "size": 29896,
+    "hash": 2028831173,
+    "id": 7838
+  },
+  "/05 909 Standard Kit/14 HH 909 Dark OH Vinyl": {
+    "size": 64622,
+    "hash": 3420404177,
+    "id": 7841
+  },
+  "/05 909 Standard Kit/15 HH 909 Short OH Vinyl": {
+    "size": 24608,
+    "hash": 305580053,
+    "id": 7845
+  },
+  "/05 909 Standard Kit/16 Ride 909 Standard Vinyl 01": {
+    "size": 92038,
+    "hash": 3735751555,
+    "id": 7848
+  },
+  "/06 909 Slug Kit/01 BD 909 Crackle Heavy Vinyl": {
+    "size": 44400,
+    "hash": 4202194521,
+    "id": 7855
+  },
+  "/06 909 Slug Kit/02 BD 909 Crackle Vinyl": {
+    "size": 30590,
+    "hash": 895446645,
+    "id": 7858
+  },
+  "/06 909 Slug Kit/03 BD 909 Dist Lo Vinyl": {
+    "size": 38586,
+    "hash": 1161451013,
+    "id": 7852
+  },
+  "/06 909 Slug Kit/04 BD 909 Heat Vinyl 01": {
+    "size": 16678,
+    "hash": 799727377,
+    "id": 7853
+  },
+  "/06 909 Slug Kit/05 BD 909 Tape Dirt Vinyl": {
+    "size": 25910,
+    "hash": 1872318389,
+    "id": 7863
+  },
+  "/06 909 Slug Kit/06 SD 909 Drive Vinyl": {
+    "size": 17484,
+    "hash": 2617556589,
+    "id": 7864
+  },
+  "/06 909 Slug Kit/07 Clap 909 Splash Vinyl": {
+    "size": 51510,
+    "hash": 3954573237,
+    "id": 7861
+  },
+  "/06 909 Slug Kit/08 Rim 909 Standard Vinyl 01": {
+    "size": 10064,
+    "hash": 2761018683,
+    "id": 7854
+  },
+  "/06 909 Slug Kit/09 Tom 909 Dirt Vinyl 01": {
+    "size": 54366,
+    "hash": 1827648467,
+    "id": 7851
+  },
+  "/06 909 Slug Kit/10 HH 909 Crunch CH Vinyl 01": {
+    "size": 27240,
+    "hash": 3935379643,
+    "id": 7865
+  },
+  "/06 909 Slug Kit/11 HH 909 Crunch CH Vinyl 02": {
+    "size": 10264,
+    "hash": 276179995,
+    "id": 7860
+  },
+  "/06 909 Slug Kit/12 HH 909 Tube CH Vinyl": {
+    "size": 7392,
+    "hash": 1806963043,
+    "id": 7857
+  },
+  "/06 909 Slug Kit/13 HH 909 Dirt Hi OH Vinyl": {
+    "size": 34200,
+    "hash": 145495753,
+    "id": 7862
+  },
+  "/06 909 Slug Kit/14 HH 909 Heavy OH Vinyl": {
+    "size": 53300,
+    "hash": 2483839599,
+    "id": 7866
+  },
+  "/06 909 Slug Kit/15 Ride 909 Dust Vinyl 02": {
+    "size": 99426,
+    "hash": 1799082679,
+    "id": 7856
+  },
+  "/06 909 Slug Kit/16 Ride 909 Vari Bend Vinyl 01": {
+    "size": 110134,
+    "hash": 1728730591,
+    "id": 7859
+  },
+  "/07 527 Kit/01 BD 707 A Smack Vinyl 01": {
+    "size": 7414,
+    "hash": 4134534455,
+    "id": 7872
+  },
+  "/07 527 Kit/02 BD 707 A Smack Vinyl 02": {
+    "size": 9116,
+    "hash": 271702607,
+    "id": 7880
+  },
+  "/07 527 Kit/03 SD 707 A Standard Vinyl": {
+    "size": 20178,
+    "hash": 784146105,
+    "id": 7877
+  },
+  "/07 527 Kit/04 SD 707 Vari Hi Vinyl": {
+    "size": 11830,
+    "hash": 667138611,
+    "id": 7870
+  },
+  "/07 527 Kit/05 Clap 707 Standard Vinyl": {
+    "size": 14660,
+    "hash": 2626559091,
+    "id": 7871
+  },
+  "/07 527 Kit/06 Rim 707 Standard Vinyl 01": {
+    "size": 16336,
+    "hash": 2280475853,
+    "id": 7878
+  },
+  "/07 527 Kit/07 Tom 707 Standard Vinyl 01": {
+    "size": 67802,
+    "hash": 4263254443,
+    "id": 7875
+  },
+  "/07 527 Kit/08 Tom 707 Standard Vinyl 02": {
+    "size": 92744,
+    "hash": 326689709,
+    "id": 7874
+  },
+  "/07 527 Kit/09 Tom 707 Standard Vinyl 03": {
+    "size": 73050,
+    "hash": 1357436347,
+    "id": 7868
+  },
+  "/07 527 Kit/10 HH 505 Standard CH Vinyl": {
+    "size": 10028,
+    "hash": 2265259781,
+    "id": 7876
+  },
+  "/07 527 Kit/11 HH 505 Standard OH Vinyl": {
+    "size": 32336,
+    "hash": 1303661811,
+    "id": 7879
+  },
+  "/07 527 Kit/12 Ride 707 Standard Vinyl": {
+    "size": 140278,
+    "hash": 578059947,
+    "id": 7869
+  },
+  "/07 527 Kit/13 Crash 707 Standard Vinyl": {
+    "size": 118424,
+    "hash": 3014670277,
+    "id": 7873
+  },
+  "/07 527 Kit/14 Cowbell 707 Standard Vinyl": {
+    "size": 18076,
+    "hash": 2655989685,
+    "id": 7883
+  },
+  "/07 527 Kit/15 Cabasa 727 Standard Vinyl 02": {
+    "size": 25120,
+    "hash": 3715723487,
+    "id": 7882
+  },
+  "/07 527 Kit/16 Tamb 707 Ring Vinyl": {
+    "size": 19222,
+    "hash": 785041809,
+    "id": 7881
+  },
+  "/08 CR78 Kit/01 BD CR78 Crackle Vinyl": {
+    "size": 24564,
+    "hash": 2578407711,
+    "id": 7894
+  },
+  "/08 CR78 Kit/02 BD CR78 Standard Vinyl": {
+    "size": 36684,
+    "hash": 4285042329,
+    "id": 7895
+  },
+  "/08 CR78 Kit/03 SD CR78 Lo Vinyl": {
+    "size": 18454,
+    "hash": 886099009,
+    "id": 7896
+  },
+  "/08 CR78 Kit/04 SD CR78 Standard Vinyl": {
+    "size": 15946,
+    "hash": 1383412641,
+    "id": 7897
+  },
+  "/08 CR78 Kit/05 Rim CR78 Lo Vinyl": {
+    "size": 30394,
+    "hash": 1244081287,
+    "id": 7885
+  },
+  "/08 CR78 Kit/06 Rim CR78 Standard Vinyl": {
+    "size": 6470,
+    "hash": 1458986713,
+    "id": 7891
+  },
+  "/08 CR78 Kit/07 Tom CR78 Bass Vinyl": {
+    "size": 9306,
+    "hash": 4283076755,
+    "id": 7899
+  },
+  "/08 CR78 Kit/08 HH CR78 Drive CH Vinyl": {
+    "size": 12486,
+    "hash": 727216709,
+    "id": 7900
+  },
+  "/08 CR78 Kit/09 HH CR78 Standard CH Vinyl": {
+    "size": 16510,
+    "hash": 2628280815,
+    "id": 7889
+  },
+  "/08 CR78 Kit/10 HH CR78 Tite CH Vinyl": {
+    "size": 26274,
+    "hash": 931754067,
+    "id": 7892
+  },
+  "/08 CR78 Kit/11 HH CR78 Amp Lite OH Vinyl": {
+    "size": 57420,
+    "hash": 2343925661,
+    "id": 7886
+  },
+  "/08 CR78 Kit/12 HH CR78 Standard OH Vinyl": {
+    "size": 44944,
+    "hash": 430400747,
+    "id": 7888
+  },
+  "/08 CR78 Kit/13 Cowbell CR78 Standard Vinyl": {
+    "size": 12060,
+    "hash": 739547987,
+    "id": 7893
+  },
+  "/08 CR78 Kit/14 Bongo CR78 Round Vinyl 01": {
+    "size": 17388,
+    "hash": 817859033,
+    "id": 7890
+  },
+  "/08 CR78 Kit/15 Bongo CR78 Round Vinyl 03": {
+    "size": 10444,
+    "hash": 2191987095,
+    "id": 7898
+  },
+  "/08 CR78 Kit/16 Bongo CR78 Standard Vinyl 02": {
+    "size": 24974,
+    "hash": 4078777433,
+    "id": 7887
+  },
+  "/09 LM1 Standard Kit/01 BD LM1 Standard Vinyl 03": {
+    "size": 11616,
+    "hash": 2598297289,
+    "id": 7902
+  },
+  "/09 LM1 Standard Kit/02 SD LM1 Standard Vinyl 01": {
+    "size": 29798,
+    "hash": 3321944699,
+    "id": 7906
+  },
+  "/09 LM1 Standard Kit/03 SD LM1 Standard Vinyl 02": {
+    "size": 20512,
+    "hash": 2744213039,
+    "id": 7914
+  },
+  "/09 LM1 Standard Kit/04 Clap LM1 Standard Vinyl 02": {
+    "size": 36944,
+    "hash": 2892156283,
+    "id": 7903
+  },
+  "/09 LM1 Standard Kit/05 Clap LM1 Standard Vinyl 03": {
+    "size": 22632,
+    "hash": 4139874775,
+    "id": 7910
+  },
+  "/09 LM1 Standard Kit/06 Rim LM1 Standard Vinyl 01": {
+    "size": 19072,
+    "hash": 1667752623,
+    "id": 7915
+  },
+  "/09 LM1 Standard Kit/07 Tom LM1 Standard Vinyl 02": {
+    "size": 18782,
+    "hash": 4041527263,
+    "id": 7905
+  },
+  "/09 LM1 Standard Kit/08 Tom LM1 Standard Vinyl 03": {
+    "size": 15410,
+    "hash": 816768811,
+    "id": 7904
+  },
+  "/09 LM1 Standard Kit/09 Tom LM1 Standard Vinyl 05": {
+    "size": 15124,
+    "hash": 2659295449,
+    "id": 7909
+  },
+  "/09 LM1 Standard Kit/10 HH LM1 Dust CH Vinyl": {
+    "size": 10804,
+    "hash": 1596943021,
+    "id": 7912
+  },
+  "/09 LM1 Standard Kit/11 HH LM1 Dust OH Vinyl": {
+    "size": 186092,
+    "hash": 3648617411,
+    "id": 7913
+  },
+  "/09 LM1 Standard Kit/12 Cowbell LM1 Standard Vinyl": {
+    "size": 9766,
+    "hash": 3978719389,
+    "id": 7911
+  },
+  "/09 LM1 Standard Kit/13 Conga LM1 Standard Vinyl 04": {
+    "size": 27216,
+    "hash": 404457313,
+    "id": 7908
+  },
+  "/09 LM1 Standard Kit/14 Conga LM1 Standard Vinyl 05": {
+    "size": 9880,
+    "hash": 3418746659,
+    "id": 7917
+  },
+  "/09 LM1 Standard Kit/15 Cabasa LM1 Standard Vinyl 03": {
+    "size": 9900,
+    "hash": 2096312753,
+    "id": 7916
+  },
+  "/09 LM1 Standard Kit/16 Tamb LM1 Standard Vinyl 02": {
+    "size": 20968,
+    "hash": 2312442907,
+    "id": 7907
+  },
+  "/10 LM1 FX Kit/01 BD DDD1 Verb Vinyl": {
+    "size": 52038,
+    "hash": 766915401,
+    "id": 7931
+  },
+  "/10 LM1 FX Kit/02 BD LM1 Verb Hall Vinyl": {
+    "size": 99886,
+    "hash": 4221408801,
+    "id": 7925
+  },
+  "/10 LM1 FX Kit/03 SD LM1 Verb Dark Vinyl": {
+    "size": 100760,
+    "hash": 130773495,
+    "id": 7928
+  },
+  "/10 LM1 FX Kit/04 SD LM1 Verb Slap Vinyl": {
+    "size": 39654,
+    "hash": 2834835831,
+    "id": 7929
+  },
+  "/10 LM1 FX Kit/05 Clap LM1 Verb Vinyl": {
+    "size": 59622,
+    "hash": 2026046313,
+    "id": 7932
+  },
+  "/10 LM1 FX Kit/06 Rim LM1 Verb Slap Vinyl": {
+    "size": 42308,
+    "hash": 1026267287,
+    "id": 7930
+  },
+  "/10 LM1 FX Kit/07 Tom LM1 Delay Flange Vinyl": {
+    "size": 81368,
+    "hash": 2173557951,
+    "id": 7927
+  },
+  "/10 LM1 FX Kit/08 HH LM1 Verb CH Vinyl": {
+    "size": 61874,
+    "hash": 4203206197,
+    "id": 7923
+  },
+  "/10 LM1 FX Kit/09 HH LM1 Verb Short CH Vinyl": {
+    "size": 41424,
+    "hash": 3100829549,
+    "id": 7926
+  },
+  "/10 LM1 FX Kit/10 HH LM1 Crush Delay OH Vinyl": {
+    "size": 165092,
+    "hash": 2653221561,
+    "id": 7921
+  },
+  "/10 LM1 FX Kit/11 Cowbell LM1 Mech Delay Vinyl": {
+    "size": 121502,
+    "hash": 2797108941,
+    "id": 7920
+  },
+  "/10 LM1 FX Kit/12 Cowbell LM1 Verb Delay Vinyl": {
+    "size": 97138,
+    "hash": 348809597,
+    "id": 7919
+  },
+  "/10 LM1 FX Kit/13 Cowbell LM1 Verb Hall Vinyl": {
+    "size": 208654,
+    "hash": 323208575,
+    "id": 7924
+  },
+  "/10 LM1 FX Kit/14 Conga LM1 Vari Slide Vinyl 01": {
+    "size": 66620,
+    "hash": 1773343857,
+    "id": 7922
+  },
+  "/10 LM1 FX Kit/15 Cabasa LM1 Delay Vinyl": {
+    "size": 34460,
+    "hash": 1597772077,
+    "id": 7933
+  },
+  "/10 LM1 FX Kit/16 Tamb LM1 Verb Flutter Vinyl": {
+    "size": 169306,
+    "hash": 1782610213,
+    "id": 7934
+  },
+  "/11 Lindrum Kit/01 BD Lindrum Dark Vinyl": {
+    "size": 14744,
+    "hash": 1889624797,
+    "id": 7951
+  },
+  "/11 Lindrum Kit/02 BD Lindrum Hi Vinyl": {
+    "size": 11600,
+    "hash": 1163969547,
+    "id": 7950
+  },
+  "/11 Lindrum Kit/03 BD Lindrum Standard Vinyl": {
+    "size": 15174,
+    "hash": 1338923233,
+    "id": 7945
+  },
+  "/11 Lindrum Kit/04 SD Lindrum Short Vinyl": {
+    "size": 10482,
+    "hash": 1605342527,
+    "id": 7947
+  },
+  "/11 Lindrum Kit/05 SD Lindrum Standard Vinyl": {
+    "size": 26794,
+    "hash": 798384075,
+    "id": 7938
+  },
+  "/11 Lindrum Kit/06 Clap Lindrum Standard Vinyl": {
+    "size": 17238,
+    "hash": 2272630905,
+    "id": 7942
+  },
+  "/11 Lindrum Kit/07 Rim Lindrum Standard Vinyl 02": {
+    "size": 21916,
+    "hash": 3818014355,
+    "id": 7939
+  },
+  "/11 Lindrum Kit/08 Tom Lindrum Standard Vinyl 01": {
+    "size": 71944,
+    "hash": 3180959393,
+    "id": 7943
+  },
+  "/11 Lindrum Kit/09 Tom Lindrum Standard Vinyl 04": {
+    "size": 45916,
+    "hash": 2693246085,
+    "id": 7936
+  },
+  "/11 Lindrum Kit/10 HH Lindrum Standard CH Vinyl": {
+    "size": 13142,
+    "hash": 268466509,
+    "id": 7949
+  },
+  "/11 Lindrum Kit/11 HH Lindrum Standard OH Vinyl": {
+    "size": 78956,
+    "hash": 908049959,
+    "id": 7948
+  },
+  "/11 Lindrum Kit/12 Ride Lindrum Standard Vinyl": {
+    "size": 181624,
+    "hash": 1095666875,
+    "id": 7937
+  },
+  "/11 Lindrum Kit/13 Cowbell Lindrum Dust Vinyl": {
+    "size": 22858,
+    "hash": 1519771523,
+    "id": 7946
+  },
+  "/11 Lindrum Kit/14 Cabasa Lindrum Standard Vinyl 01": {
+    "size": 12964,
+    "hash": 3552028683,
+    "id": 7940
+  },
+  "/11 Lindrum Kit/15 Cabasa Lindrum Standard Vinyl 02": {
+    "size": 6294,
+    "hash": 688657679,
+    "id": 7941
+  },
+  "/11 Lindrum Kit/16 Tamb Lindrum Standard Vinyl 02": {
+    "size": 15382,
+    "hash": 2531980751,
+    "id": 7944
+  },
+  "/12 Hellulator Kit/01 BD Drumulator Verb Hall Vinyl": {
+    "size": 76180,
+    "hash": 4235054359,
+    "id": 7966
+  },
+  "/12 Hellulator Kit/02 BD Drumulator Verb Scatter Crackle Vinyl": {
+    "size": 57096,
+    "hash": 916770895,
+    "id": 7954
+  },
+  "/12 Hellulator Kit/03 BD Drumulator Verb Scatter Vinyl": {
+    "size": 90594,
+    "hash": 2691262137,
+    "id": 7963
+  },
+  "/12 Hellulator Kit/04 SD Drumulator Lo Vinyl": {
+    "size": 10136,
+    "hash": 3282669263,
+    "id": 7959
+  },
+  "/12 Hellulator Kit/05 SD Drumulator Standard Vinyl": {
+    "size": 12330,
+    "hash": 2164448147,
+    "id": 7965
+  },
+  "/12 Hellulator Kit/06 SD Drumulator Verb Vinyl": {
+    "size": 101008,
+    "hash": 3124999179,
+    "id": 7967
+  },
+  "/12 Hellulator Kit/07 Clap Drumulator Standard Vinyl": {
+    "size": 14828,
+    "hash": 3227056303,
+    "id": 7961
+  },
+  "/12 Hellulator Kit/08 Rim Drumulator Slap Pitched Vinyl": {
+    "size": 43156,
+    "hash": 1663501335,
+    "id": 7962
+  },
+  "/12 Hellulator Kit/09 Rim Drumulator Standard Vinyl": {
+    "size": 16048,
+    "hash": 1884230731,
+    "id": 7955
+  },
+  "/12 Hellulator Kit/10 Tom Drumulator Hard Verb Vinyl 01": {
+    "size": 90406,
+    "hash": 1803564607,
+    "id": 7958
+  },
+  "/12 Hellulator Kit/11 Tom Drumulator Hard Verb Vinyl 02": {
+    "size": 79872,
+    "hash": 3595370297,
+    "id": 7957
+  },
+  "/12 Hellulator Kit/12 HH Drumulator Standard CH Vinyl": {
+    "size": 12494,
+    "hash": 2330491487,
+    "id": 7953
+  },
+  "/12 Hellulator Kit/13 HH Drumulator Standard OH Vinyl": {
+    "size": 40718,
+    "hash": 4263540491,
+    "id": 7956
+  },
+  "/12 Hellulator Kit/14 Cymbal Drumulator Standard Vinyl": {
+    "size": 76586,
+    "hash": 3122114397,
+    "id": 7964
+  },
+  "/12 Hellulator Kit/15 Cowbell Drumulator Verb Vinyl": {
+    "size": 95408,
+    "hash": 160344807,
+    "id": 7968
+  },
+  "/12 Hellulator Kit/16 Clave Drumulator Standard Vinyl": {
+    "size": 62420,
+    "hash": 344030757,
+    "id": 7960
+  },
+  "/13 DMX FX Kit/01 BD DMX Standard Vinyl": {
+    "size": 16070,
+    "hash": 3491191263,
+    "id": 7970
+  },
+  "/13 DMX FX Kit/02 BD DMX Verb Scatter Vinyl": {
+    "size": 53346,
+    "hash": 3697473641,
+    "id": 7974
+  },
+  "/13 DMX FX Kit/03 SD DMX Harmonize Vinyl": {
+    "size": 25662,
+    "hash": 3297181001,
+    "id": 7971
+  },
+  "/13 DMX FX Kit/04 SD DMX Verb Vinyl": {
+    "size": 54584,
+    "hash": 2128385509,
+    "id": 7982
+  },
+  "/13 DMX FX Kit/05 Clap DMX Verb Vinyl": {
+    "size": 24602,
+    "hash": 1499387285,
+    "id": 7975
+  },
+  "/13 DMX FX Kit/06 Tom DMX Phase Verb Vinyl 02": {
+    "size": 116804,
+    "hash": 2680447087,
+    "id": 7976
+  },
+  "/13 DMX FX Kit/07 Tom DMX Phase Verb Vinyl 03": {
+    "size": 104030,
+    "hash": 1137696693,
+    "id": 7979
+  },
+  "/13 DMX FX Kit/08 Tom DMX Phase Verb Vinyl 04": {
+    "size": 99564,
+    "hash": 2824465939,
+    "id": 7973
+  },
+  "/13 DMX FX Kit/09 Tom DMX Phase Verb Vinyl 05": {
+    "size": 49016,
+    "hash": 2581731311,
+    "id": 7983
+  },
+  "/13 DMX FX Kit/10 HH DMX Slap Wide CH Vinyl 01": {
+    "size": 43394,
+    "hash": 1093261749,
+    "id": 7981
+  },
+  "/13 DMX FX Kit/11 HH DMX Slap Wide CH Vinyl 02": {
+    "size": 32004,
+    "hash": 1126861593,
+    "id": 7977
+  },
+  "/13 DMX FX Kit/12 HH DMX Tambo CH Vinyl": {
+    "size": 7488,
+    "hash": 1384205691,
+    "id": 7972
+  },
+  "/13 DMX FX Kit/13 HH DMX Vari Bend OH Vinyl": {
+    "size": 17612,
+    "hash": 1685862255,
+    "id": 7985
+  },
+  "/13 DMX FX Kit/14 Ride DMX Vari Lo Vinyl": {
+    "size": 94588,
+    "hash": 1881599737,
+    "id": 7978
+  },
+  "/13 DMX FX Kit/15 Shaker DMX Standard Vinyl": {
+    "size": 27632,
+    "hash": 4188529817,
+    "id": 7980
+  },
+  "/13 DMX FX Kit/16 Tamb DMX Standard Vinyl 02": {
+    "size": 10798,
+    "hash": 567074563,
+    "id": 7984
+  },
+  "/14 DDD1 Kit/01 BD DDD1 Standard Vinyl": {
+    "size": 9584,
+    "hash": 1439658267,
+    "id": 7988
+  },
+  "/14 DDD1 Kit/02 SD DDD1 Standard Long Vinyl": {
+    "size": 35932,
+    "hash": 3415833587,
+    "id": 7987
+  },
+  "/14 DDD1 Kit/03 SD DDD1 Standard Short Vinyl": {
+    "size": 17192,
+    "hash": 876989097,
+    "id": 7999
+  },
+  "/14 DDD1 Kit/04 Clap DDD1 Standard Vinyl": {
+    "size": 9052,
+    "hash": 3040891429,
+    "id": 7990
+  },
+  "/14 DDD1 Kit/05 Rim DDD1 Standard Vinyl 01": {
+    "size": 8978,
+    "hash": 839379337,
+    "id": 7996
+  },
+  "/14 DDD1 Kit/06 Tom DDD1 Standard Vinyl 01": {
+    "size": 78542,
+    "hash": 3427762581,
+    "id": 8000
+  },
+  "/14 DDD1 Kit/07 Tom DDD1 Standard Vinyl 02": {
+    "size": 69940,
+    "hash": 2944262861,
+    "id": 7997
+  },
+  "/14 DDD1 Kit/08 Tom DDD1 Standard Vinyl 03": {
+    "size": 54238,
+    "hash": 596234371,
+    "id": 7991
+  },
+  "/14 DDD1 Kit/09 HH DDD1 Vari Hi CH Vinyl": {
+    "size": 10454,
+    "hash": 3947347637,
+    "id": 7994
+  },
+  "/14 DDD1 Kit/10 HH DDD1 Smooth OH Vinyl": {
+    "size": 52662,
+    "hash": 1257301967,
+    "id": 8002
+  },
+  "/14 DDD1 Kit/11 Clave DDD1 Standard Vinyl": {
+    "size": 10204,
+    "hash": 2488634475,
+    "id": 8001
+  },
+  "/14 DDD1 Kit/12 Cabasa DDD1 Lite Vinyl": {
+    "size": 10820,
+    "hash": 2782386169,
+    "id": 7995
+  },
+  "/14 DDD1 Kit/13 Triangle DDD1 Mute Vinyl": {
+    "size": 9522,
+    "hash": 101846691,
+    "id": 7993
+  },
+  "/14 DDD1 Kit/14 Triangle DDD1 Open Vinyl": {
+    "size": 91802,
+    "hash": 4254681973,
+    "id": 7989
+  },
+  "/14 DDD1 Kit/15 Guiro DDD1 Standard Long Vinyl": {
+    "size": 48982,
+    "hash": 3428813577,
+    "id": 7992
+  },
+  "/14 DDD1 Kit/16 Guiro DDD1 Standard Short Vinyl": {
+    "size": 6880,
+    "hash": 3665552663,
+    "id": 7998
+  },
+  "/15 Sub Nouveau Kit/01 BD 808 Vari Vinyl 02": {
+    "size": 65320,
+    "hash": 539199673,
+    "id": 8017
+  },
+  "/15 Sub Nouveau Kit/02 BD Perkons Sub Color Vinyl": {
+    "size": 163520,
+    "hash": 4061605147,
+    "id": 8005
+  },
+  "/15 Sub Nouveau Kit/03 BD Perkons Sub Deep Vinyl": {
+    "size": 206914,
+    "hash": 4149275527,
+    "id": 8011
+  },
+  "/15 Sub Nouveau Kit/04 Clap Monomachine Snap Hard Vinyl 01": {
+    "size": 13450,
+    "hash": 4263966523,
+    "id": 8007
+  },
+  "/15 Sub Nouveau Kit/05 Rim Machinedrum Soft Vinyl 02": {
+    "size": 14740,
+    "hash": 4189297683,
+    "id": 8013
+  },
+  "/15 Sub Nouveau Kit/06 Rim RX5 Dark Vinyl 01": {
+    "size": 8432,
+    "hash": 2944487973,
+    "id": 8010
+  },
+  "/15 Sub Nouveau Kit/07 Tom 808 Standard Vinyl 01": {
+    "size": 78242,
+    "hash": 2978969047,
+    "id": 8014
+  },
+  "/15 Sub Nouveau Kit/08 Tom 808 Standard Vinyl 02": {
+    "size": 77208,
+    "hash": 642538719,
+    "id": 8015
+  },
+  "/15 Sub Nouveau Kit/09 Tom 808 Standard Vinyl 03": {
+    "size": 54636,
+    "hash": 3509858019,
+    "id": 8018
+  },
+  "/15 Sub Nouveau Kit/10 HH Perkons Lite CH Vinyl 01": {
+    "size": 5646,
+    "hash": 672878195,
+    "id": 8006
+  },
+  "/15 Sub Nouveau Kit/11 HH Perkons Lite CH Vinyl 02": {
+    "size": 5646,
+    "hash": 2592741835,
+    "id": 8019
+  },
+  "/15 Sub Nouveau Kit/12 HH 808 Crunch OH Vinyl": {
+    "size": 33758,
+    "hash": 1414199179,
+    "id": 8016
+  },
+  "/15 Sub Nouveau Kit/13 HH MPC1 Vari Lo OH Vinyl 01": {
+    "size": 36694,
+    "hash": 2887280627,
+    "id": 8004
+  },
+  "/15 Sub Nouveau Kit/14 HH VD Whoosh OH Vinyl": {
+    "size": 22950,
+    "hash": 1457784123,
+    "id": 8009
+  },
+  "/15 Sub Nouveau Kit/15 Ride Drumulator Vari Bend Vinyl": {
+    "size": 47808,
+    "hash": 2231104985,
+    "id": 8008
+  },
+  "/15 Sub Nouveau Kit/16 Tamb DDD1 Standard Bell Vinyl": {
+    "size": 30590,
+    "hash": 1606065009,
+    "id": 8012
+  },
+  "/16 Laser Kit/01 BD 909 Heat Vinyl 02": {
+    "size": 39600,
+    "hash": 727840349,
+    "id": 8025
+  },
+  "/16 Laser Kit/02 BD Lancet Crackle Vinyl": {
+    "size": 344196,
+    "hash": 1114739263,
+    "id": 8028
+  },
+  "/16 Laser Kit/03 SD 606 Flange Vinyl 03": {
+    "size": 30208,
+    "hash": 1671109183,
+    "id": 8036
+  },
+  "/16 Laser Kit/04 Clap 505 Flange Vinyl 02": {
+    "size": 30438,
+    "hash": 2143149591,
+    "id": 8032
+  },
+  "/16 Laser Kit/05 Rim Modular Skin Vinyl": {
+    "size": 10362,
+    "hash": 3999044119,
+    "id": 8024
+  },
+  "/16 Laser Kit/06 Tom DMX Phase Verb Vinyl 01": {
+    "size": 88204,
+    "hash": 1476648597,
+    "id": 8023
+  },
+  "/16 Laser Kit/07 Tom Modular Synth Vinyl": {
+    "size": 47454,
+    "hash": 3656849613,
+    "id": 8027
+  },
+  "/16 Laser Kit/08 HH Wendel Vari Hi CH Vinyl": {
+    "size": 7406,
+    "hash": 1181706615,
+    "id": 8030
+  },
+  "/16 Laser Kit/09 HH DMX Standard OH Vinyl": {
+    "size": 23070,
+    "hash": 909810229,
+    "id": 8035
+  },
+  "/16 Laser Kit/10 HH Rhythm Dirt Hi OH Vinyl": {
+    "size": 49294,
+    "hash": 2732840259,
+    "id": 8021
+  },
+  "/16 Laser Kit/11 Cymbal 606 Vari Twist Vinyl": {
+    "size": 101302,
+    "hash": 203061181,
+    "id": 8029
+  },
+  "/16 Laser Kit/12 Cowbell 626 Delay Dive Vinyl": {
+    "size": 164570,
+    "hash": 2492615631,
+    "id": 8033
+  },
+  "/16 Laser Kit/13 Cowbell 626 Delay Verb Vinyl": {
+    "size": 436058,
+    "hash": 2271616607,
+    "id": 8034
+  },
+  "/16 Laser Kit/14 Clave Bohm Verb Delay Vinyl": {
+    "size": 103220,
+    "hash": 2799701423,
+    "id": 8031
+  },
+  "/16 Laser Kit/15 Smack Modular Zap Vinyl": {
+    "size": 19672,
+    "hash": 588930371,
+    "id": 8022
+  },
+  "/16 Laser Kit/16 FX Drag Vinyl 02": {
+    "size": 13180,
+    "hash": 3951784731,
+    "id": 8026
+  },
+  "/17 Modern Heat Kit/01 BD LXR Lo Vinyl": {
+    "size": 23522,
+    "hash": 3667337237,
+    "id": 8050
+  },
+  "/17 Modern Heat Kit/02 BD Xbase Tone Vari Vinyl": {
+    "size": 62966,
+    "hash": 1239935737,
+    "id": 8047
+  },
+  "/17 Modern Heat Kit/03 SD LXR Sharp Bright Vinyl": {
+    "size": 45482,
+    "hash": 2679884439,
+    "id": 8039
+  },
+  "/17 Modern Heat Kit/04 SD Perkons Noise Vinyl": {
+    "size": 26688,
+    "hash": 3377878663,
+    "id": 8043
+  },
+  "/17 Modern Heat Kit/05 Clap LXR Noise Dark Vinyl": {
+    "size": 51704,
+    "hash": 3760479615,
+    "id": 8051
+  },
+  "/17 Modern Heat Kit/06 Clap Machinedrum Standard Vinyl": {
+    "size": 12406,
+    "hash": 3852777713,
+    "id": 8049
+  },
+  "/17 Modern Heat Kit/07 Tom LXR Bend Bass Vinyl 01": {
+    "size": 96836,
+    "hash": 63045449,
+    "id": 8046
+  },
+  "/17 Modern Heat Kit/08 Tom LXR Bend Bass Vinyl 02": {
+    "size": 107192,
+    "hash": 3423701117,
+    "id": 8042
+  },
+  "/17 Modern Heat Kit/09 Tom LXR Bend Bass Vinyl 03": {
+    "size": 99014,
+    "hash": 1133484125,
+    "id": 8038
+  },
+  "/17 Modern Heat Kit/10 Tom LXR Deep Sub Vinyl": {
+    "size": 101266,
+    "hash": 370887749,
+    "id": 8045
+  },
+  "/17 Modern Heat Kit/11 HH MPC1 Dust CH Vinyl": {
+    "size": 19348,
+    "hash": 3935252335,
+    "id": 8044
+  },
+  "/17 Modern Heat Kit/12 HH MR10 Standard CH Vinyl": {
+    "size": 8056,
+    "hash": 2443714081,
+    "id": 8041
+  },
+  "/17 Modern Heat Kit/13 HH Xbase Noise Tite CH Vinyl 02": {
+    "size": 9096,
+    "hash": 2922657381,
+    "id": 8053
+  },
+  "/17 Modern Heat Kit/14 HH MPC1 Dirt OH Vinyl": {
+    "size": 115138,
+    "hash": 755837789,
+    "id": 8048
+  },
+  "/17 Modern Heat Kit/15 HH MR10 Standard OH Vinyl": {
+    "size": 76512,
+    "hash": 3559190123,
+    "id": 8052
+  },
+  "/17 Modern Heat Kit/16 HH Xbase Noise Crush OH Vinyl 01": {
+    "size": 53692,
+    "hash": 1925519987,
+    "id": 8040
+  },
+  "/18 Mixed Club Kit/01 BD 909 Crunch Lite Vinyl 02": {
+    "size": 13266,
+    "hash": 2436338991,
+    "id": 8069
+  },
+  "/18 Mixed Club Kit/02 BD Modular Wiggle Vinyl": {
+    "size": 31088,
+    "hash": 833211667,
+    "id": 8068
+  },
+  "/18 Mixed Club Kit/03 BD Xbase Short Vinyl": {
+    "size": 22198,
+    "hash": 643509579,
+    "id": 8055
+  },
+  "/18 Mixed Club Kit/04 SD 626 Standard Vinyl": {
+    "size": 10436,
+    "hash": 2797553863,
+    "id": 8059
+  },
+  "/18 Mixed Club Kit/05 SD 909 Tite Vinyl 01": {
+    "size": 25546,
+    "hash": 967932789,
+    "id": 8058
+  },
+  "/18 Mixed Club Kit/06 SD 909 Tite Vinyl 02": {
+    "size": 32042,
+    "hash": 2273645777,
+    "id": 8065
+  },
+  "/18 Mixed Club Kit/07 Clap DMX Standard Vinyl": {
+    "size": 17792,
+    "hash": 802100269,
+    "id": 8057
+  },
+  "/18 Mixed Club Kit/08 Clap Xbase Air Vinyl 02": {
+    "size": 16118,
+    "hash": 2919835263,
+    "id": 8056
+  },
+  "/18 Mixed Club Kit/09 HH 626 Standard CH Vinyl": {
+    "size": 13950,
+    "hash": 922471217,
+    "id": 8067
+  },
+  "/18 Mixed Club Kit/10 HH 808 Phase CH Vinyl": {
+    "size": 11032,
+    "hash": 3167878931,
+    "id": 8060
+  },
+  "/18 Mixed Club Kit/11 HH Modular Noise CH Vinyl": {
+    "size": 14116,
+    "hash": 1176693153,
+    "id": 8063
+  },
+  "/18 Mixed Club Kit/12 HH 626 Standard OH Vinyl": {
+    "size": 31310,
+    "hash": 893006905,
+    "id": 8062
+  },
+  "/18 Mixed Club Kit/13 HH 808 Dirt OH Vinyl": {
+    "size": 65662,
+    "hash": 3930529873,
+    "id": 8070
+  },
+  "/18 Mixed Club Kit/14 HH MPC1 Dust OH Vinyl": {
+    "size": 132048,
+    "hash": 1353858407,
+    "id": 8066
+  },
+  "/18 Mixed Club Kit/15 HH MPC1 Res OH Vinyl 01": {
+    "size": 101544,
+    "hash": 4286057285,
+    "id": 8064
+  },
+  "/18 Mixed Club Kit/16 HH Xbase Air OH Vinyl": {
+    "size": 23520,
+    "hash": 3647872189,
+    "id": 8061
+  },
+  "/19 Galactic Kit/01 BD Perkons Hard Vinyl": {
+    "size": 109306,
+    "hash": 622811087,
+    "id": 8078
+  },
+  "/19 Galactic Kit/02 SD LXR Fat Noise Vinyl": {
+    "size": 103856,
+    "hash": 2984106697,
+    "id": 8085
+  },
+  "/19 Galactic Kit/03 Clap Machinedrum Hands Vinyl": {
+    "size": 28822,
+    "hash": 4086217071,
+    "id": 8082
+  },
+  "/19 Galactic Kit/04 Tom 909 Vari Vinyl 01": {
+    "size": 38028,
+    "hash": 2944213017,
+    "id": 8084
+  },
+  "/19 Galactic Kit/05 HH Perkons Dust CH Vinyl": {
+    "size": 13724,
+    "hash": 1168921659,
+    "id": 8080
+  },
+  "/19 Galactic Kit/06 HH Perkons Standard CH Vinyl 02": {
+    "size": 4982,
+    "hash": 1920969047,
+    "id": 8087
+  },
+  "/19 Galactic Kit/07 HH Xbase Noise Dark CH Vinyl 02": {
+    "size": 15014,
+    "hash": 1408286411,
+    "id": 8083
+  },
+  "/19 Galactic Kit/08 HH LXR Res OH Vinyl 01": {
+    "size": 402092,
+    "hash": 2596525909,
+    "id": 8074
+  },
+  "/19 Galactic Kit/09 HH LXR Res OH Vinyl 02": {
+    "size": 379870,
+    "hash": 1771259117,
+    "id": 8079
+  },
+  "/19 Galactic Kit/10 Cymbal Perkons Vari Bend Vinyl 01": {
+    "size": 173800,
+    "hash": 1621407321,
+    "id": 8072
+  },
+  "/19 Galactic Kit/11 Ride 707 Vari Crush Lo Vinyl": {
+    "size": 323836,
+    "hash": 1511672765,
+    "id": 8077
+  },
+  "/19 Galactic Kit/12 Click LXR Soft Vinyl": {
+    "size": 10822,
+    "hash": 3032628277,
+    "id": 8073
+  },
+  "/19 Galactic Kit/13 Blip Perkons Delay Stutter Vinyl 02": {
+    "size": 113860,
+    "hash": 3509728175,
+    "id": 8076
+  },
+  "/19 Galactic Kit/14 Blip Perkons Delay Stutter Vinyl 05": {
+    "size": 48918,
+    "hash": 2449751829,
+    "id": 8075
+  },
+  "/19 Galactic Kit/15 Stun Perkons Delay Vinyl 01": {
+    "size": 104702,
+    "hash": 3464758351,
+    "id": 8086
+  },
+  "/19 Galactic Kit/16 Stun Perkons Delay Vinyl 02": {
+    "size": 85504,
+    "hash": 2957266251,
+    "id": 8081
+  },
+  "/20 Dystopian Tech Kit/01 BD 606 Long Vinyl": {
+    "size": 135494,
+    "hash": 237854535,
+    "id": 8091
+  },
+  "/20 Dystopian Tech Kit/02 BD Modular Sub Vinyl 01": {
+    "size": 134352,
+    "hash": 2065833347,
+    "id": 8094
+  },
+  "/20 Dystopian Tech Kit/03 SD 606 Dark Lo Vinyl 02": {
+    "size": 32976,
+    "hash": 497863703,
+    "id": 8101
+  },
+  "/20 Dystopian Tech Kit/04 SD 707 Verb Vinyl": {
+    "size": 87594,
+    "hash": 1508273683,
+    "id": 8102
+  },
+  "/20 Dystopian Tech Kit/05 SD 808 Verb Vinyl 01": {
+    "size": 35192,
+    "hash": 1511090633,
+    "id": 8096
+  },
+  "/20 Dystopian Tech Kit/06 Clap 505 Flange Vinyl 01": {
+    "size": 38800,
+    "hash": 131633325,
+    "id": 8099
+  },
+  "/20 Dystopian Tech Kit/07 Tom Machinedrum Broken Vinyl": {
+    "size": 26476,
+    "hash": 869309621,
+    "id": 8103
+  },
+  "/20 Dystopian Tech Kit/08 Tom Modular Wobble Vinyl": {
+    "size": 115236,
+    "hash": 1003220497,
+    "id": 8100
+  },
+  "/20 Dystopian Tech Kit/09 Tom Perkons Skin Big Vinyl 01": {
+    "size": 74674,
+    "hash": 727947241,
+    "id": 8098
+  },
+  "/20 Dystopian Tech Kit/10 HH MR10 Dust CH Vinyl": {
+    "size": 21160,
+    "hash": 3207899829,
+    "id": 8104
+  },
+  "/20 Dystopian Tech Kit/11 HH 606 Sharp OH Gate Vinyl": {
+    "size": 86608,
+    "hash": 1927561827,
+    "id": 8095
+  },
+  "/20 Dystopian Tech Kit/12 HH MR10 Dirt OH Vinyl": {
+    "size": 91004,
+    "hash": 3949108409,
+    "id": 8089
+  },
+  "/20 Dystopian Tech Kit/13 Guiro CR78 Bend Vinyl 01": {
+    "size": 89490,
+    "hash": 3623867811,
+    "id": 8092
+  },
+  "/20 Dystopian Tech Kit/14 Bell Modular Hard Vinyl": {
+    "size": 22090,
+    "hash": 341428931,
+    "id": 8097
+  },
+  "/20 Dystopian Tech Kit/15 Laser Modular Tight Vinyl": {
+    "size": 24210,
+    "hash": 2699008109,
+    "id": 8093
+  },
+  "/20 Dystopian Tech Kit/16 Duck Wendel Vari Vinyl 05": {
+    "size": 16270,
+    "hash": 2298042767,
+    "id": 8090
+  },
+  "/21 Dr Dust Kit/01 BD 626 Standard Vinyl": {
+    "size": 15672,
+    "hash": 3891472471,
+    "id": 8108
+  },
+  "/21 Dr Dust Kit/02 BD Bohm Standard Vinyl": {
+    "size": 15828,
+    "hash": 3598757895,
+    "id": 8113
+  },
+  "/21 Dr Dust Kit/03 BD Siel Dust Vinyl": {
+    "size": 9418,
+    "hash": 41919387,
+    "id": 8110
+  },
+  "/21 Dr Dust Kit/04 SD Bohm Standard Mini Vinyl": {
+    "size": 16604,
+    "hash": 3104895159,
+    "id": 8109
+  },
+  "/21 Dr Dust Kit/05 SD Sakata Standard Vinyl": {
+    "size": 15582,
+    "hash": 4071867391,
+    "id": 8112
+  },
+  "/21 Dr Dust Kit/06 SD Siel Standard Vinyl 01": {
+    "size": 15542,
+    "hash": 859543191,
+    "id": 8121
+  },
+  "/21 Dr Dust Kit/07 SD Siel Standard Vinyl 02": {
+    "size": 9826,
+    "hash": 1293756613,
+    "id": 8116
+  },
+  "/21 Dr Dust Kit/08 Clap Bohm Standard Vinyl": {
+    "size": 8636,
+    "hash": 1103377099,
+    "id": 8114
+  },
+  "/21 Dr Dust Kit/09 Rim 626 Standard Vinyl 01": {
+    "size": 22036,
+    "hash": 4019983483,
+    "id": 8117
+  },
+  "/21 Dr Dust Kit/10 Rim Bohm Standard Vinyl 02": {
+    "size": 3736,
+    "hash": 786142425,
+    "id": 8115
+  },
+  "/21 Dr Dust Kit/11 HH Bohm Standard CH Vinyl": {
+    "size": 5464,
+    "hash": 2208823053,
+    "id": 8107
+  },
+  "/21 Dr Dust Kit/12 HH Sakata Standard CH Vinyl": {
+    "size": 7514,
+    "hash": 2328603249,
+    "id": 8111
+  },
+  "/21 Dr Dust Kit/13 HH Bohm Bright OH Vinyl": {
+    "size": 23438,
+    "hash": 3670960687,
+    "id": 8120
+  },
+  "/21 Dr Dust Kit/14 Cymbal Bohm Attack Vinyl": {
+    "size": 82150,
+    "hash": 1009426649,
+    "id": 8119
+  },
+  "/21 Dr Dust Kit/15 Ride Sakata Dust Vinyl": {
+    "size": 78204,
+    "hash": 2432803141,
+    "id": 8106
+  },
+  "/21 Dr Dust Kit/16 Clave Bohm Standard Vinyl": {
+    "size": 26998,
+    "hash": 907512021,
+    "id": 8118
+  },
+  "/22 Lo Verb Kit/01 BD 808 Verb Hall Vinyl 01": {
+    "size": 159862,
+    "hash": 881372535,
+    "id": 8135
+  },
+  "/22 Lo Verb Kit/02 BD 808 Verb Hall Vinyl 03": {
+    "size": 104518,
+    "hash": 1539727859,
+    "id": 8124
+  },
+  "/22 Lo Verb Kit/03 SD LM1 Verb Slap Crackle Vinyl": {
+    "size": 43364,
+    "hash": 1617696993,
+    "id": 8138
+  },
+  "/22 Lo Verb Kit/04 SD Wendel Verb Vinyl": {
+    "size": 267148,
+    "hash": 2245643469,
+    "id": 8129
+  },
+  "/22 Lo Verb Kit/05 Clap Claptrap Air Vinyl": {
+    "size": 92536,
+    "hash": 2987006827,
+    "id": 8123
+  },
+  "/22 Lo Verb Kit/06 Rim 626 Standard Vinyl 02": {
+    "size": 5110,
+    "hash": 1007796343,
+    "id": 8131
+  },
+  "/22 Lo Verb Kit/07 Tom 707 Delay Vinyl 03": {
+    "size": 80132,
+    "hash": 4174168983,
+    "id": 8126
+  },
+  "/22 Lo Verb Kit/08 Tom 707 Delay Vinyl 04": {
+    "size": 90030,
+    "hash": 73750809,
+    "id": 8130
+  },
+  "/22 Lo Verb Kit/09 HH 707 Delay CH Vinyl": {
+    "size": 46896,
+    "hash": 1874533983,
+    "id": 8128
+  },
+  "/22 Lo Verb Kit/10 HH 505 Heavy OH Vinyl": {
+    "size": 42290,
+    "hash": 1666588949,
+    "id": 8127
+  },
+  "/22 Lo Verb Kit/11 Cymbal 606 Vari Dirt Vinyl": {
+    "size": 135040,
+    "hash": 1042591829,
+    "id": 8137
+  },
+  "/22 Lo Verb Kit/12 Cymbal MPC1 Vari Hi Vinyl 01": {
+    "size": 61518,
+    "hash": 389786817,
+    "id": 8134
+  },
+  "/22 Lo Verb Kit/13 Conga 727 Delay Soft Vinyl 02": {
+    "size": 81938,
+    "hash": 2947357685,
+    "id": 8132
+  },
+  "/22 Lo Verb Kit/14 Shaker Rhythm Noise Vinyl": {
+    "size": 14554,
+    "hash": 1194503795,
+    "id": 8136
+  },
+  "/22 Lo Verb Kit/15 Cabasa LM1 Standard Vinyl 01": {
+    "size": 25764,
+    "hash": 1358750187,
+    "id": 8133
+  },
+  "/22 Lo Verb Kit/16 Echo Wendel Standard Vinyl": {
+    "size": 110458,
+    "hash": 2426546551,
+    "id": 8125
+  },
+  "/23 Mini Ace Kit/01 BD Minipops OH Vinyl": {
+    "size": 41374,
+    "hash": 2261505329,
+    "id": 8148
+  },
+  "/23 Mini Ace Kit/02 BD Minipops Standard Vinyl": {
+    "size": 26944,
+    "hash": 826863205,
+    "id": 8153
+  },
+  "/23 Mini Ace Kit/03 BD Rhythm Standard Vinyl": {
+    "size": 12874,
+    "hash": 1851462433,
+    "id": 8150
+  },
+  "/23 Mini Ace Kit/04 SD Minipops Standard Vinyl": {
+    "size": 9500,
+    "hash": 2087889119,
+    "id": 8155
+  },
+  "/23 Mini Ace Kit/05 SD Rhythm Ace Standard Vinyl": {
+    "size": 13936,
+    "hash": 2436186661,
+    "id": 8149
+  },
+  "/23 Mini Ace Kit/06 Tom Minipops Hat Vinyl": {
+    "size": 50418,
+    "hash": 2145611825,
+    "id": 8140
+  },
+  "/23 Mini Ace Kit/07 Tom Rhythm Ace Standard Vinyl 01": {
+    "size": 56016,
+    "hash": 1303522307,
+    "id": 8151
+  },
+  "/23 Mini Ace Kit/08 Tom Rhythm Ace Standard Vinyl 02": {
+    "size": 57396,
+    "hash": 2304734387,
+    "id": 8141
+  },
+  "/23 Mini Ace Kit/09 HH Minipops Heavy CH Vinyl": {
+    "size": 14782,
+    "hash": 2917548161,
+    "id": 8152
+  },
+  "/23 Mini Ace Kit/10 HH Minipops Standard CH Vinyl": {
+    "size": 11288,
+    "hash": 1463316699,
+    "id": 8142
+  },
+  "/23 Mini Ace Kit/11 HH Rhythm Ace CH Vinyl": {
+    "size": 22088,
+    "hash": 3664322419,
+    "id": 8144
+  },
+  "/23 Mini Ace Kit/12 HH Rhythm Ace OH Vinyl": {
+    "size": 58220,
+    "hash": 514647969,
+    "id": 8145
+  },
+  "/23 Mini Ace Kit/13 Clave Minipops Drive Vinyl": {
+    "size": 13020,
+    "hash": 4208281587,
+    "id": 8146
+  },
+  "/23 Mini Ace Kit/14 Clave Minipops Jr Standard Vinyl 02": {
+    "size": 17560,
+    "hash": 1603759011,
+    "id": 8154
+  },
+  "/23 Mini Ace Kit/15 Clave Minipops Standard Vinyl 01": {
+    "size": 25900,
+    "hash": 3179473135,
+    "id": 8143
+  },
+  "/23 Mini Ace Kit/16 Clave Rhythm Ace Standard Vinyl": {
+    "size": 29752,
+    "hash": 2152804221,
+    "id": 8147
+  },
+  "/24 Future Perc Kit/01 Tom LXR Deep Vari Vinyl": {
+    "size": 142884,
+    "hash": 3936243711,
+    "id": 8168
+  },
+  "/24 Future Perc Kit/02 Tom LXR Pluck Vinyl 02": {
+    "size": 44388,
+    "hash": 3213738115,
+    "id": 8165
+  },
+  "/24 Future Perc Kit/03 Tom LXR Pluck Vinyl 05": {
+    "size": 26736,
+    "hash": 3413572715,
+    "id": 8157
+  },
+  "/24 Future Perc Kit/04 Tom Perkons Pluck Vinyl 01": {
+    "size": 44348,
+    "hash": 2899252227,
+    "id": 8163
+  },
+  "/24 Future Perc Kit/05 Bongo CR78 Pop Vinyl 01": {
+    "size": 20070,
+    "hash": 3746094809,
+    "id": 8164
+  },
+  "/24 Future Perc Kit/06 Bongo CR78 Pop Vinyl 02": {
+    "size": 12394,
+    "hash": 3461367333,
+    "id": 8172
+  },
+  "/24 Future Perc Kit/07 Bongo CR78 Snap Vinyl 01": {
+    "size": 42114,
+    "hash": 502326879,
+    "id": 8167
+  },
+  "/24 Future Perc Kit/08 Bongo CR78 Snap Vinyl 02": {
+    "size": 22800,
+    "hash": 2354938883,
+    "id": 8170
+  },
+  "/24 Future Perc Kit/09 Click LXR Metal Vinyl": {
+    "size": 17924,
+    "hash": 2593531933,
+    "id": 8162
+  },
+  "/24 Future Perc Kit/10 Laser LXR Dark Vinyl": {
+    "size": 14878,
+    "hash": 3773635831,
+    "id": 8166
+  },
+  "/24 Future Perc Kit/11 Laser LXR Snap Vinyl 02": {
+    "size": 45440,
+    "hash": 1309924269,
+    "id": 8160
+  },
+  "/24 Future Perc Kit/12 Laser Modular Alien Deep Vinyl 01": {
+    "size": 40542,
+    "hash": 2962354665,
+    "id": 8169
+  },
+  "/24 Future Perc Kit/13 Laser Modular Alien Stun Vinyl 02": {
+    "size": 50250,
+    "hash": 2629818147,
+    "id": 8158
+  },
+  "/24 Future Perc Kit/14 Laser Perkons Splat Vinyl": {
+    "size": 19634,
+    "hash": 3915092921,
+    "id": 8171
+  },
+  "/24 Future Perc Kit/15 Blip Modular Res Vinyl": {
+    "size": 10082,
+    "hash": 508495449,
+    "id": 8159
+  },
+  "/24 Future Perc Kit/16 Rip Perkons Pop Vinyl": {
+    "size": 11320,
+    "hash": 2436819503,
+    "id": 8161
+  },
+  "/25 Hand Drum Kit/01 Conga 505 Standard Vinyl 02": {
+    "size": 15366,
+    "hash": 2776376445,
+    "id": 8189
+  },
+  "/25 Hand Drum Kit/02 Conga 505 Standard Vinyl 03": {
+    "size": 32330,
+    "hash": 915674369,
+    "id": 8182
+  },
+  "/25 Hand Drum Kit/03 Conga DDD1 Mute Vinyl 01": {
+    "size": 26064,
+    "hash": 3065496099,
+    "id": 8181
+  },
+  "/25 Hand Drum Kit/04 Conga DDD1 Mute Vinyl 02": {
+    "size": 33202,
+    "hash": 1953428841,
+    "id": 8187
+  },
+  "/25 Hand Drum Kit/05 Conga Lindrum Standard Vinyl 01": {
+    "size": 49404,
+    "hash": 1136286965,
+    "id": 8179
+  },
+  "/25 Hand Drum Kit/06 Conga Lindrum Tube Vinyl 01": {
+    "size": 100090,
+    "hash": 1306815145,
+    "id": 8188
+  },
+  "/25 Hand Drum Kit/07 Conga Lindrum Tube Vinyl 02": {
+    "size": 69582,
+    "hash": 2985919295,
+    "id": 8174
+  },
+  "/25 Hand Drum Kit/08 Conga Lindrum Tube Vinyl 03": {
+    "size": 30376,
+    "hash": 1196142255,
+    "id": 8184
+  },
+  "/25 Hand Drum Kit/09 Conga MR16 Standard Vinyl 01": {
+    "size": 51586,
+    "hash": 2827879047,
+    "id": 8178
+  },
+  "/25 Hand Drum Kit/10 Bongo 727 Standard Vinyl 01": {
+    "size": 26888,
+    "hash": 1865210015,
+    "id": 8185
+  },
+  "/25 Hand Drum Kit/11 Bongo 727 Standard Vinyl 02": {
+    "size": 23998,
+    "hash": 1221109543,
+    "id": 8180
+  },
+  "/25 Hand Drum Kit/12 Bongo DDD1 Standard Vinyl 01": {
+    "size": 51586,
+    "hash": 3164993245,
+    "id": 8175
+  },
+  "/25 Hand Drum Kit/13 Bongo DDD1 Standard Vinyl 02": {
+    "size": 22404,
+    "hash": 153203393,
+    "id": 8183
+  },
+  "/25 Hand Drum Kit/14 Block MR16 Standard Vinyl": {
+    "size": 12906,
+    "hash": 611132271,
+    "id": 8177
+  },
+  "/25 Hand Drum Kit/15 Block Machinedrum Standard Vinyl": {
+    "size": 52414,
+    "hash": 2673205011,
+    "id": 8186
+  },
+  "/25 Hand Drum Kit/16 Block Monomachine Standard Vinyl": {
+    "size": 15886,
+    "hash": 2741859189,
+    "id": 8176
+  }
+}

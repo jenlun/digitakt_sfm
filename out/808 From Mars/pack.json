@@ -1,0 +1,2000 @@
+{
+  "pack": "808 From Mars",
+  "bank": "808",
+  "format": "48kHz/16bit/mono",
+  "kits": [
+    {
+      "no": 1,
+      "name": "Clean Kit 01",
+      "sounds": [
+        {
+          "track": 1,
+          "name": "K01 BD ADC04",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/01 Clean Kit 01/01 BD A 808 Decay C 04.wav",
+          "source": "WAV/02. Kits/01. Clean Kit 01/BD A 808 Decay C 04.wav",
+          "sfz_key": 60
+        },
+        {
+          "track": 2,
+          "name": "K01 BD BDC02",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/01 Clean Kit 01/02 BD B 808 Decay C 02.wav",
+          "source": "WAV/02. Kits/01. Clean Kit 01/BD B 808 Decay C 02.wav",
+          "sfz_key": 61
+        },
+        {
+          "track": 3,
+          "name": "K01 BD ADF04",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/01 Clean Kit 01/03 BD A 808 Decay F 04.wav",
+          "source": "WAV/02. Kits/01. Clean Kit 01/BD A 808 Decay F 04.wav",
+          "sfz_key": 62
+        },
+        {
+          "track": 4,
+          "name": "K01 SD CTA05",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/01 Clean Kit 01/04 SD C 808 Tone A 05.wav",
+          "source": "WAV/02. Kits/01. Clean Kit 01/SD C 808 Tone A 05.wav",
+          "sfz_key": 63
+        },
+        {
+          "track": 5,
+          "name": "K01 SD CTC05",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/01 Clean Kit 01/05 SD C 808 Tone C 05.wav",
+          "source": "WAV/02. Kits/01. Clean Kit 01/SD C 808 Tone C 05.wav",
+          "sfz_key": 64
+        },
+        {
+          "track": 6,
+          "name": "K01 LT B11",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/01 Clean Kit 01/06 Tom Low B 808 11.wav",
+          "source": "WAV/02. Kits/01. Clean Kit 01/Tom Low B 808 11.wav",
+          "sfz_key": 65
+        },
+        {
+          "track": 7,
+          "name": "K01 CH Cmb",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/01 Clean Kit 01/07 CH Combo 808.wav",
+          "source": "WAV/02. Kits/01. Clean Kit 01/CH Combo 808.wav",
+          "sfz_key": 66
+        },
+        {
+          "track": 8,
+          "name": "K01 MT B11",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/01 Clean Kit 01/08 Tom Mid B 808 11.wav",
+          "source": "WAV/02. Kits/01. Clean Kit 01/Tom Mid B 808 11.wav",
+          "sfz_key": 67
+        },
+        {
+          "track": 9,
+          "name": "K01 OH D05",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/01 Clean Kit 01/09 OH 808 Decay 05.wav",
+          "source": "WAV/02. Kits/01. Clean Kit 01/OH 808 Decay 05.wav",
+          "sfz_key": 68
+        },
+        {
+          "track": 10,
+          "name": "K01 HT B08",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/01 Clean Kit 01/10 Tom Hi B 808 08.wav",
+          "source": "WAV/02. Kits/01. Clean Kit 01/Tom Hi B 808 08.wav",
+          "sfz_key": 69
+        },
+        {
+          "track": 11,
+          "name": "K01 CY ADC01",
+          "tags": [
+            "CYMBAL"
+          ],
+          "sample": "samples/Kits/01 Clean Kit 01/11 Cym A 808 Decay C 01.wav",
+          "source": "WAV/02. Kits/01. Clean Kit 01/Cym A 808 Decay C 01.wav",
+          "sfz_key": 70
+        },
+        {
+          "track": 12,
+          "name": "K01 RS A",
+          "tags": [
+            "RIMSHOT"
+          ],
+          "sample": "samples/Kits/01 Clean Kit 01/12 Rim Shot A 808.wav",
+          "source": "WAV/02. Kits/01. Clean Kit 01/Rim Shot A 808.wav",
+          "sfz_key": 71
+        },
+        {
+          "track": 13,
+          "name": "K01 CP ATp",
+          "tags": [
+            "CLAP"
+          ],
+          "sample": "samples/Kits/01 Clean Kit 01/13 Clap A 808 Tape.wav",
+          "source": "WAV/02. Kits/01. Clean Kit 01/Clap A 808 Tape.wav",
+          "sfz_key": 72
+        },
+        {
+          "track": 14,
+          "name": "K01 CB A",
+          "tags": [
+            "COWBELL"
+          ],
+          "sample": "samples/Kits/01 Clean Kit 01/14 Cowbell A 808.wav",
+          "source": "WAV/02. Kits/01. Clean Kit 01/Cowbell A 808.wav",
+          "sfz_key": 73
+        },
+        {
+          "track": 15,
+          "name": "K01 MA B",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/01 Clean Kit 01/15 Maracas B 808.wav",
+          "source": "WAV/02. Kits/01. Clean Kit 01/Maracas B 808.wav",
+          "sfz_key": 74
+        },
+        {
+          "track": 16,
+          "name": "K01 CL A",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/01 Clean Kit 01/16 Claves A 808.wav",
+          "source": "WAV/02. Kits/01. Clean Kit 01/Claves A 808.wav",
+          "sfz_key": 75
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "name": "Clean Kit 02",
+      "sounds": [
+        {
+          "track": 1,
+          "name": "K02 BD ATpDB05",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/02 Clean Kit 02/01 BD A 808 Tape Decay B 05.wav",
+          "source": "WAV/02. Kits/02. Clean Kit 02/BD A 808 Tape Decay B 05.wav",
+          "sfz_key": 59
+        },
+        {
+          "track": 2,
+          "name": "K02 BD BDC04",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/02 Clean Kit 02/02 BD B 808 Decay C 04.wav",
+          "source": "WAV/02. Kits/02. Clean Kit 02/BD B 808 Decay C 04.wav",
+          "sfz_key": 60
+        },
+        {
+          "track": 3,
+          "name": "K02 BD ADF06",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/02 Clean Kit 02/03 BD A 808 Decay F 06.wav",
+          "source": "WAV/02. Kits/02. Clean Kit 02/BD A 808 Decay F 06.wav",
+          "sfz_key": 61
+        },
+        {
+          "track": 4,
+          "name": "K02 SD CTA01",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/02 Clean Kit 02/04 SD C 808 Tone A 01.wav",
+          "source": "WAV/02. Kits/02. Clean Kit 02/SD C 808 Tone A 01.wav",
+          "sfz_key": 62
+        },
+        {
+          "track": 5,
+          "name": "K02 SD BTB03",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/02 Clean Kit 02/05 SD B 808 Tone B 03.wav",
+          "source": "WAV/02. Kits/02. Clean Kit 02/SD B 808 Tone B 03.wav",
+          "sfz_key": 63
+        },
+        {
+          "track": 6,
+          "name": "K02 SD CTB05",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/02 Clean Kit 02/06 SD C 808 Tone B 05.wav",
+          "source": "WAV/02. Kits/02. Clean Kit 02/SD C 808 Tone B 05.wav",
+          "sfz_key": 64
+        },
+        {
+          "track": 7,
+          "name": "K02 LC B09",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/02 Clean Kit 02/07 Conga Low B 808 09.wav",
+          "source": "WAV/02. Kits/02. Clean Kit 02/Conga Low B 808 09.wav",
+          "sfz_key": 65
+        },
+        {
+          "track": 8,
+          "name": "K02 CH BTp",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/02 Clean Kit 02/08 CH B 808 Tape.wav",
+          "source": "WAV/02. Kits/02. Clean Kit 02/CH B 808 Tape.wav",
+          "sfz_key": 66
+        },
+        {
+          "track": 9,
+          "name": "K02 MC B11",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/02 Clean Kit 02/09 Conga Mid B 808 11.wav",
+          "source": "WAV/02. Kits/02. Clean Kit 02/Conga Mid B 808 11.wav",
+          "sfz_key": 67
+        },
+        {
+          "track": 10,
+          "name": "K02 OH TpD01",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/02 Clean Kit 02/10 OH 808 Tape Decay 01.wav",
+          "source": "WAV/02. Kits/02. Clean Kit 02/OH 808 Tape Decay 01.wav",
+          "sfz_key": 68
+        },
+        {
+          "track": 11,
+          "name": "K02 HC B08",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/02 Clean Kit 02/11 Conga Hi B 808 08.wav",
+          "source": "WAV/02. Kits/02. Clean Kit 02/Conga Hi B 808 08.wav",
+          "sfz_key": 69
+        },
+        {
+          "track": 12,
+          "name": "K02 OH TpD04",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/02 Clean Kit 02/12 OH 808 Tape Decay 04.wav",
+          "source": "WAV/02. Kits/02. Clean Kit 02/OH 808 Tape Decay 04.wav",
+          "sfz_key": 70
+        },
+        {
+          "track": 13,
+          "name": "K02 RS B",
+          "tags": [
+            "RIMSHOT"
+          ],
+          "sample": "samples/Kits/02 Clean Kit 02/13 Rim Shot B 808.wav",
+          "source": "WAV/02. Kits/02. Clean Kit 02/Rim Shot B 808.wav",
+          "sfz_key": 71
+        },
+        {
+          "track": 14,
+          "name": "K02 CP B",
+          "tags": [
+            "CLAP"
+          ],
+          "sample": "samples/Kits/02 Clean Kit 02/14 Clap B 808.wav",
+          "source": "WAV/02. Kits/02. Clean Kit 02/Clap B 808.wav",
+          "sfz_key": 72
+        },
+        {
+          "track": 15,
+          "name": "K02 CY BDA01",
+          "tags": [
+            "CYMBAL"
+          ],
+          "sample": "samples/Kits/02 Clean Kit 02/15 Cym B 808 Decay A 01.wav",
+          "source": "WAV/02. Kits/02. Clean Kit 02/Cym B 808 Decay A 01.wav",
+          "sfz_key": 73
+        },
+        {
+          "track": 16,
+          "name": "K02 LT C01",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/02 Clean Kit 02/16 Tom Low C 808 01.wav",
+          "source": "WAV/02. Kits/02. Clean Kit 02/Tom Low C 808 01.wav",
+          "sfz_key": 74
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "name": "Cleancut Kit",
+      "sounds": [
+        {
+          "track": 1,
+          "name": "K03 BD StClk DB",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/03 Cleancut Kit/01 BD 808 Sat Click Decay B 02.wav",
+          "source": "WAV/02. Kits/03. Cleancut Kit/BD 808 Sat Click Decay B 02.wav",
+          "sfz_key": 60
+        },
+        {
+          "track": 2,
+          "name": "K03 BD Mid Colo",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/03 Cleancut Kit/02 BD 808 Mid Color A 05.wav",
+          "source": "WAV/02. Kits/03. Cleancut Kit/BD 808 Mid Color A 05.wav",
+          "sfz_key": 61
+        },
+        {
+          "track": 3,
+          "name": "K03 BD Nz01",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/03 Cleancut Kit/03 BD 808 Noise 01.wav",
+          "source": "WAV/02. Kits/03. Cleancut Kit/BD 808 Noise 01.wav",
+          "sfz_key": 62
+        },
+        {
+          "track": 4,
+          "name": "K03 SD Crisp B0",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/03 Cleancut Kit/04 SD 808 Crisp B 02.wav",
+          "source": "WAV/02. Kits/03. Cleancut Kit/SD 808 Crisp B 02.wav",
+          "sfz_key": 63
+        },
+        {
+          "track": 5,
+          "name": "K03 SD BTpTC06",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/03 Cleancut Kit/05 SD B 808 Tape Tone C 06.wav",
+          "source": "WAV/02. Kits/03. Cleancut Kit/SD B 808 Tape Tone C 06.wav",
+          "sfz_key": 64
+        },
+        {
+          "track": 6,
+          "name": "K03 LT A03",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/03 Cleancut Kit/06 Tom Low A 808 03.wav",
+          "source": "WAV/02. Kits/03. Cleancut Kit/Tom Low A 808 03.wav",
+          "sfz_key": 65
+        },
+        {
+          "track": 7,
+          "name": "K03 CH ATp",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/03 Cleancut Kit/07 CH A 808 Tape.wav",
+          "source": "WAV/02. Kits/03. Cleancut Kit/CH A 808 Tape.wav",
+          "sfz_key": 66
+        },
+        {
+          "track": 8,
+          "name": "K03 MT A08",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/03 Cleancut Kit/08 Tom Mid A 808 08.wav",
+          "source": "WAV/02. Kits/03. Cleancut Kit/Tom Mid A 808 08.wav",
+          "sfz_key": 67
+        },
+        {
+          "track": 9,
+          "name": "K03 OH TpD02",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/03 Cleancut Kit/09 OH 808 Tape Decay 02.wav",
+          "source": "WAV/02. Kits/03. Cleancut Kit/OH 808 Tape Decay 02.wav",
+          "sfz_key": 68
+        },
+        {
+          "track": 10,
+          "name": "K03 HT A08",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/03 Cleancut Kit/10 Tom Hi A 808 08.wav",
+          "source": "WAV/02. Kits/03. Cleancut Kit/Tom Hi A 808 08.wav",
+          "sfz_key": 69
+        },
+        {
+          "track": 11,
+          "name": "K03 CY ATpDC01",
+          "tags": [
+            "CYMBAL"
+          ],
+          "sample": "samples/Kits/03 Cleancut Kit/11 Cym A 808 Tape Decay C 01.wav",
+          "source": "WAV/02. Kits/03. Cleancut Kit/Cym A 808 Tape Decay C 01.wav",
+          "sfz_key": 70
+        },
+        {
+          "track": 12,
+          "name": "K03 RS ATp",
+          "tags": [
+            "RIMSHOT"
+          ],
+          "sample": "samples/Kits/03 Cleancut Kit/12 Rim Shot A 808 Tape.wav",
+          "source": "WAV/02. Kits/03. Cleancut Kit/Rim Shot A 808 Tape.wav",
+          "sfz_key": 71
+        },
+        {
+          "track": 13,
+          "name": "K03 CP A",
+          "tags": [
+            "CLAP"
+          ],
+          "sample": "samples/Kits/03 Cleancut Kit/13 Clap A 808.wav",
+          "source": "WAV/02. Kits/03. Cleancut Kit/Clap A 808.wav",
+          "sfz_key": 72
+        },
+        {
+          "track": 14,
+          "name": "K03 CP Color 03",
+          "tags": [
+            "CLAP"
+          ],
+          "sample": "samples/Kits/03 Cleancut Kit/14 Clap 808 Color 03.wav",
+          "source": "WAV/02. Kits/03. Cleancut Kit/Clap 808 Color 03.wav",
+          "sfz_key": 73
+        },
+        {
+          "track": 15,
+          "name": "K03 CB Color Sh",
+          "tags": [
+            "COWBELL"
+          ],
+          "sample": "samples/Kits/03 Cleancut Kit/15 Cowbell 808 Color Short 03.wav",
+          "source": "WAV/02. Kits/03. Cleancut Kit/Cowbell 808 Color Short 03.wav",
+          "sfz_key": 74
+        },
+        {
+          "track": 16,
+          "name": "K03 MA BTp",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/03 Cleancut Kit/16 Maracas B 808 Tape.wav",
+          "source": "WAV/02. Kits/03. Cleancut Kit/Maracas B 808 Tape.wav",
+          "sfz_key": 75
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "name": "MPC Dirt Kit",
+      "sounds": [
+        {
+          "track": 1,
+          "name": "K04 BD Mid Colo",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/04 MPC Dirt Kit/01 BD 808 Mid Color A 04.wav",
+          "source": "WAV/02. Kits/04. MPC Dirt Kit/BD 808 Mid Color A 04.wav",
+          "sfz_key": 59
+        },
+        {
+          "track": 2,
+          "name": "K04 BD 02 M60 N",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/04 MPC Dirt Kit/02 BD 808 02 MPC60 Nice F.wav",
+          "source": "WAV/02. Kits/04. MPC Dirt Kit/BD 808 02 MPC60 Nice F.wav",
+          "sfz_key": 60
+        },
+        {
+          "track": 3,
+          "name": "K04 BD 02 M60 S",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/04 MPC Dirt Kit/03 BD 808 02 MPC60 Smooth F.wav",
+          "source": "WAV/02. Kits/04. MPC Dirt Kit/BD 808 02 MPC60 Smooth F.wav",
+          "sfz_key": 61
+        },
+        {
+          "track": 4,
+          "name": "K04 SD Punch A0",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/04 MPC Dirt Kit/04 SD 808 Punch A 06.wav",
+          "source": "WAV/02. Kits/04. MPC Dirt Kit/SD 808 Punch A 06.wav",
+          "sfz_key": 62
+        },
+        {
+          "track": 5,
+          "name": "K04 SD Crushed",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/04 MPC Dirt Kit/05 SD 808 Crushed 03.wav",
+          "source": "WAV/02. Kits/04. MPC Dirt Kit/SD 808 Crushed 03.wav",
+          "sfz_key": 63
+        },
+        {
+          "track": 6,
+          "name": "K04 SD Tail 03",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/04 MPC Dirt Kit/06 SD 808 Tail 03.wav",
+          "source": "WAV/02. Kits/04. MPC Dirt Kit/SD 808 Tail 03.wav",
+          "sfz_key": 64
+        },
+        {
+          "track": 7,
+          "name": "K04 LT StA03",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/04 MPC Dirt Kit/07 Tom Low 808 Sat A 03.wav",
+          "source": "WAV/02. Kits/04. MPC Dirt Kit/Tom Low 808 Sat A 03.wav",
+          "sfz_key": 65
+        },
+        {
+          "track": 8,
+          "name": "K04 CH Cmb Tp",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/04 MPC Dirt Kit/08 CH Combo 808 Tape.wav",
+          "source": "WAV/02. Kits/04. MPC Dirt Kit/CH Combo 808 Tape.wav",
+          "sfz_key": 66
+        },
+        {
+          "track": 9,
+          "name": "K04 HC Color 02",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/04 MPC Dirt Kit/09 Conga Hi 808 Color 02.wav",
+          "source": "WAV/02. Kits/04. MPC Dirt Kit/Conga Hi 808 Color 02.wav",
+          "sfz_key": 67
+        },
+        {
+          "track": 10,
+          "name": "K04 CH Color A0",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/04 MPC Dirt Kit/10 CH 808 Color A 01.wav",
+          "source": "WAV/02. Kits/04. MPC Dirt Kit/CH 808 Color A 01.wav",
+          "sfz_key": 68
+        },
+        {
+          "track": 11,
+          "name": "K04 MA Pitched",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/04 MPC Dirt Kit/11 Maracas 808 Pitched 06.wav",
+          "source": "WAV/02. Kits/04. MPC Dirt Kit/Maracas 808 Pitched 06.wav",
+          "sfz_key": 69
+        },
+        {
+          "track": 12,
+          "name": "K04 CH Color A2",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/04 MPC Dirt Kit/12 CH 808 Color A 03.wav",
+          "source": "WAV/02. Kits/04. MPC Dirt Kit/CH 808 Color A 03.wav",
+          "sfz_key": 70
+        },
+        {
+          "track": 13,
+          "name": "K04 RS Dark 01",
+          "tags": [
+            "RIMSHOT"
+          ],
+          "sample": "samples/Kits/04 MPC Dirt Kit/13 Rim Shot 808 Dark 01.wav",
+          "source": "WAV/02. Kits/04. MPC Dirt Kit/Rim Shot 808 Dark 01.wav",
+          "sfz_key": 71
+        },
+        {
+          "track": 14,
+          "name": "K04 OH Color A0",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/04 MPC Dirt Kit/14 OH 808 Color A 04.wav",
+          "source": "WAV/02. Kits/04. MPC Dirt Kit/OH 808 Color A 04.wav",
+          "sfz_key": 72
+        },
+        {
+          "track": 15,
+          "name": "K04 OH Color A2",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/04 MPC Dirt Kit/15 OH 808 Color A 05.wav",
+          "source": "WAV/02. Kits/04. MPC Dirt Kit/OH 808 Color A 05.wav",
+          "sfz_key": 73
+        },
+        {
+          "track": 16,
+          "name": "K04 CY AStDB03",
+          "tags": [
+            "CYMBAL"
+          ],
+          "sample": "samples/Kits/04 MPC Dirt Kit/16 Cym A 808 Sat Decay B 03.wav",
+          "source": "WAV/02. Kits/04. MPC Dirt Kit/Cym A 808 Sat Decay B 03.wav",
+          "sfz_key": 74
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "name": "Heavy Sat Kit",
+      "sounds": [
+        {
+          "track": 1,
+          "name": "K05 BD Mid Colo",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/05 Heavy Sat Kit/01 BD 808 Mid Color B 01.wav",
+          "source": "WAV/02. Kits/05. Heavy Sat Kit/BD 808 Mid Color B 01.wav",
+          "sfz_key": 59
+        },
+        {
+          "track": 2,
+          "name": "K05 BD StMid DB",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/05 Heavy Sat Kit/02 BD 808 Sat Mid Decay B 03.wav",
+          "source": "WAV/02. Kits/05. Heavy Sat Kit/BD 808 Sat Mid Decay B 03.wav",
+          "sfz_key": 60
+        },
+        {
+          "track": 3,
+          "name": "K05 BD Smooth C",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/05 Heavy Sat Kit/03 BD 808 Smooth C 05.wav",
+          "source": "WAV/02. Kits/05. Heavy Sat Kit/BD 808 Smooth C 05.wav",
+          "sfz_key": 61
+        },
+        {
+          "track": 4,
+          "name": "K05 BD Smooth 2",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/05 Heavy Sat Kit/04 BD 808 Smooth C 09.wav",
+          "source": "WAV/02. Kits/05. Heavy Sat Kit/BD 808 Smooth C 09.wav",
+          "sfz_key": 62
+        },
+        {
+          "track": 5,
+          "name": "K05 SD M60 Snap",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/05 Heavy Sat Kit/05 SD 808 MPC60 Snap.wav",
+          "source": "WAV/02. Kits/05. Heavy Sat Kit/SD 808 MPC60 Snap.wav",
+          "sfz_key": 63
+        },
+        {
+          "track": 6,
+          "name": "K05 SD Classic",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/05 Heavy Sat Kit/06 SD 808 Classic 06.wav",
+          "source": "WAV/02. Kits/05. Heavy Sat Kit/SD 808 Classic 06.wav",
+          "sfz_key": 64
+        },
+        {
+          "track": 7,
+          "name": "K05 MT StA05",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/05 Heavy Sat Kit/07 Tom Mid 808 Sat A 05.wav",
+          "source": "WAV/02. Kits/05. Heavy Sat Kit/Tom Mid 808 Sat A 05.wav",
+          "sfz_key": 65
+        },
+        {
+          "track": 8,
+          "name": "K05 CH Color A0",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/05 Heavy Sat Kit/08 CH 808 Color A 04.wav",
+          "source": "WAV/02. Kits/05. Heavy Sat Kit/CH 808 Color A 04.wav",
+          "sfz_key": 66
+        },
+        {
+          "track": 9,
+          "name": "K05 MT StB09",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/05 Heavy Sat Kit/09 Tom Mid 808 Sat B 09.wav",
+          "source": "WAV/02. Kits/05. Heavy Sat Kit/Tom Mid 808 Sat B 09.wav",
+          "sfz_key": 67
+        },
+        {
+          "track": 10,
+          "name": "K05 OH St02",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/05 Heavy Sat Kit/10 OH 808 Sat 02.wav",
+          "source": "WAV/02. Kits/05. Heavy Sat Kit/OH 808 Sat 02.wav",
+          "sfz_key": 68
+        },
+        {
+          "track": 11,
+          "name": "K05 MA Color 13",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/05 Heavy Sat Kit/11 Maracas 808 Color 13.wav",
+          "source": "WAV/02. Kits/05. Heavy Sat Kit/Maracas 808 Color 13.wav",
+          "sfz_key": 69
+        },
+        {
+          "track": 12,
+          "name": "K05 CH Color A2",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/05 Heavy Sat Kit/12 CH 808 Color A 06.wav",
+          "source": "WAV/02. Kits/05. Heavy Sat Kit/CH 808 Color A 06.wav",
+          "sfz_key": 70
+        },
+        {
+          "track": 13,
+          "name": "K05 RS Dark 03",
+          "tags": [
+            "RIMSHOT"
+          ],
+          "sample": "samples/Kits/05 Heavy Sat Kit/13 Rim Shot 808 Dark 03.wav",
+          "source": "WAV/02. Kits/05. Heavy Sat Kit/Rim Shot 808 Dark 03.wav",
+          "sfz_key": 71
+        },
+        {
+          "track": 14,
+          "name": "K05 CP StB03",
+          "tags": [
+            "CLAP"
+          ],
+          "sample": "samples/Kits/05 Heavy Sat Kit/14 Clap 808 Sat B 03.wav",
+          "source": "WAV/02. Kits/05. Heavy Sat Kit/Clap 808 Sat B 03.wav",
+          "sfz_key": 72
+        },
+        {
+          "track": 15,
+          "name": "K05 OH St06",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/05 Heavy Sat Kit/15 OH 808 Sat 06.wav",
+          "source": "WAV/02. Kits/05. Heavy Sat Kit/OH 808 Sat 06.wav",
+          "sfz_key": 73
+        },
+        {
+          "track": 16,
+          "name": "K05 CY AStDB02",
+          "tags": [
+            "CYMBAL"
+          ],
+          "sample": "samples/Kits/05 Heavy Sat Kit/16 Cym A 808 Sat Decay B 02.wav",
+          "source": "WAV/02. Kits/05. Heavy Sat Kit/Cym A 808 Sat Decay B 02.wav",
+          "sfz_key": 74
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "name": "Subby Toms Kit",
+      "sounds": [
+        {
+          "track": 1,
+          "name": "K06 BD 01 M60 N",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/06 Subby Toms Kit/01 BD 808 01 MPC60 Nice E.wav",
+          "source": "WAV/02. Kits/06. Subby Toms Kit/BD 808 01 MPC60 Nice E.wav",
+          "sfz_key": 60
+        },
+        {
+          "track": 2,
+          "name": "K06 BD 04 M60 N",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/06 Subby Toms Kit/02 BD 808 04 MPC60 Nice G.wav",
+          "source": "WAV/02. Kits/06. Subby Toms Kit/BD 808 04 MPC60 Nice G.wav",
+          "sfz_key": 61
+        },
+        {
+          "track": 3,
+          "name": "K06 BD 10 M60 N",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/06 Subby Toms Kit/03 BD 808 10 MPC60 Noise C#.wav",
+          "source": "WAV/02. Kits/06. Subby Toms Kit/BD 808 10 MPC60 Noise C#.wav",
+          "sfz_key": 62
+        },
+        {
+          "track": 4,
+          "name": "K06 LT StA01",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/06 Subby Toms Kit/04 Tom Low 808 Sat A 01.wav",
+          "source": "WAV/02. Kits/06. Subby Toms Kit/Tom Low 808 Sat A 01.wav",
+          "sfz_key": 63
+        },
+        {
+          "track": 5,
+          "name": "K06 LT StB01",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/06 Subby Toms Kit/05 Tom Low 808 Sat B 01.wav",
+          "source": "WAV/02. Kits/06. Subby Toms Kit/Tom Low 808 Sat B 01.wav",
+          "sfz_key": 64
+        },
+        {
+          "track": 6,
+          "name": "K06 MT StA11",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/06 Subby Toms Kit/06 Tom Mid 808 Sat A 11.wav",
+          "source": "WAV/02. Kits/06. Subby Toms Kit/Tom Mid 808 Sat A 11.wav",
+          "sfz_key": 65
+        },
+        {
+          "track": 7,
+          "name": "K06 CH Color B0",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/06 Subby Toms Kit/07 CH 808 Color B 04.wav",
+          "source": "WAV/02. Kits/06. Subby Toms Kit/CH 808 Color B 04.wav",
+          "sfz_key": 66
+        },
+        {
+          "track": 8,
+          "name": "K06 MT StB11",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/06 Subby Toms Kit/08 Tom Mid 808 Sat B 11.wav",
+          "source": "WAV/02. Kits/06. Subby Toms Kit/Tom Mid 808 Sat B 11.wav",
+          "sfz_key": 67
+        },
+        {
+          "track": 9,
+          "name": "K06 OH St01",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/06 Subby Toms Kit/09 OH 808 Sat 01.wav",
+          "source": "WAV/02. Kits/06. Subby Toms Kit/OH 808 Sat 01.wav",
+          "sfz_key": 68
+        },
+        {
+          "track": 10,
+          "name": "K06 HT StA04",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/06 Subby Toms Kit/10 Tom Hi 808 Sat A 04.wav",
+          "source": "WAV/02. Kits/06. Subby Toms Kit/Tom Hi 808 Sat A 04.wav",
+          "sfz_key": 69
+        },
+        {
+          "track": 11,
+          "name": "K06 OH St04",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/06 Subby Toms Kit/11 OH 808 Sat 04.wav",
+          "source": "WAV/02. Kits/06. Subby Toms Kit/OH 808 Sat 04.wav",
+          "sfz_key": 70
+        },
+        {
+          "track": 12,
+          "name": "K06 HT StB04",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/06 Subby Toms Kit/12 Tom Hi 808 Sat B 04.wav",
+          "source": "WAV/02. Kits/06. Subby Toms Kit/Tom Hi 808 Sat B 04.wav",
+          "sfz_key": 71
+        },
+        {
+          "track": 13,
+          "name": "K06 CP StB04",
+          "tags": [
+            "CLAP"
+          ],
+          "sample": "samples/Kits/06 Subby Toms Kit/13 Clap 808 Sat B 04.wav",
+          "source": "WAV/02. Kits/06. Subby Toms Kit/Clap 808 Sat B 04.wav",
+          "sfz_key": 72
+        },
+        {
+          "track": 14,
+          "name": "K06 CY AStDA02",
+          "tags": [
+            "CYMBAL"
+          ],
+          "sample": "samples/Kits/06 Subby Toms Kit/14 Cym A 808 Sat Decay A 02.wav",
+          "source": "WAV/02. Kits/06. Subby Toms Kit/Cym A 808 Sat Decay A 02.wav",
+          "sfz_key": 73
+        },
+        {
+          "track": 15,
+          "name": "K06 CL St01",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/06 Subby Toms Kit/15 Claves 808 Sat 01.wav",
+          "source": "WAV/02. Kits/06. Subby Toms Kit/Claves 808 Sat 01.wav",
+          "sfz_key": 74
+        },
+        {
+          "track": 16,
+          "name": "K06 CY BStDB01",
+          "tags": [
+            "CYMBAL"
+          ],
+          "sample": "samples/Kits/06 Subby Toms Kit/16 Cym B 808 Sat Decay B 01.wav",
+          "source": "WAV/02. Kits/06. Subby Toms Kit/Cym B 808 Sat Decay B 01.wav",
+          "sfz_key": 75
+        }
+      ]
+    },
+    {
+      "no": 7,
+      "name": "Tight & Crisp Kit",
+      "sounds": [
+        {
+          "track": 1,
+          "name": "K07 BD StMid DA",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/07 Tight & Crisp Kit/01 BD 808 Sat Mid Decay A 02.wav",
+          "source": "WAV/02. Kits/07. Tight & Crisp Kit/BD 808 Sat Mid Decay A 02.wav",
+          "sfz_key": 60
+        },
+        {
+          "track": 2,
+          "name": "K07 CP Color 01",
+          "tags": [
+            "CLAP"
+          ],
+          "sample": "samples/Kits/07 Tight & Crisp Kit/02 Clap 808 Color 01.wav",
+          "source": "WAV/02. Kits/07. Tight & Crisp Kit/Clap 808 Color 01.wav",
+          "sfz_key": 61
+        },
+        {
+          "track": 3,
+          "name": "K07 BD Clk Colo",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/07 Tight & Crisp Kit/03 BD 808 Click Color 01.wav",
+          "source": "WAV/02. Kits/07. Tight & Crisp Kit/BD 808 Click Color 01.wav",
+          "sfz_key": 62
+        },
+        {
+          "track": 4,
+          "name": "K07 RS Dark 02",
+          "tags": [
+            "RIMSHOT"
+          ],
+          "sample": "samples/Kits/07 Tight & Crisp Kit/04 Rim Shot 808 Dark 02.wav",
+          "source": "WAV/02. Kits/07. Tight & Crisp Kit/Rim Shot 808 Dark 02.wav",
+          "sfz_key": 63
+        },
+        {
+          "track": 5,
+          "name": "K07 BD Clk Col2",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/07 Tight & Crisp Kit/05 BD 808 Click Color 03.wav",
+          "source": "WAV/02. Kits/07. Tight & Crisp Kit/BD 808 Click Color 03.wav",
+          "sfz_key": 64
+        },
+        {
+          "track": 6,
+          "name": "K07 SD Pitched",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/07 Tight & Crisp Kit/06 SD 808 Pitched 01.wav",
+          "source": "WAV/02. Kits/07. Tight & Crisp Kit/SD 808 Pitched 01.wav",
+          "sfz_key": 65
+        },
+        {
+          "track": 7,
+          "name": "K07 CH Color B0",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/07 Tight & Crisp Kit/07 CH 808 Color B 02.wav",
+          "source": "WAV/02. Kits/07. Tight & Crisp Kit/CH 808 Color B 02.wav",
+          "sfz_key": 66
+        },
+        {
+          "track": 8,
+          "name": "K07 SD Pitched2",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/07 Tight & Crisp Kit/08 SD 808 Pitched 05.wav",
+          "source": "WAV/02. Kits/07. Tight & Crisp Kit/SD 808 Pitched 05.wav",
+          "sfz_key": 67
+        },
+        {
+          "track": 9,
+          "name": "K07 OH Color A0",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/07 Tight & Crisp Kit/09 OH 808 Color A 01.wav",
+          "source": "WAV/02. Kits/07. Tight & Crisp Kit/OH 808 Color A 01.wav",
+          "sfz_key": 68
+        },
+        {
+          "track": 10,
+          "name": "K07 SD AStA01",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/07 Tight & Crisp Kit/10 SD A 808 Sat A 01.wav",
+          "source": "WAV/02. Kits/07. Tight & Crisp Kit/SD A 808 Sat A 01.wav",
+          "sfz_key": 69
+        },
+        {
+          "track": 11,
+          "name": "K07 OH Color A2",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/07 Tight & Crisp Kit/11 OH 808 Color A 06.wav",
+          "source": "WAV/02. Kits/07. Tight & Crisp Kit/OH 808 Color A 06.wav",
+          "sfz_key": 70
+        },
+        {
+          "track": 12,
+          "name": "K07 SD Crisp A0",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/07 Tight & Crisp Kit/12 SD 808 Crisp A 08.wav",
+          "source": "WAV/02. Kits/07. Tight & Crisp Kit/SD 808 Crisp A 08.wav",
+          "sfz_key": 71
+        },
+        {
+          "track": 13,
+          "name": "K07 SD Crisp A2",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/07 Tight & Crisp Kit/13 SD 808 Crisp A 04.wav",
+          "source": "WAV/02. Kits/07. Tight & Crisp Kit/SD 808 Crisp A 04.wav",
+          "sfz_key": 72
+        },
+        {
+          "track": 14,
+          "name": "K07 CB Color Sh",
+          "tags": [
+            "COWBELL"
+          ],
+          "sample": "samples/Kits/07 Tight & Crisp Kit/14 Cowbell 808 Color Short 01.wav",
+          "source": "WAV/02. Kits/07. Tight & Crisp Kit/Cowbell 808 Color Short 01.wav",
+          "sfz_key": 73
+        },
+        {
+          "track": 15,
+          "name": "K07 CY BDC03",
+          "tags": [
+            "CYMBAL"
+          ],
+          "sample": "samples/Kits/07 Tight & Crisp Kit/15 Cym B 808 Decay C 03.wav",
+          "source": "WAV/02. Kits/07. Tight & Crisp Kit/Cym B 808 Decay C 03.wav",
+          "sfz_key": 74
+        },
+        {
+          "track": 16,
+          "name": "K07 CB Color 01",
+          "tags": [
+            "COWBELL"
+          ],
+          "sample": "samples/Kits/07 Tight & Crisp Kit/16 Cowbell 808 Color 01.wav",
+          "source": "WAV/02. Kits/07. Tight & Crisp Kit/Cowbell 808 Color 01.wav",
+          "sfz_key": 75
+        }
+      ]
+    },
+    {
+      "no": 8,
+      "name": "Distorted Kit",
+      "sounds": [
+        {
+          "track": 1,
+          "name": "K08 BD Clk Colo",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/08 Distorted Kit/01 BD 808 Click Color 04.wav",
+          "source": "WAV/02. Kits/08. Distorted Kit/BD 808 Click Color 04.wav",
+          "sfz_key": 60
+        },
+        {
+          "track": 2,
+          "name": "K08 BD Mid Colo",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/08 Distorted Kit/02 BD 808 Mid Color B 02.wav",
+          "source": "WAV/02. Kits/08. Distorted Kit/BD 808 Mid Color B 02.wav",
+          "sfz_key": 61
+        },
+        {
+          "track": 3,
+          "name": "K08 BD LoColor",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/08 Distorted Kit/03 BD 808 Lo Color 02.wav",
+          "source": "WAV/02. Kits/08. Distorted Kit/BD 808 Lo Color 02.wav",
+          "sfz_key": 62
+        },
+        {
+          "track": 4,
+          "name": "K08 SD Air 06",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/08 Distorted Kit/04 SD 808 Air 06.wav",
+          "source": "WAV/02. Kits/08. Distorted Kit/SD 808 Air 06.wav",
+          "sfz_key": 63
+        },
+        {
+          "track": 5,
+          "name": "K08 SD Punch B0",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/08 Distorted Kit/05 SD 808 Punch B 04.wav",
+          "source": "WAV/02. Kits/08. Distorted Kit/SD 808 Punch B 04.wav",
+          "sfz_key": 64
+        },
+        {
+          "track": 6,
+          "name": "K08 LT StB11",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/08 Distorted Kit/06 Tom Low 808 Sat B 11.wav",
+          "source": "WAV/02. Kits/08. Distorted Kit/Tom Low 808 Sat B 11.wav",
+          "sfz_key": 65
+        },
+        {
+          "track": 7,
+          "name": "K08 CH Color A0",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/08 Distorted Kit/07 CH 808 Color A 05.wav",
+          "source": "WAV/02. Kits/08. Distorted Kit/CH 808 Color A 05.wav",
+          "sfz_key": 66
+        },
+        {
+          "track": 8,
+          "name": "K08 MC StB08",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/08 Distorted Kit/08 Conga Mid 808 Sat B 08.wav",
+          "source": "WAV/02. Kits/08. Distorted Kit/Conga Mid 808 Sat B 08.wav",
+          "sfz_key": 67
+        },
+        {
+          "track": 9,
+          "name": "K08 OH Color A0",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/08 Distorted Kit/09 OH 808 Color A 02.wav",
+          "source": "WAV/02. Kits/08. Distorted Kit/OH 808 Color A 02.wav",
+          "sfz_key": 68
+        },
+        {
+          "track": 10,
+          "name": "K08 MA Color 12",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/08 Distorted Kit/10 Maracas 808 Color 12.wav",
+          "source": "WAV/02. Kits/08. Distorted Kit/Maracas 808 Color 12.wav",
+          "sfz_key": 69
+        },
+        {
+          "track": 11,
+          "name": "K08 OH St03",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/08 Distorted Kit/11 OH 808 Sat 03.wav",
+          "source": "WAV/02. Kits/08. Distorted Kit/OH 808 Sat 03.wav",
+          "sfz_key": 70
+        },
+        {
+          "track": 12,
+          "name": "K08 CP Color 10",
+          "tags": [
+            "CLAP"
+          ],
+          "sample": "samples/Kits/08 Distorted Kit/12 Clap 808 Color 10.wav",
+          "source": "WAV/02. Kits/08. Distorted Kit/Clap 808 Color 10.wav",
+          "sfz_key": 71
+        },
+        {
+          "track": 13,
+          "name": "K08 CP Color 04",
+          "tags": [
+            "CLAP"
+          ],
+          "sample": "samples/Kits/08 Distorted Kit/13 Clap 808 Color 04.wav",
+          "source": "WAV/02. Kits/08. Distorted Kit/Clap 808 Color 04.wav",
+          "sfz_key": 72
+        },
+        {
+          "track": 14,
+          "name": "K08 OH St05",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/08 Distorted Kit/14 OH 808 Sat 05.wav",
+          "source": "WAV/02. Kits/08. Distorted Kit/OH 808 Sat 05.wav",
+          "sfz_key": 73
+        },
+        {
+          "track": 15,
+          "name": "K08 CL Bright",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/08 Distorted Kit/15 Claves 808 Bright.wav",
+          "source": "WAV/02. Kits/08. Distorted Kit/Claves 808 Bright.wav",
+          "sfz_key": 74
+        },
+        {
+          "track": 16,
+          "name": "K08 CL St03",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/08 Distorted Kit/16 Claves 808 Sat 03.wav",
+          "source": "WAV/02. Kits/08. Distorted Kit/Claves 808 Sat 03.wav",
+          "sfz_key": 75
+        }
+      ]
+    },
+    {
+      "no": 9,
+      "name": "Toms N Color",
+      "sounds": [
+        {
+          "track": 1,
+          "name": "K09 LT Color 02",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/09 Toms N Color/01 Tom Low 808 Color 02.wav",
+          "source": "WAV/02. Kits/09. Toms N Color/Tom Low 808 Color 02.wav",
+          "sfz_key": 60
+        },
+        {
+          "track": 2,
+          "name": "K09 CP Color 02",
+          "tags": [
+            "CLAP"
+          ],
+          "sample": "samples/Kits/09 Toms N Color/02 Clap 808 Color 02.wav",
+          "source": "WAV/02. Kits/09. Toms N Color/Clap 808 Color 02.wav",
+          "sfz_key": 61
+        },
+        {
+          "track": 3,
+          "name": "K09 LT Color 03",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/09 Toms N Color/03 Tom Low 808 Color 03.wav",
+          "source": "WAV/02. Kits/09. Toms N Color/Tom Low 808 Color 03.wav",
+          "sfz_key": 62
+        },
+        {
+          "track": 4,
+          "name": "K09 SD AStB04",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/09 Toms N Color/04 SD A 808 Sat B 04.wav",
+          "source": "WAV/02. Kits/09. Toms N Color/SD A 808 Sat B 04.wav",
+          "sfz_key": 63
+        },
+        {
+          "track": 5,
+          "name": "K09 LT Color 04",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/09 Toms N Color/05 Tom Low 808 Color 04.wav",
+          "source": "WAV/02. Kits/09. Toms N Color/Tom Low 808 Color 04.wav",
+          "sfz_key": 64
+        },
+        {
+          "track": 6,
+          "name": "K09 LT Color 05",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/09 Toms N Color/06 Tom Low 808 Color 05.wav",
+          "source": "WAV/02. Kits/09. Toms N Color/Tom Low 808 Color 05.wav",
+          "sfz_key": 65
+        },
+        {
+          "track": 7,
+          "name": "K09 CH Color B0",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/09 Toms N Color/07 CH 808 Color B 03.wav",
+          "source": "WAV/02. Kits/09. Toms N Color/CH 808 Color B 03.wav",
+          "sfz_key": 66
+        },
+        {
+          "track": 8,
+          "name": "K09 LT Color 07",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/09 Toms N Color/08 Tom Low 808 Color 07.wav",
+          "source": "WAV/02. Kits/09. Toms N Color/Tom Low 808 Color 07.wav",
+          "sfz_key": 67
+        },
+        {
+          "track": 9,
+          "name": "K09 CH Color A0",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/09 Toms N Color/09 CH 808 Color A 02.wav",
+          "source": "WAV/02. Kits/09. Toms N Color/CH 808 Color A 02.wav",
+          "sfz_key": 68
+        },
+        {
+          "track": 10,
+          "name": "K09 MT StA04",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/09 Toms N Color/10 Tom Mid 808 Sat A 04.wav",
+          "source": "WAV/02. Kits/09. Toms N Color/Tom Mid 808 Sat A 04.wav",
+          "sfz_key": 69
+        },
+        {
+          "track": 11,
+          "name": "K09 OH Color A0",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/09 Toms N Color/11 OH 808 Color A 03.wav",
+          "source": "WAV/02. Kits/09. Toms N Color/OH 808 Color A 03.wav",
+          "sfz_key": 70
+        },
+        {
+          "track": 12,
+          "name": "K09 HT StA09",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/09 Toms N Color/12 Tom Hi 808 Sat A 09.wav",
+          "source": "WAV/02. Kits/09. Toms N Color/Tom Hi 808 Sat A 09.wav",
+          "sfz_key": 71
+        },
+        {
+          "track": 13,
+          "name": "K09 SD AStB01",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/09 Toms N Color/13 SD A 808 Sat B 01.wav",
+          "source": "WAV/02. Kits/09. Toms N Color/SD A 808 Sat B 01.wav",
+          "sfz_key": 72
+        },
+        {
+          "track": 14,
+          "name": "K09 OH Color B0",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/09 Toms N Color/14 OH 808 Color B 04.wav",
+          "source": "WAV/02. Kits/09. Toms N Color/OH 808 Color B 04.wav",
+          "sfz_key": 73
+        },
+        {
+          "track": 15,
+          "name": "K09 SD AStB02",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/09 Toms N Color/15 SD A 808 Sat B 02.wav",
+          "source": "WAV/02. Kits/09. Toms N Color/SD A 808 Sat B 02.wav",
+          "sfz_key": 74
+        },
+        {
+          "track": 16,
+          "name": "K09 CY AStDA01",
+          "tags": [
+            "CYMBAL"
+          ],
+          "sample": "samples/Kits/09 Toms N Color/16 Cym A 808 Sat Decay A 01.wav",
+          "source": "WAV/02. Kits/09. Toms N Color/Cym A 808 Sat Decay A 01.wav",
+          "sfz_key": 75
+        }
+      ]
+    },
+    {
+      "no": 10,
+      "name": "Quirky Kit",
+      "sounds": [
+        {
+          "track": 1,
+          "name": "K10 BD LoColor",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/10 Quirky Kit/01 BD 808 Lo Color 01.wav",
+          "source": "WAV/02. Kits/10. Quirky Kit/BD 808 Lo Color 01.wav",
+          "sfz_key": 60
+        },
+        {
+          "track": 2,
+          "name": "K10 BD Moog 01",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/10 Quirky Kit/02 BD 808 Moog 01.wav",
+          "source": "WAV/02. Kits/10. Quirky Kit/BD 808 Moog 01.wav",
+          "sfz_key": 61
+        },
+        {
+          "track": 3,
+          "name": "K10 SD Pitched",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/10 Quirky Kit/03 SD 808 Pitched 08.wav",
+          "source": "WAV/02. Kits/10. Quirky Kit/SD 808 Pitched 08.wav",
+          "sfz_key": 62
+        },
+        {
+          "track": 4,
+          "name": "K10 SD Crisp A0",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/10 Quirky Kit/04 SD 808 Crisp A 07.wav",
+          "source": "WAV/02. Kits/10. Quirky Kit/SD 808 Crisp A 07.wav",
+          "sfz_key": 63
+        },
+        {
+          "track": 5,
+          "name": "K10 SD Pitched2",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/10 Quirky Kit/05 SD 808 Pitched 30.wav",
+          "source": "WAV/02. Kits/10. Quirky Kit/SD 808 Pitched 30.wav",
+          "sfz_key": 64
+        },
+        {
+          "track": 6,
+          "name": "K10 LC Color 03",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/10 Quirky Kit/06 Conga Low 808 Color 03.wav",
+          "source": "WAV/02. Kits/10. Quirky Kit/Conga Low 808 Color 03.wav",
+          "sfz_key": 65
+        },
+        {
+          "track": 7,
+          "name": "K10 CH B",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/10 Quirky Kit/07 CH B 808.wav",
+          "source": "WAV/02. Kits/10. Quirky Kit/CH B 808.wav",
+          "sfz_key": 66
+        },
+        {
+          "track": 8,
+          "name": "K10 MC Color 02",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/10 Quirky Kit/08 Conga Mid 808 Color 02.wav",
+          "source": "WAV/02. Kits/10. Quirky Kit/Conga Mid 808 Color 02.wav",
+          "sfz_key": 67
+        },
+        {
+          "track": 9,
+          "name": "K10 OH Cmb Tp",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/10 Quirky Kit/09 OH Combo 808 Tape.wav",
+          "source": "WAV/02. Kits/10. Quirky Kit/OH Combo 808 Tape.wav",
+          "sfz_key": 68
+        },
+        {
+          "track": 10,
+          "name": "K10 HC Color 04",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/10 Quirky Kit/10 Conga Hi 808 Color 04.wav",
+          "source": "WAV/02. Kits/10. Quirky Kit/Conga Hi 808 Color 04.wav",
+          "sfz_key": 69
+        },
+        {
+          "track": 11,
+          "name": "K10 CY AStDA03",
+          "tags": [
+            "CYMBAL"
+          ],
+          "sample": "samples/Kits/10 Quirky Kit/11 Cym A 808 Sat Decay A 03.wav",
+          "source": "WAV/02. Kits/10. Quirky Kit/Cym A 808 Sat Decay A 03.wav",
+          "sfz_key": 70
+        },
+        {
+          "track": 12,
+          "name": "K10 RS BTp",
+          "tags": [
+            "RIMSHOT"
+          ],
+          "sample": "samples/Kits/10 Quirky Kit/12 Rim Shot B 808 Tape.wav",
+          "source": "WAV/02. Kits/10. Quirky Kit/Rim Shot B 808 Tape.wav",
+          "sfz_key": 71
+        },
+        {
+          "track": 13,
+          "name": "K10 CP Color 07",
+          "tags": [
+            "CLAP"
+          ],
+          "sample": "samples/Kits/10 Quirky Kit/13 Clap 808 Color 07.wav",
+          "source": "WAV/02. Kits/10. Quirky Kit/Clap 808 Color 07.wav",
+          "sfz_key": 72
+        },
+        {
+          "track": 14,
+          "name": "K10 MA Pitched",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/10 Quirky Kit/14 Maracas 808 Pitched 07.wav",
+          "source": "WAV/02. Kits/10. Quirky Kit/Maracas 808 Pitched 07.wav",
+          "sfz_key": 73
+        },
+        {
+          "track": 15,
+          "name": "K10 CL Mid",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/10 Quirky Kit/15 Claves 808 Mid.wav",
+          "source": "WAV/02. Kits/10. Quirky Kit/Claves 808 Mid.wav",
+          "sfz_key": 74
+        },
+        {
+          "track": 16,
+          "name": "K10 MA Color 03",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/10 Quirky Kit/16 Maracas 808 Color 03.wav",
+          "source": "WAV/02. Kits/10. Quirky Kit/Maracas 808 Color 03.wav",
+          "sfz_key": 75
+        }
+      ]
+    },
+    {
+      "no": 11,
+      "name": "Fortune Kit",
+      "sounds": [
+        {
+          "track": 1,
+          "name": "K11 BD StClk DA",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/11 Fortune Kit/01 BD 808 Sat Click Decay A 04.wav",
+          "source": "WAV/02. Kits/11. Fortune Kit/BD 808 Sat Click Decay A 04.wav",
+          "sfz_key": 59
+        },
+        {
+          "track": 2,
+          "name": "K11 BD StMid DA",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/11 Fortune Kit/02 BD 808 Sat Mid Decay A 03.wav",
+          "source": "WAV/02. Kits/11. Fortune Kit/BD 808 Sat Mid Decay A 03.wav",
+          "sfz_key": 60
+        },
+        {
+          "track": 3,
+          "name": "K11 BD StLoDB01",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/11 Fortune Kit/03 BD 808 Sat Lo Decay B 01.wav",
+          "source": "WAV/02. Kits/11. Fortune Kit/BD 808 Sat Lo Decay B 01.wav",
+          "sfz_key": 61
+        },
+        {
+          "track": 4,
+          "name": "K11 BD 04 M60 S",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/11 Fortune Kit/04 BD 808 04 MPC60 Smooth G.wav",
+          "source": "WAV/02. Kits/11. Fortune Kit/BD 808 04 MPC60 Smooth G.wav",
+          "sfz_key": 62
+        },
+        {
+          "track": 5,
+          "name": "K11 SD BTA03",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/11 Fortune Kit/05 SD B 808 Tone A 03.wav",
+          "source": "WAV/02. Kits/11. Fortune Kit/SD B 808 Tone A 03.wav",
+          "sfz_key": 63
+        },
+        {
+          "track": 6,
+          "name": "K11 SD Punch B0",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/11 Fortune Kit/06 SD 808 Punch B 03.wav",
+          "source": "WAV/02. Kits/11. Fortune Kit/SD 808 Punch B 03.wav",
+          "sfz_key": 64
+        },
+        {
+          "track": 7,
+          "name": "K11 LT ATp10",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/11 Fortune Kit/07 Tom Low A 808 Tape 10.wav",
+          "source": "WAV/02. Kits/11. Fortune Kit/Tom Low A 808 Tape 10.wav",
+          "sfz_key": 65
+        },
+        {
+          "track": 8,
+          "name": "K11 CH A",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/11 Fortune Kit/08 CH A 808.wav",
+          "source": "WAV/02. Kits/11. Fortune Kit/CH A 808.wav",
+          "sfz_key": 66
+        },
+        {
+          "track": 9,
+          "name": "K11 MT ATp08",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/11 Fortune Kit/09 Tom Mid A 808 Tape 08.wav",
+          "source": "WAV/02. Kits/11. Fortune Kit/Tom Mid A 808 Tape 08.wav",
+          "sfz_key": 67
+        },
+        {
+          "track": 10,
+          "name": "K11 OH TpD05",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/11 Fortune Kit/10 OH 808 Tape Decay 05.wav",
+          "source": "WAV/02. Kits/11. Fortune Kit/OH 808 Tape Decay 05.wav",
+          "sfz_key": 68
+        },
+        {
+          "track": 11,
+          "name": "K11 HT ATp08",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/11 Fortune Kit/11 Tom Hi A 808 Tape 08.wav",
+          "source": "WAV/02. Kits/11. Fortune Kit/Tom Hi A 808 Tape 08.wav",
+          "sfz_key": 69
+        },
+        {
+          "track": 12,
+          "name": "K11 CY BTpDA01",
+          "tags": [
+            "CYMBAL"
+          ],
+          "sample": "samples/Kits/11 Fortune Kit/12 Cym B 808 Tape Decay A 01.wav",
+          "source": "WAV/02. Kits/11. Fortune Kit/Cym B 808 Tape Decay A 01.wav",
+          "sfz_key": 70
+        },
+        {
+          "track": 13,
+          "name": "K11 LC Color 02",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/11 Fortune Kit/13 Conga Low 808 Color 02.wav",
+          "source": "WAV/02. Kits/11. Fortune Kit/Conga Low 808 Color 02.wav",
+          "sfz_key": 71
+        },
+        {
+          "track": 14,
+          "name": "K11 MC Color 03",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/11 Fortune Kit/14 Conga Mid 808 Color 03.wav",
+          "source": "WAV/02. Kits/11. Fortune Kit/Conga Mid 808 Color 03.wav",
+          "sfz_key": 72
+        },
+        {
+          "track": 15,
+          "name": "K11 CY Color 01",
+          "tags": [
+            "CYMBAL"
+          ],
+          "sample": "samples/Kits/11 Fortune Kit/15 Cym 808 Color 01.wav",
+          "source": "WAV/02. Kits/11. Fortune Kit/Cym 808 Color 01.wav",
+          "sfz_key": 73
+        },
+        {
+          "track": 16,
+          "name": "K11 HC Color 03",
+          "tags": [
+            "PERCUSSION"
+          ],
+          "sample": "samples/Kits/11 Fortune Kit/16 Conga Hi 808 Color 03.wav",
+          "source": "WAV/02. Kits/11. Fortune Kit/Conga Hi 808 Color 03.wav",
+          "sfz_key": 74
+        }
+      ]
+    },
+    {
+      "no": 12,
+      "name": "MPC Chromatic",
+      "sounds": [
+        {
+          "track": 1,
+          "name": "K12 BD 01 M60 C",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/12 MPC Chromatic/01 BD 808 01 MPC60 Click E.wav",
+          "source": "WAV/02. Kits/12. MPC Chromatic/BD 808 01 MPC60 Click E.wav",
+          "sfz_key": 60
+        },
+        {
+          "track": 2,
+          "name": "K12 BD 02 M60 C",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/12 MPC Chromatic/02 BD 808 02 MPC60 Click F.wav",
+          "source": "WAV/02. Kits/12. MPC Chromatic/BD 808 02 MPC60 Click F.wav",
+          "sfz_key": 65
+        },
+        {
+          "track": 3,
+          "name": "K12 BD 03 M60 C",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/12 MPC Chromatic/03 BD 808 03 MPC60 Click F#.wav",
+          "source": "WAV/02. Kits/12. MPC Chromatic/BD 808 03 MPC60 Click F#.wav",
+          "sfz_key": 66
+        },
+        {
+          "track": 4,
+          "name": "K12 BD 04 M60 C",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/12 MPC Chromatic/04 BD 808 04 MPC60 Click G.wav",
+          "source": "WAV/02. Kits/12. MPC Chromatic/BD 808 04 MPC60 Click G.wav",
+          "sfz_key": 67
+        },
+        {
+          "track": 5,
+          "name": "K12 BD 05 M60 C",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/12 MPC Chromatic/05 BD 808 05 MPC60 Click G#.wav",
+          "source": "WAV/02. Kits/12. MPC Chromatic/BD 808 05 MPC60 Click G#.wav",
+          "sfz_key": 68
+        },
+        {
+          "track": 6,
+          "name": "K12 BD 06 M60 C",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/12 MPC Chromatic/06 BD 808 06 MPC60 Click A.wav",
+          "source": "WAV/02. Kits/12. MPC Chromatic/BD 808 06 MPC60 Click A.wav",
+          "sfz_key": 69
+        },
+        {
+          "track": 7,
+          "name": "K12 BD 07 M60 C",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/12 MPC Chromatic/07 BD 808 07 MPC60 Click A#.wav",
+          "source": "WAV/02. Kits/12. MPC Chromatic/BD 808 07 MPC60 Click A#.wav",
+          "sfz_key": 70
+        },
+        {
+          "track": 8,
+          "name": "K12 BD 08 M60 C",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/12 MPC Chromatic/08 BD 808 08 MPC60 Click B.wav",
+          "source": "WAV/02. Kits/12. MPC Chromatic/BD 808 08 MPC60 Click B.wav",
+          "sfz_key": 71
+        },
+        {
+          "track": 9,
+          "name": "K12 BD 01 M60 N",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/12 MPC Chromatic/09 BD 808 01 MPC60 Noise E.wav",
+          "source": "WAV/02. Kits/12. MPC Chromatic/BD 808 01 MPC60 Noise E.wav",
+          "sfz_key": 72
+        },
+        {
+          "track": 10,
+          "name": "K12 BD 02 M60 N",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/12 MPC Chromatic/10 BD 808 02 MPC60 Noise F.wav",
+          "source": "WAV/02. Kits/12. MPC Chromatic/BD 808 02 MPC60 Noise F.wav",
+          "sfz_key": 77
+        },
+        {
+          "track": 11,
+          "name": "K12 BD 03 M60 N",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/12 MPC Chromatic/11 BD 808 03 MPC60 Noise F#.wav",
+          "source": "WAV/02. Kits/12. MPC Chromatic/BD 808 03 MPC60 Noise F#.wav",
+          "sfz_key": 78
+        },
+        {
+          "track": 12,
+          "name": "K12 BD 04 M60 N",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/12 MPC Chromatic/12 BD 808 04 MPC60 Noise G.wav",
+          "source": "WAV/02. Kits/12. MPC Chromatic/BD 808 04 MPC60 Noise G.wav",
+          "sfz_key": 79
+        },
+        {
+          "track": 13,
+          "name": "K12 BD 05 M60 N",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/12 MPC Chromatic/13 BD 808 05 MPC60 Noise G#.wav",
+          "source": "WAV/02. Kits/12. MPC Chromatic/BD 808 05 MPC60 Noise G#.wav",
+          "sfz_key": 80
+        },
+        {
+          "track": 14,
+          "name": "K12 BD 06 M60 N",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/12 MPC Chromatic/14 BD 808 06 MPC60 Noise A.wav",
+          "source": "WAV/02. Kits/12. MPC Chromatic/BD 808 06 MPC60 Noise A.wav",
+          "sfz_key": 81
+        },
+        {
+          "track": 15,
+          "name": "K12 BD 07 M60 N",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/12 MPC Chromatic/15 BD 808 07 MPC60 Noise A#.wav",
+          "source": "WAV/02. Kits/12. MPC Chromatic/BD 808 07 MPC60 Noise A#.wav",
+          "sfz_key": 82
+        },
+        {
+          "track": 16,
+          "name": "K12 BD 08 M60 N",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/12 MPC Chromatic/16 BD 808 08 MPC60 Noise B.wav",
+          "source": "WAV/02. Kits/12. MPC Chromatic/BD 808 08 MPC60 Noise B.wav",
+          "sfz_key": 83
+        }
+      ]
+    }
+  ],
+  "hits": 1370
+}

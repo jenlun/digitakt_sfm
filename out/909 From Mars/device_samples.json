@@ -1,0 +1,482 @@
+{
+  "/01 Clean Kit/01 BD 909 Clean Long A 01": {
+    "size": 81838,
+    "hash": 3215030445,
+    "id": 7678
+  },
+  "/01 Clean Kit/02 BD 909 Tape Medium F 04": {
+    "size": 38882,
+    "hash": 1214760463,
+    "id": 7670
+  },
+  "/01 Clean Kit/03 BD 909 Tube Long F 06": {
+    "size": 66856,
+    "hash": 3431786647,
+    "id": 7675
+  },
+  "/01 Clean Kit/04 SD 909 Clean E 01": {
+    "size": 24630,
+    "hash": 1788002849,
+    "id": 7677
+  },
+  "/01 Clean Kit/05 SD 909 Clean E 03": {
+    "size": 24792,
+    "hash": 1706395285,
+    "id": 7668
+  },
+  "/01 Clean Kit/06 SD 909 Clean E 10": {
+    "size": 35036,
+    "hash": 2468030649,
+    "id": 7676
+  },
+  "/01 Clean Kit/07 Clap 909 Clean": {
+    "size": 116500,
+    "hash": 2543412169,
+    "id": 7671
+  },
+  "/01 Clean Kit/08 Rim 909 Clean": {
+    "size": 7958,
+    "hash": 1367068551,
+    "id": 7666
+  },
+  "/01 Clean Kit/09 Tom Lo 909 Clean 01": {
+    "size": 108862,
+    "hash": 2369296369,
+    "id": 7672
+  },
+  "/01 Clean Kit/10 Tom Mid 909 Clean 03": {
+    "size": 93018,
+    "hash": 40051175,
+    "id": 7665
+  },
+  "/01 Clean Kit/11 Tom Hi 909 Clean 04": {
+    "size": 85020,
+    "hash": 441010593,
+    "id": 7664
+  },
+  "/01 Clean Kit/12 CH 909 Clean 01": {
+    "size": 8158,
+    "hash": 1265838809,
+    "id": 7669
+  },
+  "/01 Clean Kit/13 CH 909 Clean 04": {
+    "size": 17908,
+    "hash": 3710356713,
+    "id": 7667
+  },
+  "/01 Clean Kit/14 OH 909 Clean 01": {
+    "size": 20860,
+    "hash": 2495368467,
+    "id": 7673
+  },
+  "/01 Clean Kit/15 Ride 909 Clean A 05": {
+    "size": 92210,
+    "hash": 2804266589,
+    "id": 7674
+  },
+  "/01 Clean Kit/16 Crash 909 Clean 06": {
+    "size": 82544,
+    "hash": 775085321,
+    "id": 7679
+  },
+  "/02 Color Kit/01 BD 909 Color 04 Medium C 03": {
+    "size": 30134,
+    "hash": 1165286495,
+    "id": 7695
+  },
+  "/02 Color Kit/02 BD 909 Color 05 Medium A 02": {
+    "size": 28170,
+    "hash": 805458795,
+    "id": 7693
+  },
+  "/02 Color Kit/03 BD 909 Color 05 Medium A 06": {
+    "size": 27792,
+    "hash": 2439886815,
+    "id": 7688
+  },
+  "/02 Color Kit/04 BD 909 Various 44": {
+    "size": 24878,
+    "hash": 1655000581,
+    "id": 7684
+  },
+  "/02 Color Kit/05 SD 909 Color D 10": {
+    "size": 36404,
+    "hash": 3368255947,
+    "id": 7690
+  },
+  "/02 Color Kit/06 SD 909 MPC 09": {
+    "size": 21158,
+    "hash": 4198774169,
+    "id": 7687
+  },
+  "/02 Color Kit/07 Clap 909 Color 02": {
+    "size": 46740,
+    "hash": 3020808189,
+    "id": 7694
+  },
+  "/02 Color Kit/08 Rim 909 Various 09": {
+    "size": 7982,
+    "hash": 449785973,
+    "id": 7683
+  },
+  "/02 Color Kit/09 Tom Mid 909 Color 01": {
+    "size": 81908,
+    "hash": 1502592439,
+    "id": 7685
+  },
+  "/02 Color Kit/10 Tom Hi 909 Color 03": {
+    "size": 74170,
+    "hash": 3105553443,
+    "id": 7682
+  },
+  "/02 Color Kit/11 CH 909 MPC 01": {
+    "size": 5742,
+    "hash": 2150849601,
+    "id": 7696
+  },
+  "/02 Color Kit/12 CH 909 MPC 02": {
+    "size": 16706,
+    "hash": 121107725,
+    "id": 7691
+  },
+  "/02 Color Kit/13 OH 909 Color 01": {
+    "size": 42098,
+    "hash": 403781181,
+    "id": 7681
+  },
+  "/02 Color Kit/14 Ride 909 Clean A 04": {
+    "size": 98930,
+    "hash": 742006591,
+    "id": 7689
+  },
+  "/02 Color Kit/15 Ride 909 Clean A 06": {
+    "size": 83568,
+    "hash": 1532149581,
+    "id": 7692
+  },
+  "/02 Color Kit/16 Crash 909 Short 07": {
+    "size": 35232,
+    "hash": 3589612719,
+    "id": 7686
+  },
+  "/03 Dirt Kit/01 BD 909 Color 03 Medium E 03": {
+    "size": 28392,
+    "hash": 2588783483,
+    "id": 7706
+  },
+  "/03 Dirt Kit/02 BD 909 Color 03 Short D 04": {
+    "size": 12996,
+    "hash": 2933529037,
+    "id": 7702
+  },
+  "/03 Dirt Kit/03 BD 909 Dist 01": {
+    "size": 74752,
+    "hash": 1803067955,
+    "id": 7713
+  },
+  "/03 Dirt Kit/04 BD 909 Dist 03": {
+    "size": 83304,
+    "hash": 2568790519,
+    "id": 7705
+  },
+  "/03 Dirt Kit/05 BD 909 Various 21": {
+    "size": 34092,
+    "hash": 1247466499,
+    "id": 7711
+  },
+  "/03 Dirt Kit/06 SD 909 Various 14": {
+    "size": 32162,
+    "hash": 3733000241,
+    "id": 7707
+  },
+  "/03 Dirt Kit/07 SD 909 Various 47": {
+    "size": 12770,
+    "hash": 1743592265,
+    "id": 7709
+  },
+  "/03 Dirt Kit/08 SD 909 Various 50": {
+    "size": 18246,
+    "hash": 875836423,
+    "id": 7704
+  },
+  "/03 Dirt Kit/09 Clap 909 Various 06": {
+    "size": 35152,
+    "hash": 2373355017,
+    "id": 7699
+  },
+  "/03 Dirt Kit/10 Rim 909 Various 14": {
+    "size": 6040,
+    "hash": 3578803693,
+    "id": 7701
+  },
+  "/03 Dirt Kit/11 Tom Lo 909 Color 03": {
+    "size": 108208,
+    "hash": 1955814447,
+    "id": 7703
+  },
+  "/03 Dirt Kit/12 Tom Hi 909 Color 09": {
+    "size": 74170,
+    "hash": 667217259,
+    "id": 7700
+  },
+  "/03 Dirt Kit/13 CH 909 MPC 01": {
+    "size": 5742,
+    "hash": 1094214213,
+    "id": 7708
+  },
+  "/03 Dirt Kit/14 CH 909 Various 22": {
+    "size": 11636,
+    "hash": 2236639647,
+    "id": 7712
+  },
+  "/03 Dirt Kit/15 OH 909 Various 21": {
+    "size": 30070,
+    "hash": 2126344885,
+    "id": 7698
+  },
+  "/03 Dirt Kit/16 Crash 909 Short 08": {
+    "size": 32694,
+    "hash": 3723773377,
+    "id": 7710
+  },
+  "/04 Friendly Kit/01 BD 909 Color 04 Short C 05": {
+    "size": 23344,
+    "hash": 875013525,
+    "id": 7720
+  },
+  "/04 Friendly Kit/02 BD 909 Various 08": {
+    "size": 28666,
+    "hash": 888134797,
+    "id": 7717
+  },
+  "/04 Friendly Kit/03 BD 909 Various 35": {
+    "size": 17188,
+    "hash": 2874591379,
+    "id": 7725
+  },
+  "/04 Friendly Kit/04 BD 909 Various 63": {
+    "size": 31312,
+    "hash": 2607514135,
+    "id": 7730
+  },
+  "/04 Friendly Kit/05 BD 909 Various 66": {
+    "size": 21352,
+    "hash": 4214497117,
+    "id": 7722
+  },
+  "/04 Friendly Kit/06 SD 909 Various 53": {
+    "size": 15342,
+    "hash": 3499224945,
+    "id": 7719
+  },
+  "/04 Friendly Kit/07 SD 909 Various 55": {
+    "size": 26294,
+    "hash": 640365767,
+    "id": 7727
+  },
+  "/04 Friendly Kit/08 SD 909 Various 58": {
+    "size": 20832,
+    "hash": 4220026137,
+    "id": 7726
+  },
+  "/04 Friendly Kit/09 Clap 909 Various 09": {
+    "size": 30444,
+    "hash": 3578175191,
+    "id": 7728
+  },
+  "/04 Friendly Kit/10 Rim 909 Various 17": {
+    "size": 8828,
+    "hash": 514484387,
+    "id": 7721
+  },
+  "/04 Friendly Kit/11 Rim 909 Various 22": {
+    "size": 3256,
+    "hash": 44785637,
+    "id": 7724
+  },
+  "/04 Friendly Kit/12 Tom Hi 909 Clean 07": {
+    "size": 90244,
+    "hash": 129240415,
+    "id": 7723
+  },
+  "/04 Friendly Kit/13 CH 909 Various 20": {
+    "size": 11766,
+    "hash": 93284893,
+    "id": 7716
+  },
+  "/04 Friendly Kit/14 CH 909 Various 22": {
+    "size": 11636,
+    "hash": 3535031933,
+    "id": 7729
+  },
+  "/04 Friendly Kit/15 OH 909 Various 09": {
+    "size": 30898,
+    "hash": 4020485011,
+    "id": 7715
+  },
+  "/04 Friendly Kit/16 Ride 909 Clean B 13": {
+    "size": 63622,
+    "hash": 4098545423,
+    "id": 7718
+  },
+  "/05 Friendly Kit 2/01 BD 909 Color 04 Short D 05": {
+    "size": 23404,
+    "hash": 1705532299,
+    "id": 7747
+  },
+  "/05 Friendly Kit 2/02 BD 909 Color 05 Short D 04": {
+    "size": 14878,
+    "hash": 2233010473,
+    "id": 7734
+  },
+  "/05 Friendly Kit 2/03 BD 909 Tape Short E 05": {
+    "size": 19064,
+    "hash": 2387980221,
+    "id": 7741
+  },
+  "/05 Friendly Kit 2/04 BD 909 Various 22": {
+    "size": 50336,
+    "hash": 119272901,
+    "id": 7739
+  },
+  "/05 Friendly Kit 2/05 SD 909 Color A 01": {
+    "size": 23876,
+    "hash": 1950408423,
+    "id": 7743
+  },
+  "/05 Friendly Kit 2/06 SD 909 Color A 08": {
+    "size": 30408,
+    "hash": 1486060611,
+    "id": 7745
+  },
+  "/05 Friendly Kit 2/07 SD 909 Color A 11": {
+    "size": 34884,
+    "hash": 2313279473,
+    "id": 7744
+  },
+  "/05 Friendly Kit 2/08 SD 909 MPC 04": {
+    "size": 14126,
+    "hash": 4137733017,
+    "id": 7740
+  },
+  "/05 Friendly Kit 2/09 Clap 909 Various 01": {
+    "size": 43520,
+    "hash": 545220467,
+    "id": 7735
+  },
+  "/05 Friendly Kit 2/10 Rim 909 Various 04": {
+    "size": 7574,
+    "hash": 3728930429,
+    "id": 7733
+  },
+  "/05 Friendly Kit 2/11 CH 909 Clean 01": {
+    "size": 8158,
+    "hash": 3492129455,
+    "id": 7738
+  },
+  "/05 Friendly Kit 2/12 CH 909 MPC 01": {
+    "size": 5742,
+    "hash": 232885523,
+    "id": 7742
+  },
+  "/05 Friendly Kit 2/13 OH 909 Color 02": {
+    "size": 58508,
+    "hash": 861322135,
+    "id": 7732
+  },
+  "/05 Friendly Kit 2/14 Ride 909 Clean A 02": {
+    "size": 112630,
+    "hash": 1192258381,
+    "id": 7737
+  },
+  "/05 Friendly Kit 2/15 Crash 909 Clean 01": {
+    "size": 118222,
+    "hash": 62461245,
+    "id": 7746
+  },
+  "/05 Friendly Kit 2/16 Crash 909 Short 04": {
+    "size": 45430,
+    "hash": 503544087,
+    "id": 7736
+  },
+  "/06 Lo Kit/01 BD 909 Sat A 04": {
+    "size": 70692,
+    "hash": 3667917583,
+    "id": 7760
+  },
+  "/06 Lo Kit/02 BD 909 Sat B 02": {
+    "size": 68090,
+    "hash": 3655169417,
+    "id": 7751
+  },
+  "/06 Lo Kit/03 BD 909 Tape Sat 01 A 03": {
+    "size": 68720,
+    "hash": 2342238125,
+    "id": 7754
+  },
+  "/06 Lo Kit/04 BD 909 Tape Sat 02 B 01": {
+    "size": 58850,
+    "hash": 218195055,
+    "id": 7763
+  },
+  "/06 Lo Kit/05 BD 909 Various 01": {
+    "size": 50596,
+    "hash": 3450177647,
+    "id": 7750
+  },
+  "/06 Lo Kit/06 BD 909 Various 06": {
+    "size": 20068,
+    "hash": 3510723307,
+    "id": 7761
+  },
+  "/06 Lo Kit/07 BD 909 Various 49": {
+    "size": 27194,
+    "hash": 614561061,
+    "id": 7753
+  },
+  "/06 Lo Kit/08 SD 909 Various 26": {
+    "size": 24756,
+    "hash": 3523409959,
+    "id": 7749
+  },
+  "/06 Lo Kit/09 SD 909 Various 27": {
+    "size": 15074,
+    "hash": 1666139273,
+    "id": 7758
+  },
+  "/06 Lo Kit/10 SD 909 Various 30": {
+    "size": 18156,
+    "hash": 442268467,
+    "id": 7756
+  },
+  "/06 Lo Kit/11 Rim 909 Various 07": {
+    "size": 5068,
+    "hash": 827671181,
+    "id": 7757
+  },
+  "/06 Lo Kit/12 Tom Hi 909 Clean 02": {
+    "size": 87210,
+    "hash": 770659695,
+    "id": 7752
+  },
+  "/06 Lo Kit/13 CH 909 Clean 02": {
+    "size": 8422,
+    "hash": 2940440083,
+    "id": 7755
+  },
+  "/06 Lo Kit/14 OH 909 Clean 01": {
+    "size": 20860,
+    "hash": 3902234687,
+    "id": 7759
+  },
+  "/06 Lo Kit/15 Ride 909 Clean A 01": {
+    "size": 119944,
+    "hash": 3595624537,
+    "id": 7764
+  },
+  "/06 Lo Kit/16 Ride 909 MPC": {
+    "size": 114726,
+    "hash": 2276971007,
+    "id": 7762
+  }
+}

@@ -1,0 +1,1004 @@
+{
+  "pack": "909 From Mars",
+  "bank": "909",
+  "format": "48kHz/16bit/mono",
+  "kits": [
+    {
+      "no": 1,
+      "name": "Clean Kit",
+      "sounds": [
+        {
+          "track": 1,
+          "name": "K01 BD Cl A01",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/01 Clean Kit/01 BD 909 Clean Long A 01.wav",
+          "source": "WAV/Kits/01. Clean Kit/BD 909 Clean Long A 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 2,
+          "name": "K01 BD Tp F04",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/01 Clean Kit/02 BD 909 Tape Medium F 04.wav",
+          "source": "WAV/Kits/01. Clean Kit/BD 909 Tape Medium F 04.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 3,
+          "name": "K01 BD Tu F06",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/01 Clean Kit/03 BD 909 Tube Long F 06.wav",
+          "source": "WAV/Kits/01. Clean Kit/BD 909 Tube Long F 06.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 4,
+          "name": "K01 SD Cln E01",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/01 Clean Kit/04 SD 909 Clean E 01.wav",
+          "source": "WAV/Kits/01. Clean Kit/SD 909 Clean E 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 5,
+          "name": "K01 SD Cln E03",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/01 Clean Kit/05 SD 909 Clean E 03.wav",
+          "source": "WAV/Kits/01. Clean Kit/SD 909 Clean E 03.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 6,
+          "name": "K01 SD Cln E10",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/01 Clean Kit/06 SD 909 Clean E 10.wav",
+          "source": "WAV/Kits/01. Clean Kit/SD 909 Clean E 10.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 7,
+          "name": "K01 CP Cln",
+          "tags": [
+            "CLAP"
+          ],
+          "sample": "samples/Kits/01 Clean Kit/07 Clap 909 Clean.wav",
+          "source": "WAV/Kits/01. Clean Kit/Clap 909 Clean.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 8,
+          "name": "K01 RS Cln",
+          "tags": [
+            "RIMSHOT"
+          ],
+          "sample": "samples/Kits/01 Clean Kit/08 Rim 909 Clean.wav",
+          "source": "WAV/Kits/01. Clean Kit/Rim 909 Clean.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 9,
+          "name": "K01 LT Cln 01",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/01 Clean Kit/09 Tom Lo 909 Clean 01.wav",
+          "source": "WAV/Kits/01. Clean Kit/Tom Lo 909 Clean 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 10,
+          "name": "K01 MT Cln 03",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/01 Clean Kit/10 Tom Mid 909 Clean 03.wav",
+          "source": "WAV/Kits/01. Clean Kit/Tom Mid 909 Clean 03.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 11,
+          "name": "K01 HT Cln 04",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/01 Clean Kit/11 Tom Hi 909 Clean 04.wav",
+          "source": "WAV/Kits/01. Clean Kit/Tom Hi 909 Clean 04.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 12,
+          "name": "K01 CH Cln 01",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/01 Clean Kit/12 CH 909 Clean 01.wav",
+          "source": "WAV/Kits/01. Clean Kit/CH 909 Clean 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 13,
+          "name": "K01 CH Cln 04",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/01 Clean Kit/13 CH 909 Clean 04.wav",
+          "source": "WAV/Kits/01. Clean Kit/CH 909 Clean 04.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 14,
+          "name": "K01 OH Cln 01",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/01 Clean Kit/14 OH 909 Clean 01.wav",
+          "source": "WAV/Kits/01. Clean Kit/OH 909 Clean 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 15,
+          "name": "K01 RD Cln A05",
+          "tags": [
+            "CYMBAL"
+          ],
+          "sample": "samples/Kits/01 Clean Kit/15 Ride 909 Clean A 05.wav",
+          "source": "WAV/Kits/01. Clean Kit/Ride 909 Clean A 05.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 16,
+          "name": "K01 CR Cln 06",
+          "tags": [
+            "CYMBAL"
+          ],
+          "sample": "samples/Kits/01 Clean Kit/16 Crash 909 Clean 06.wav",
+          "source": "WAV/Kits/01. Clean Kit/Crash 909 Clean 06.wav",
+          "sfz_key": null
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "name": "Color Kit",
+      "sounds": [
+        {
+          "track": 1,
+          "name": "K02 BD 04 C03",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/02 Color Kit/01 BD 909 Color 04 Medium C 03.wav",
+          "source": "WAV/Kits/02. Color Kit/BD 909 Color 04 Medium C 03.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 2,
+          "name": "K02 BD 05 A02",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/02 Color Kit/02 BD 909 Color 05 Medium A 02.wav",
+          "source": "WAV/Kits/02. Color Kit/BD 909 Color 05 Medium A 02.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 3,
+          "name": "K02 BD 05 A06",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/02 Color Kit/03 BD 909 Color 05 Medium A 06.wav",
+          "source": "WAV/Kits/02. Color Kit/BD 909 Color 05 Medium A 06.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 4,
+          "name": "K02 BD Var 44",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/02 Color Kit/04 BD 909 Various 44.wav",
+          "source": "WAV/Kits/02. Color Kit/BD 909 Various 44.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 5,
+          "name": "K02 SD Col D10",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/02 Color Kit/05 SD 909 Color D 10.wav",
+          "source": "WAV/Kits/02. Color Kit/SD 909 Color D 10.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 6,
+          "name": "K02 SD MPC 09",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/02 Color Kit/06 SD 909 MPC 09.wav",
+          "source": "WAV/Kits/02. Color Kit/SD 909 MPC 09.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 7,
+          "name": "K02 CP Col 02",
+          "tags": [
+            "CLAP"
+          ],
+          "sample": "samples/Kits/02 Color Kit/07 Clap 909 Color 02.wav",
+          "source": "WAV/Kits/02. Color Kit/Clap 909 Color 02.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 8,
+          "name": "K02 RS Var 09",
+          "tags": [
+            "RIMSHOT"
+          ],
+          "sample": "samples/Kits/02 Color Kit/08 Rim 909 Various 09.wav",
+          "source": "WAV/Kits/02. Color Kit/Rim 909 Various 09.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 9,
+          "name": "K02 MT Col 01",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/02 Color Kit/09 Tom Mid 909 Color 01.wav",
+          "source": "WAV/Kits/02. Color Kit/Tom Mid 909 Color 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 10,
+          "name": "K02 HT Col 03",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/02 Color Kit/10 Tom Hi 909 Color 03.wav",
+          "source": "WAV/Kits/02. Color Kit/Tom Hi 909 Color 03.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 11,
+          "name": "K02 CH MPC 01",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/02 Color Kit/11 CH 909 MPC 01.wav",
+          "source": "WAV/Kits/02. Color Kit/CH 909 MPC 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 12,
+          "name": "K02 CH MPC 02",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/02 Color Kit/12 CH 909 MPC 02.wav",
+          "source": "WAV/Kits/02. Color Kit/CH 909 MPC 02.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 13,
+          "name": "K02 OH Col 01",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/02 Color Kit/13 OH 909 Color 01.wav",
+          "source": "WAV/Kits/02. Color Kit/OH 909 Color 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 14,
+          "name": "K02 RD Cln A04",
+          "tags": [
+            "CYMBAL"
+          ],
+          "sample": "samples/Kits/02 Color Kit/14 Ride 909 Clean A 04.wav",
+          "source": "WAV/Kits/02. Color Kit/Ride 909 Clean A 04.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 15,
+          "name": "K02 RD Cln A06",
+          "tags": [
+            "CYMBAL"
+          ],
+          "sample": "samples/Kits/02 Color Kit/15 Ride 909 Clean A 06.wav",
+          "source": "WAV/Kits/02. Color Kit/Ride 909 Clean A 06.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 16,
+          "name": "K02 CR Sht 07",
+          "tags": [
+            "CYMBAL"
+          ],
+          "sample": "samples/Kits/02 Color Kit/16 Crash 909 Short 07.wav",
+          "source": "WAV/Kits/02. Color Kit/Crash 909 Short 07.wav",
+          "sfz_key": null
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "name": "Dirt Kit",
+      "sounds": [
+        {
+          "track": 1,
+          "name": "K03 BD 03 E03",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/03 Dirt Kit/01 BD 909 Color 03 Medium E 03.wav",
+          "source": "WAV/Kits/03. Dirt Kit/BD 909 Color 03 Medium E 03.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 2,
+          "name": "K03 BD 03 D04",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/03 Dirt Kit/02 BD 909 Color 03 Short D 04.wav",
+          "source": "WAV/Kits/03. Dirt Kit/BD 909 Color 03 Short D 04.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 3,
+          "name": "K03 BD Dist 01",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/03 Dirt Kit/03 BD 909 Dist 01.wav",
+          "source": "WAV/Kits/03. Dirt Kit/BD 909 Dist 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 4,
+          "name": "K03 BD Dist 03",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/03 Dirt Kit/04 BD 909 Dist 03.wav",
+          "source": "WAV/Kits/03. Dirt Kit/BD 909 Dist 03.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 5,
+          "name": "K03 BD Var 21",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/03 Dirt Kit/05 BD 909 Various 21.wav",
+          "source": "WAV/Kits/03. Dirt Kit/BD 909 Various 21.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 6,
+          "name": "K03 SD Var 14",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/03 Dirt Kit/06 SD 909 Various 14.wav",
+          "source": "WAV/Kits/03. Dirt Kit/SD 909 Various 14.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 7,
+          "name": "K03 SD Var 47",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/03 Dirt Kit/07 SD 909 Various 47.wav",
+          "source": "WAV/Kits/03. Dirt Kit/SD 909 Various 47.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 8,
+          "name": "K03 SD Var 50",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/03 Dirt Kit/08 SD 909 Various 50.wav",
+          "source": "WAV/Kits/03. Dirt Kit/SD 909 Various 50.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 9,
+          "name": "K03 CP Var 06",
+          "tags": [
+            "CLAP"
+          ],
+          "sample": "samples/Kits/03 Dirt Kit/09 Clap 909 Various 06.wav",
+          "source": "WAV/Kits/03. Dirt Kit/Clap 909 Various 06.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 10,
+          "name": "K03 RS Var 14",
+          "tags": [
+            "RIMSHOT"
+          ],
+          "sample": "samples/Kits/03 Dirt Kit/10 Rim 909 Various 14.wav",
+          "source": "WAV/Kits/03. Dirt Kit/Rim 909 Various 14.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 11,
+          "name": "K03 LT Col 03",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/03 Dirt Kit/11 Tom Lo 909 Color 03.wav",
+          "source": "WAV/Kits/03. Dirt Kit/Tom Lo 909 Color 03.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 12,
+          "name": "K03 HT Col 09",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/03 Dirt Kit/12 Tom Hi 909 Color 09.wav",
+          "source": "WAV/Kits/03. Dirt Kit/Tom Hi 909 Color 09.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 13,
+          "name": "K03 CH MPC 01",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/03 Dirt Kit/13 CH 909 MPC 01.wav",
+          "source": "WAV/Kits/03. Dirt Kit/CH 909 MPC 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 14,
+          "name": "K03 CH Var 22",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/03 Dirt Kit/14 CH 909 Various 22.wav",
+          "source": "WAV/Kits/03. Dirt Kit/CH 909 Various 22.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 15,
+          "name": "K03 OH Var 21",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/03 Dirt Kit/15 OH 909 Various 21.wav",
+          "source": "WAV/Kits/03. Dirt Kit/OH 909 Various 21.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 16,
+          "name": "K03 CR Sht 08",
+          "tags": [
+            "CYMBAL"
+          ],
+          "sample": "samples/Kits/03 Dirt Kit/16 Crash 909 Short 08.wav",
+          "source": "WAV/Kits/03. Dirt Kit/Crash 909 Short 08.wav",
+          "sfz_key": null
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "name": "Friendly Kit",
+      "sounds": [
+        {
+          "track": 1,
+          "name": "K04 BD 04 C05",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/04 Friendly Kit/01 BD 909 Color 04 Short C 05.wav",
+          "source": "WAV/Kits/04. Friendly Kit/BD 909 Color 04 Short C 05.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 2,
+          "name": "K04 BD Var 08",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/04 Friendly Kit/02 BD 909 Various 08.wav",
+          "source": "WAV/Kits/04. Friendly Kit/BD 909 Various 08.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 3,
+          "name": "K04 BD Var 35",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/04 Friendly Kit/03 BD 909 Various 35.wav",
+          "source": "WAV/Kits/04. Friendly Kit/BD 909 Various 35.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 4,
+          "name": "K04 BD Var 63",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/04 Friendly Kit/04 BD 909 Various 63.wav",
+          "source": "WAV/Kits/04. Friendly Kit/BD 909 Various 63.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 5,
+          "name": "K04 BD Var 66",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/04 Friendly Kit/05 BD 909 Various 66.wav",
+          "source": "WAV/Kits/04. Friendly Kit/BD 909 Various 66.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 6,
+          "name": "K04 SD Var 53",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/04 Friendly Kit/06 SD 909 Various 53.wav",
+          "source": "WAV/Kits/04. Friendly Kit/SD 909 Various 53.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 7,
+          "name": "K04 SD Var 55",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/04 Friendly Kit/07 SD 909 Various 55.wav",
+          "source": "WAV/Kits/04. Friendly Kit/SD 909 Various 55.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 8,
+          "name": "K04 SD Var 58",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/04 Friendly Kit/08 SD 909 Various 58.wav",
+          "source": "WAV/Kits/04. Friendly Kit/SD 909 Various 58.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 9,
+          "name": "K04 CP Var 09",
+          "tags": [
+            "CLAP"
+          ],
+          "sample": "samples/Kits/04 Friendly Kit/09 Clap 909 Various 09.wav",
+          "source": "WAV/Kits/04. Friendly Kit/Clap 909 Various 09.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 10,
+          "name": "K04 RS Var 17",
+          "tags": [
+            "RIMSHOT"
+          ],
+          "sample": "samples/Kits/04 Friendly Kit/10 Rim 909 Various 17.wav",
+          "source": "WAV/Kits/04. Friendly Kit/Rim 909 Various 17.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 11,
+          "name": "K04 RS Var 22",
+          "tags": [
+            "RIMSHOT"
+          ],
+          "sample": "samples/Kits/04 Friendly Kit/11 Rim 909 Various 22.wav",
+          "source": "WAV/Kits/04. Friendly Kit/Rim 909 Various 22.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 12,
+          "name": "K04 HT Cln 07",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/04 Friendly Kit/12 Tom Hi 909 Clean 07.wav",
+          "source": "WAV/Kits/04. Friendly Kit/Tom Hi 909 Clean 07.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 13,
+          "name": "K04 CH Var 20",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/04 Friendly Kit/13 CH 909 Various 20.wav",
+          "source": "WAV/Kits/04. Friendly Kit/CH 909 Various 20.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 14,
+          "name": "K04 CH Var 22",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/04 Friendly Kit/14 CH 909 Various 22.wav",
+          "source": "WAV/Kits/04. Friendly Kit/CH 909 Various 22.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 15,
+          "name": "K04 OH Var 09",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/04 Friendly Kit/15 OH 909 Various 09.wav",
+          "source": "WAV/Kits/04. Friendly Kit/OH 909 Various 09.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 16,
+          "name": "K04 RD Cln B13",
+          "tags": [
+            "CYMBAL"
+          ],
+          "sample": "samples/Kits/04 Friendly Kit/16 Ride 909 Clean B 13.wav",
+          "source": "WAV/Kits/04. Friendly Kit/Ride 909 Clean B 13.wav",
+          "sfz_key": null
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "name": "Friendly Kit 2",
+      "sounds": [
+        {
+          "track": 1,
+          "name": "K05 BD 04 D05",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/05 Friendly Kit 2/01 BD 909 Color 04 Short D 05.wav",
+          "source": "WAV/Kits/05. Friendly Kit 2/BD 909 Color 04 Short D 05.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 2,
+          "name": "K05 BD 05 D04",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/05 Friendly Kit 2/02 BD 909 Color 05 Short D 04.wav",
+          "source": "WAV/Kits/05. Friendly Kit 2/BD 909 Color 05 Short D 04.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 3,
+          "name": "K05 BD Tp E05",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/05 Friendly Kit 2/03 BD 909 Tape Short E 05.wav",
+          "source": "WAV/Kits/05. Friendly Kit 2/BD 909 Tape Short E 05.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 4,
+          "name": "K05 BD Var 22",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/05 Friendly Kit 2/04 BD 909 Various 22.wav",
+          "source": "WAV/Kits/05. Friendly Kit 2/BD 909 Various 22.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 5,
+          "name": "K05 SD Col A01",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/05 Friendly Kit 2/05 SD 909 Color A 01.wav",
+          "source": "WAV/Kits/05. Friendly Kit 2/SD 909 Color A 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 6,
+          "name": "K05 SD Col A08",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/05 Friendly Kit 2/06 SD 909 Color A 08.wav",
+          "source": "WAV/Kits/05. Friendly Kit 2/SD 909 Color A 08.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 7,
+          "name": "K05 SD Col A11",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/05 Friendly Kit 2/07 SD 909 Color A 11.wav",
+          "source": "WAV/Kits/05. Friendly Kit 2/SD 909 Color A 11.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 8,
+          "name": "K05 SD MPC 04",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/05 Friendly Kit 2/08 SD 909 MPC 04.wav",
+          "source": "WAV/Kits/05. Friendly Kit 2/SD 909 MPC 04.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 9,
+          "name": "K05 CP Var 01",
+          "tags": [
+            "CLAP"
+          ],
+          "sample": "samples/Kits/05 Friendly Kit 2/09 Clap 909 Various 01.wav",
+          "source": "WAV/Kits/05. Friendly Kit 2/Clap 909 Various 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 10,
+          "name": "K05 RS Var 04",
+          "tags": [
+            "RIMSHOT"
+          ],
+          "sample": "samples/Kits/05 Friendly Kit 2/10 Rim 909 Various 04.wav",
+          "source": "WAV/Kits/05. Friendly Kit 2/Rim 909 Various 04.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 11,
+          "name": "K05 CH Cln 01",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/05 Friendly Kit 2/11 CH 909 Clean 01.wav",
+          "source": "WAV/Kits/05. Friendly Kit 2/CH 909 Clean 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 12,
+          "name": "K05 CH MPC 01",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/05 Friendly Kit 2/12 CH 909 MPC 01.wav",
+          "source": "WAV/Kits/05. Friendly Kit 2/CH 909 MPC 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 13,
+          "name": "K05 OH Col 02",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/05 Friendly Kit 2/13 OH 909 Color 02.wav",
+          "source": "WAV/Kits/05. Friendly Kit 2/OH 909 Color 02.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 14,
+          "name": "K05 RD Cln A02",
+          "tags": [
+            "CYMBAL"
+          ],
+          "sample": "samples/Kits/05 Friendly Kit 2/14 Ride 909 Clean A 02.wav",
+          "source": "WAV/Kits/05. Friendly Kit 2/Ride 909 Clean A 02.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 15,
+          "name": "K05 CR Cln 01",
+          "tags": [
+            "CYMBAL"
+          ],
+          "sample": "samples/Kits/05 Friendly Kit 2/15 Crash 909 Clean 01.wav",
+          "source": "WAV/Kits/05. Friendly Kit 2/Crash 909 Clean 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 16,
+          "name": "K05 CR Sht 04",
+          "tags": [
+            "CYMBAL"
+          ],
+          "sample": "samples/Kits/05 Friendly Kit 2/16 Crash 909 Short 04.wav",
+          "source": "WAV/Kits/05. Friendly Kit 2/Crash 909 Short 04.wav",
+          "sfz_key": null
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "name": "Lo Kit",
+      "sounds": [
+        {
+          "track": 1,
+          "name": "K06 BD St A04",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/06 Lo Kit/01 BD 909 Sat A 04.wav",
+          "source": "WAV/Kits/06. Lo Kit/BD 909 Sat A 04.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 2,
+          "name": "K06 BD St B02",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/06 Lo Kit/02 BD 909 Sat B 02.wav",
+          "source": "WAV/Kits/06. Lo Kit/BD 909 Sat B 02.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 3,
+          "name": "K06 BD 01 A03",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/06 Lo Kit/03 BD 909 Tape Sat 01 A 03.wav",
+          "source": "WAV/Kits/06. Lo Kit/BD 909 Tape Sat 01 A 03.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 4,
+          "name": "K06 BD 02 B01",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/06 Lo Kit/04 BD 909 Tape Sat 02 B 01.wav",
+          "source": "WAV/Kits/06. Lo Kit/BD 909 Tape Sat 02 B 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 5,
+          "name": "K06 BD Var 01",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/06 Lo Kit/05 BD 909 Various 01.wav",
+          "source": "WAV/Kits/06. Lo Kit/BD 909 Various 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 6,
+          "name": "K06 BD Var 06",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/06 Lo Kit/06 BD 909 Various 06.wav",
+          "source": "WAV/Kits/06. Lo Kit/BD 909 Various 06.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 7,
+          "name": "K06 BD Var 49",
+          "tags": [
+            "KICK"
+          ],
+          "sample": "samples/Kits/06 Lo Kit/07 BD 909 Various 49.wav",
+          "source": "WAV/Kits/06. Lo Kit/BD 909 Various 49.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 8,
+          "name": "K06 SD Var 26",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/06 Lo Kit/08 SD 909 Various 26.wav",
+          "source": "WAV/Kits/06. Lo Kit/SD 909 Various 26.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 9,
+          "name": "K06 SD Var 27",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/06 Lo Kit/09 SD 909 Various 27.wav",
+          "source": "WAV/Kits/06. Lo Kit/SD 909 Various 27.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 10,
+          "name": "K06 SD Var 30",
+          "tags": [
+            "SNARE"
+          ],
+          "sample": "samples/Kits/06 Lo Kit/10 SD 909 Various 30.wav",
+          "source": "WAV/Kits/06. Lo Kit/SD 909 Various 30.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 11,
+          "name": "K06 RS Var 07",
+          "tags": [
+            "RIMSHOT"
+          ],
+          "sample": "samples/Kits/06 Lo Kit/11 Rim 909 Various 07.wav",
+          "source": "WAV/Kits/06. Lo Kit/Rim 909 Various 07.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 12,
+          "name": "K06 HT Cln 02",
+          "tags": [
+            "TOM"
+          ],
+          "sample": "samples/Kits/06 Lo Kit/12 Tom Hi 909 Clean 02.wav",
+          "source": "WAV/Kits/06. Lo Kit/Tom Hi 909 Clean 02.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 13,
+          "name": "K06 CH Cln 02",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/06 Lo Kit/13 CH 909 Clean 02.wav",
+          "source": "WAV/Kits/06. Lo Kit/CH 909 Clean 02.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 14,
+          "name": "K06 OH Cln 01",
+          "tags": [
+            "HI-HAT"
+          ],
+          "sample": "samples/Kits/06 Lo Kit/14 OH 909 Clean 01.wav",
+          "source": "WAV/Kits/06. Lo Kit/OH 909 Clean 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 15,
+          "name": "K06 RD Cln A01",
+          "tags": [
+            "CYMBAL"
+          ],
+          "sample": "samples/Kits/06 Lo Kit/15 Ride 909 Clean A 01.wav",
+          "source": "WAV/Kits/06. Lo Kit/Ride 909 Clean A 01.wav",
+          "sfz_key": null
+        },
+        {
+          "track": 16,
+          "name": "K06 RD MPC",
+          "tags": [
+            "CYMBAL"
+          ],
+          "sample": "samples/Kits/06 Lo Kit/16 Ride 909 MPC.wav",
+          "source": "WAV/Kits/06. Lo Kit/Ride 909 MPC.wav",
+          "sfz_key": null
+        }
+      ]
+    }
+  ],
+  "hits": 1410
+}

@@ -1,0 +1,14 @@
+# Samples From Mars packs (licensed source material)
+/*From Mars/
+
+# Generated audio (rebuild with tools/build_pack.py and tools/make_sounds.py)
+out/*/samples/
+out/*/sounds/
+
+# Local environment
+.venv/
+__pycache__/
+.DS_Store
+
+# Sounds exported from the Digitakt (contain Samples From Mars audio)
+reference/
