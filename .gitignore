@@ -1,4 +1,5 @@
-# Samples From Mars packs (licensed source material)
+# Source sample packs (licensed audio, never commit)
+/packs/
 /*From Mars/
 
 # Generated audio (rebuild with tools/build_pack.py and tools/make_sounds.py)
